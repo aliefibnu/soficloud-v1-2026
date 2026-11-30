@@ -1545,6 +1545,50 @@
       "BADGE_NUMBER": "02",
       "BADGE_LABEL": "영업 및 주문 관리",
       "ILLUSTRATION_ALT": "SOFICloud 판매 주문 클립보드, 프로세스 톱니바퀴 및 주문 문서 일러스트"
+    },
+    "THREE_MAIN_STRENGTHS": {
+      "TITLE": "영업 의사결정과 실행을 연결하는 세 가지 핵심 강점",
+      "SUBTITLE": "영업은 단순한 주문 입력에 그치지 않습니다. 모든 의사결정은 원가 근거, 이행 준비 상태, 수금까지의 가시성을 바탕으로 움직입니다.",
+      "COSTING": {
+        "RIBBON_TITLE": "SMART SALES COSTING & ESTIMATION",
+        "RIBBON_TAG": "ESTIMATE",
+        "HEADING": "더 명확한 원가와 마진 근거로 판매 가격 수립",
+        "DESCRIPTION": "견적은 BOM 및 Routing과 연결되어 자재, 생산 공정 및 추정 COGS를 기반으로 견적서 작성 전 가격 산정의 근거를 제공합니다.",
+        "STEPS": {
+          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
+          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
+          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
+          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
+          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+        }
+      },
+      "FULFILLMENT": {
+        "RIBBON_TITLE": "SALES-DRIVEN INVENTORY & PRODUCTION",
+        "RIBBON_TAG": "FULFILL",
+        "HEADING": "고객 수요가 재고와 생산을 위한 실질적 입력값으로 전환",
+        "DESCRIPTION": "가용 완제품(Finished Goods)은 즉시 예약할 수 있습니다. 부족분은 SO Unplanned로 이동한 뒤 생산 계획 및 제조로 전달됩니다.",
+        "STAGES": {
+          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
+          "FG_AVAILABLE": { "TITLE": "FG Available", "SUBTITLE": "Stock check" },
+          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
+          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
+          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+        }
+      },
+      "VISIBILITY": {
+        "RIBBON_TITLE": "COMPLETE ORDER-TO-CASH VISIBILITY",
+        "RIBBON_TAG": "TRACE",
+        "HEADING": "영업, 이행, 배송, 청구 및 수금 상태를 추적하세요.",
+        "DESCRIPTION": "견적, 판매 주문, 물류, 포장, 납품서, 송장, 매출채권 및 결제가 하나의 거래 흐름 안에서 연결됩니다.",
+        "BOARD_EYEBROW": "ORDER-TO-CASH STATUS",
+        "BOARD_ORDER_CODE": "SO-2609-0182",
+        "BOARD_BADGE": "67% complete",
+        "ROWS": {
+          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
+          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
+          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+        }
+      }
     }
   }
 }

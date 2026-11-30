@@ -1545,6 +1545,50 @@
       "BADGE_NUMBER": "02",
       "BADGE_LABEL": "販売・受注管理",
       "ILLUSTRATION_ALT": "SOFICloudの受注管理クリップボード、プロセス歯車、および注文書類のイラスト"
+    },
+    "THREE_MAIN_STRENGTHS": {
+      "TITLE": "商談判断と実行プロセスを結ぶ3つの強み",
+      "SUBTITLE": "販売管理は単なる受注記録にとどまりません。原価根拠、供給準備、そして入金までの可視性に基づいて意思決定が進みます。",
+      "COSTING": {
+        "RIBBON_TITLE": "SMART SALES COSTING & ESTIMATION",
+        "RIBBON_TAG": "ESTIMATE",
+        "HEADING": "原価と利益率の明確な根拠に基づいた販売価格設定",
+        "DESCRIPTION": "見積はBOMおよびRoutingと連携でき、材料費・製造工程・推定COGSを根拠に見積書作成前の価格設計を行えます。",
+        "STEPS": {
+          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
+          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
+          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
+          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
+          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+        }
+      },
+      "FULFILLMENT": {
+        "RIBBON_TITLE": "SALES-DRIVEN INVENTORY & PRODUCTION",
+        "RIBBON_TAG": "FULFILL",
+        "HEADING": "顧客需要が在庫と生産計画への実データ入力に直結",
+        "DESCRIPTION": "利用可能な完成品（Finished Goods）は即座に引当可能。不足分はSO Unplannedに入り、生産計画および製造へ連携されます。",
+        "STAGES": {
+          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
+          "FG_AVAILABLE": { "TITLE": "FG Available", "SUBTITLE": "Stock check" },
+          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
+          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
+          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+        }
+      },
+      "VISIBILITY": {
+        "RIBBON_TITLE": "COMPLETE ORDER-TO-CASH VISIBILITY",
+        "RIBBON_TAG": "TRACE",
+        "HEADING": "商談・出荷手配・配送・請求・回収のステータスを一貫追跡。",
+        "DESCRIPTION": "見積、受注、物流、梱包、納品書、請求書、売掛金、入金までを一連のトランザクションとして統合管理します。",
+        "BOARD_EYEBROW": "ORDER-TO-CASH STATUS",
+        "BOARD_ORDER_CODE": "SO-2609-0182",
+        "BOARD_BADGE": "67% complete",
+        "ROWS": {
+          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
+          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
+          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+        }
+      }
     }
   }
 }
