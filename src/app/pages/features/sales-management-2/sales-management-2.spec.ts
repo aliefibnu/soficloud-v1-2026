@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { provideRouter, Router } from '@angular/router';
+import { provideTranslateService } from '@ngx-translate/core';
 import { SalesManagement2 } from './sales-management-2';
 
 describe('SalesManagement2', () => {
@@ -13,7 +14,13 @@ describe('SalesManagement2', () => {
 
     await TestBed.configureTestingModule({
       imports: [SalesManagement2],
-      providers: [provideRouter([{ path: 'sales-management-2', component: SalesManagement2 }])],
+      providers: [
+        provideRouter([{ path: 'sales-management-2', component: SalesManagement2 }]),
+        provideTranslateService({
+          fallbackLang: 'id',
+          lang: 'id',
+        }),
+      ],
     }).compileComponents();
 
     const router = TestBed.inject(Router);

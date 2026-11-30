@@ -1534,5 +1534,18 @@
       "TITLE": "貴社の財務業務フローがSOFICloudで\nどのように運用できるかご覧ください。",
       "DESCRIPTION": "日々の業務取引、承認、資金管理から、\n財務諸表および経営分析まで一貫して対応します。"
     }
+  },
+  "SALES_MANAGEMENT_2": {
+    "HERO": {
+      "TITLE_LINE_1": "需要・原価・",
+      "TITLE_LINE_2": "出荷・売上を",
+      "TITLE_LINE_3": "一つにつなぐ",
+      "TITLE_LINE_4": "統合販売・受注",
+      "TITLE_LINE_5": "管理",
+      "DESCRIPTION": "SOFICloudは見積もり、受注、在庫引当・注文処理から出荷、請求、売上モニタリングまでの販売サイクル全体を自動で連携します。",
+      "BADGE_NUMBER": "02",
+      "BADGE_LABEL": "販売・受注管理",
+      "ILLUSTRATION_ALT": "SOFICloudの受注管理クリップボード、プロセス歯車、および注文書類のイラスト"
+    }
   }
 }

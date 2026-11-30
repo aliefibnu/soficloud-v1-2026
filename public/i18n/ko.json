@@ -1534,5 +1534,18 @@
       "TITLE": "귀사의 재무 업무 흐름이 SOFICloud에서\n어떻게 실행되는지 확인해 보세요.",
       "DESCRIPTION": "운영 거래, 승인, 자금 통제부터\n재무제표 및 경영 분석까지 하나로 연결됩니다."
     }
+  },
+  "SALES_MANAGEMENT_2": {
+    "HERO": {
+      "TITLE_LINE_1": "수요·원가·",
+      "TITLE_LINE_2": "이행·매출을",
+      "TITLE_LINE_3": "하나로 연결하는",
+      "TITLE_LINE_4": "통합 영업 및",
+      "TITLE_LINE_5": "주문 관리",
+      "DESCRIPTION": "SOFICloud는 견적, 판매 주문, 재고 할당 및 주문 이행부터 배송, 청구, 매출 모니터링까지 전체 영업 주기를 자동으로 연결합니다.",
+      "BADGE_NUMBER": "02",
+      "BADGE_LABEL": "영업 및 주문 관리",
+      "ILLUSTRATION_ALT": "SOFICloud 판매 주문 클립보드, 프로세스 톱니바퀴 및 주문 문서 일러스트"
+    }
   }
 }
