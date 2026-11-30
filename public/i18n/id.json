@@ -1626,6 +1626,7 @@
         "DESCRIPTION": "Workflow, authorization level, attachment, supplier terms, dan histori approval tersedia dalam transaksi yang sama.",
         "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
         "BOARD_TITLE": "Approval sequence",
+        "STATUS_APPROVED": "Disetujui",
         "STEPS": {
           "PURCHASING_MANAGER": "Purchasing Manager",
           "FINANCE_CONTROLLER": "Finance Controller",

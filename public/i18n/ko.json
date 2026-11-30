@@ -1626,6 +1626,7 @@
         "DESCRIPTION": "워크플로, 승인 권한, 첨부 문서, 공급업체 조건, 승인 이력이 동일한 거래 화면에서 함께 관리됩니다.",
         "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
         "BOARD_TITLE": "승인 순서",
+        "STATUS_APPROVED": "승인 완료",
         "STEPS": {
           "PURCHASING_MANAGER": "구매 관리자",
           "FINANCE_CONTROLLER": "재무 컨트롤러",

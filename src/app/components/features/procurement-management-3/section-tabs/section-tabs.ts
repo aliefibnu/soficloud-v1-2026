@@ -125,6 +125,7 @@ export class SectionTabs implements AfterViewInit, OnDestroy {
         this.activeTabId.set(hashId);
         const scrollBehavior: ScrollBehavior = this.prefersReducedMotion() ? 'auto' : 'smooth';
         this.initialHashScrollTimeout = setTimeout(() => {
+          this.initialHashScrollTimeout = undefined;
           this.scrollTargetIntoView(hashId, scrollBehavior);
         }, 50);
       }
@@ -177,9 +178,7 @@ export class SectionTabs implements AfterViewInit, OnDestroy {
     if (this.userClickTimeout) {
       clearTimeout(this.userClickTimeout);
     }
-    if (this.initialHashScrollTimeout) {
-      clearTimeout(this.initialHashScrollTimeout);
-    }
+    this.clearInitialHashScrollTimeout();
   }
 
   getTabHref(id: string): string {
@@ -222,6 +221,8 @@ export class SectionTabs implements AfterViewInit, OnDestroy {
   selectTab(id: string): void {
     this.activeTabId.set(id);
     if (!this.isBrowser) return;
+
+    this.clearInitialHashScrollTimeout();
 
     this.isUserClicking = true;
     if (this.userClickTimeout) {
@@ -423,6 +424,13 @@ export class SectionTabs implements AfterViewInit, OnDestroy {
     this.scrollendCleanup = () => {
       document.removeEventListener('scrollend', syncFromTargetCurrent);
     };
+  }
+
+  private clearInitialHashScrollTimeout(): void {
+    if (this.initialHashScrollTimeout) {
+      clearTimeout(this.initialHashScrollTimeout);
+      this.initialHashScrollTimeout = undefined;
+    }
   }
 
   private scrollTargetIntoView(id: string, behavior: ScrollBehavior): void {

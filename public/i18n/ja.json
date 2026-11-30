@@ -1626,6 +1626,7 @@
         "DESCRIPTION": "ワークフロー、承認権限、添付資料、取引条件、承認履歴を同一トランザクション内で一元管理できます。",
         "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
         "BOARD_TITLE": "承認シーケンス",
+        "STATUS_APPROVED": "承認済み",
         "STEPS": {
           "PURCHASING_MANAGER": "購買マネージャー",
           "FINANCE_CONTROLLER": "財務コントローラー",

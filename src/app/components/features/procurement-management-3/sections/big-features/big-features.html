@@ -2,7 +2,7 @@
   id="big-features"
   tabindex="-1"
   aria-labelledby="big-features-heading"
-  class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 sm:pt-6 sm:pb-12 lg:pt-6 lg:pb-14 short:pt-3 short:pb-10 scroll-mt-14 sm:scroll-mt-16 lg:scroll-mt-14 focus:outline-none"
+  class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12 short:py-8 scroll-mt-12 sm:scroll-mt-14 lg:scroll-mt-12 short:scroll-mt-10 focus:outline-none"
 >
   <div class="text-center max-w-4xl mx-auto">
     <h2
@@ -208,7 +208,7 @@
                       {{ row.unitPriceKey | translate }}
                     </td>
                     <td
-                      class="price-cell-term py-4 px-3 font-dm-sans font-normal text-[#8F93A8] text-[11.5px] sm:text-[12px] leading-snug whitespace-nowrap"
+                      class="price-cell-term py-4 px-3 font-dm-sans font-normal text-[#595C78] text-[11.5px] sm:text-[12px] leading-snug whitespace-nowrap"
                       [attr.data-label]="
                         'PROCUREMENT_MANAGEMENT_3.BIG_FEATURES.PRICE_CARD.COLUMNS.TERM' | translate
                       "
@@ -315,6 +315,12 @@
                           draggable="false"
                           class="block w-4 h-3 object-contain pointer-events-none select-none"
                         />
+                        <span class="sr-only">
+                          {{
+                            'PROCUREMENT_MANAGEMENT_3.BIG_FEATURES.GOVERNANCE_CARD.STATUS_APPROVED'
+                              | translate
+                          }}
+                        </span>
                       </div>
                     } @else {
                       <div

@@ -81,6 +81,7 @@ const ID_TRANSLATIONS = {
           'Workflow, authorization level, attachment, supplier terms, dan histori approval tersedia dalam transaksi yang sama.',
         BOARD_EYEBROW: 'PURCHASE ORDER - PO - 260909-028',
         BOARD_TITLE: 'Approval sequence',
+        STATUS_APPROVED: 'Disetujui',
         STEPS: {
           PURCHASING_MANAGER: 'Purchasing Manager',
           FINANCE_CONTROLLER: 'Finance Controller',
@@ -186,6 +187,7 @@ const EN_TRANSLATIONS = {
           'Workflows, authorization levels, attachments, supplier terms, and approval history stay together within the same transaction.',
         BOARD_EYEBROW: 'PURCHASE ORDER - PO - 260909-028',
         BOARD_TITLE: 'Approval sequence',
+        STATUS_APPROVED: 'Approved',
         STEPS: {
           PURCHASING_MANAGER: 'Purchasing Manager',
           FINANCE_CONTROLLER: 'Finance Controller',
@@ -250,9 +252,14 @@ describe('ProcurementManagement3 BigFeatures', () => {
     expect(section).toBeTruthy();
     expect(section.getAttribute('tabindex')).toBe('-1');
     expect(section.getAttribute('aria-labelledby')).toBe('big-features-heading');
-    expect(section.classList.contains('scroll-mt-14')).toBe(true);
-    expect(section.classList.contains('sm:scroll-mt-16')).toBe(true);
-    expect(section.classList.contains('lg:scroll-mt-14')).toBe(true);
+    expect(section.classList.contains('py-8')).toBe(true);
+    expect(section.classList.contains('sm:py-10')).toBe(true);
+    expect(section.classList.contains('lg:py-12')).toBe(true);
+    expect(section.classList.contains('short:py-8')).toBe(true);
+    expect(section.classList.contains('scroll-mt-12')).toBe(true);
+    expect(section.classList.contains('sm:scroll-mt-14')).toBe(true);
+    expect(section.classList.contains('lg:scroll-mt-12')).toBe(true);
+    expect(section.classList.contains('short:scroll-mt-10')).toBe(true);
 
     const heading = fixture.debugElement.query(By.css('h2#big-features-heading'))
       ?.nativeElement as HTMLHeadingElement;
@@ -354,6 +361,14 @@ describe('ProcurementManagement3 BigFeatures', () => {
       expect(summary.badgeBg).toContain('rgb(13, 149, 150)');
       expect(summary.badgeBg).toContain('rgb(16, 191, 193)');
     }
+
+    const termCells = fixture.debugElement.queryAll(By.css('.price-cell-term'));
+    expect(termCells.length).toBe(3);
+    for (const cell of termCells) {
+      const el = cell.nativeElement as HTMLElement;
+      expect(el.classList.contains('text-[#595C78]')).toBe(true);
+      expect(el.classList.contains('text-[#8F93A8]')).toBe(false);
+    }
   });
 
   it('should render the Governance & Accountability approval sequence board with 3 vertical steps', () => {
@@ -366,21 +381,25 @@ describe('ProcurementManagement3 BigFeatures', () => {
     const stepItems = fixture.debugElement.queryAll(By.css('.approval-seq-item'));
     expect(stepItems.length).toBe(3);
 
-    expect(stepItems[0].nativeElement.textContent).toContain('Purchasing Manager');
-    expect(stepItems[0].query(By.css('img'))?.nativeElement.getAttribute('src')).toContain(
-      '/images/landing/features/1/check.svg',
-    );
-    expect(stepItems[0].nativeElement.getAttribute('aria-current')).toBeNull();
-
-    expect(stepItems[1].nativeElement.textContent).toContain('Finance Controller');
-    expect(stepItems[1].query(By.css('img'))?.nativeElement.getAttribute('src')).toContain(
-      '/images/landing/features/1/check.svg',
-    );
-    expect(stepItems[1].nativeElement.getAttribute('aria-current')).toBeNull();
+    for (const { index, role } of [
+      { index: 0, role: 'Purchasing Manager' },
+      { index: 1, role: 'Finance Controller' },
+    ]) {
+      expect(stepItems[index].nativeElement.textContent).toContain(role);
+      const checkImg = stepItems[index].query(By.css('img'))?.nativeElement as HTMLImageElement;
+      expect(checkImg?.getAttribute('src')).toContain('/images/landing/features/1/check.svg');
+      expect(checkImg?.getAttribute('alt')).toBe('');
+      expect(checkImg?.getAttribute('aria-hidden')).toBe('true');
+      expect(stepItems[index].query(By.css('.sr-only'))?.nativeElement.textContent?.trim()).toBe(
+        'Disetujui',
+      );
+      expect(stepItems[index].nativeElement.getAttribute('aria-current')).toBeNull();
+    }
 
     expect(stepItems[2].nativeElement.textContent).toContain('Director');
     expect(stepItems[2].nativeElement.textContent).toContain('3');
     expect(stepItems[2].query(By.css('img'))).toBeNull();
+    expect(stepItems[2].query(By.css('.sr-only'))).toBeNull();
     expect(stepItems[2].nativeElement.getAttribute('aria-current')).toBe('step');
 
     const connectors = fixture.debugElement.queryAll(By.css('.approval-seq-connector'));
@@ -426,5 +445,11 @@ describe('ProcurementManagement3 BigFeatures', () => {
       ?.nativeElement as HTMLHeadingElement;
     expect(heading.textContent).toContain('Four Key Controls For Better');
     expect(heading.textContent).toContain('Purchasing Decisions');
+
+    const approvedLabels = fixture.debugElement.queryAll(By.css('.approval-seq-item .sr-only'));
+    expect(approvedLabels.length).toBe(2);
+    for (const label of approvedLabels) {
+      expect(label.nativeElement.textContent?.trim()).toBe('Approved');
+    }
   });
 });

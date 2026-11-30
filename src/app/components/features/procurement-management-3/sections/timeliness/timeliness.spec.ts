@@ -276,8 +276,10 @@ describe('ProcurementManagement3 Timeliness', () => {
     const card = fixture.debugElement.query(By.css('.timeliness-card'))
       ?.nativeElement as HTMLElement;
 
-    expect(section.classList.contains('short:pt-4')).toBe(true);
-    expect(section.classList.contains('short:pb-5')).toBe(true);
+    expect(section.classList.contains('py-8')).toBe(true);
+    expect(section.classList.contains('sm:py-10')).toBe(true);
+    expect(section.classList.contains('lg:py-12')).toBe(true);
+    expect(section.classList.contains('short:py-8')).toBe(true);
     expect(section.classList.contains('short:scroll-mt-10')).toBe(true);
     expect(header.classList.contains('max-w-5xl')).toBe(true);
     expect(h2.className).not.toContain('short:text-');

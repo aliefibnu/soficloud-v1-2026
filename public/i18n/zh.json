@@ -1626,6 +1626,7 @@
         "DESCRIPTION": "审批流程、授权层级、附件、供应商条款与审批历史全部集中记录在同一笔业务单据中。",
         "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
         "BOARD_TITLE": "审批流程",
+        "STATUS_APPROVED": "已审批",
         "STEPS": {
           "PURCHASING_MANAGER": "采购经理",
           "FINANCE_CONTROLLER": "财务总监",

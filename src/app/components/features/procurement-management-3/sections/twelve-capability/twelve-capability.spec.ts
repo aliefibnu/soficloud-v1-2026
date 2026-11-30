@@ -197,9 +197,14 @@ describe('ProcurementManagement3 TwelveCapability', () => {
     expect(section).toBeTruthy();
     expect(section.nativeElement.getAttribute('tabindex')).toBe('-1');
     expect(section.nativeElement.getAttribute('aria-labelledby')).toBe('capabilities-heading');
+    expect(section.nativeElement.classList.contains('py-8')).toBe(true);
+    expect(section.nativeElement.classList.contains('sm:py-10')).toBe(true);
+    expect(section.nativeElement.classList.contains('lg:py-12')).toBe(true);
+    expect(section.nativeElement.classList.contains('short:py-8')).toBe(true);
     expect(section.nativeElement.classList.contains('scroll-mt-12')).toBe(true);
     expect(section.nativeElement.classList.contains('sm:scroll-mt-14')).toBe(true);
     expect(section.nativeElement.classList.contains('lg:scroll-mt-12')).toBe(true);
+    expect(section.nativeElement.classList.contains('short:scroll-mt-10')).toBe(true);
 
     const h2 = fixture.debugElement.query(By.css('h2#capabilities-heading'));
     expect(h2).toBeTruthy();

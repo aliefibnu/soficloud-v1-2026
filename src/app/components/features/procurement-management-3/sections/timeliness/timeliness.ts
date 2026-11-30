@@ -22,6 +22,9 @@ export interface TimelinessHighlightCard {
   imports: [TranslatePipe],
   templateUrl: './timeliness.html',
   styleUrl: './timeliness.css',
+  host: {
+    class: 'block w-full',
+  },
 })
 export class Timeliness {
   readonly onTimePillGradient = 'linear-gradient(90deg, #0D9596 0%, #10BFC1 100%)';

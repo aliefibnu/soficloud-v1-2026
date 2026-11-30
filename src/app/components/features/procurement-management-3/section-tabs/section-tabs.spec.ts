@@ -545,4 +545,47 @@ describe('ProcurementManagement3 SectionTabs', () => {
       document.body.removeChild(dummySection);
     }
   });
+
+  it('should cancel pending initial hash scroll when another tab is selected before the timer fires', () => {
+    vi.useFakeTimers();
+    const initialSection = document.createElement('section');
+    initialSection.id = 'capabilities';
+    initialSection.setAttribute('tabindex', '-1');
+    const initialScrollSpy = vi.fn();
+    const initialFocusSpy = vi.fn();
+    initialSection.scrollIntoView = initialScrollSpy;
+    initialSection.focus = initialFocusSpy;
+
+    const clickedSection = document.createElement('section');
+    clickedSection.id = 'timeliness';
+    clickedSection.setAttribute('tabindex', '-1');
+    const clickedScrollSpy = vi.fn();
+    const clickedFocusSpy = vi.fn();
+    clickedSection.scrollIntoView = clickedScrollSpy;
+    clickedSection.focus = clickedFocusSpy;
+
+    document.body.appendChild(initialSection);
+    document.body.appendChild(clickedSection);
+
+    window.history.replaceState(null, '', '#capabilities');
+
+    try {
+      const hashFixture = TestBed.createComponent(SectionTabs);
+      hashFixture.componentRef.setInput('tabs', PROCUREMENT_TABS);
+      hashFixture.detectChanges();
+
+      hashFixture.componentInstance.selectTab('timeliness');
+      vi.advanceTimersByTime(60);
+
+      expect(hashFixture.componentInstance.activeTabId()).toBe('timeliness');
+      expect(clickedScrollSpy).toHaveBeenCalledTimes(1);
+      expect(clickedFocusSpy).toHaveBeenCalledTimes(1);
+      expect(initialScrollSpy).not.toHaveBeenCalled();
+      expect(initialFocusSpy).not.toHaveBeenCalled();
+    } finally {
+      vi.useRealTimers();
+      document.body.removeChild(initialSection);
+      document.body.removeChild(clickedSection);
+    }
+  });
 });

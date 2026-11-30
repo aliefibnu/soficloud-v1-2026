@@ -264,8 +264,10 @@ describe('ProcurementManagement3 P2pTracking', () => {
     const summaryCard = fixture.debugElement.query(By.css('.p2p-summary-card'))
       ?.nativeElement as HTMLElement;
 
-    expect(section.classList.contains('short:pt-5')).toBe(true);
-    expect(section.classList.contains('short:pb-6')).toBe(true);
+    expect(section.classList.contains('py-8')).toBe(true);
+    expect(section.classList.contains('sm:py-10')).toBe(true);
+    expect(section.classList.contains('lg:py-12')).toBe(true);
+    expect(section.classList.contains('short:py-8')).toBe(true);
     expect(section.classList.contains('short:scroll-mt-10')).toBe(true);
     expect(h2.className).not.toContain('short:text-');
     expect(stageCard.classList.contains('short:mt-5')).toBe(true);

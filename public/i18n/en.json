@@ -1626,6 +1626,7 @@
         "DESCRIPTION": "Workflows, authorization levels, attachments, supplier terms, and approval history stay together within the same transaction.",
         "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
         "BOARD_TITLE": "Approval sequence",
+        "STATUS_APPROVED": "Approved",
         "STEPS": {
           "PURCHASING_MANAGER": "Purchasing Manager",
           "FINANCE_CONTROLLER": "Finance Controller",
