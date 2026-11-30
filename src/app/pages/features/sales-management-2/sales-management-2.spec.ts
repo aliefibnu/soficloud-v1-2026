@@ -33,9 +33,26 @@ describe('SalesManagement2', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render app-hero', () => {
-    const heroEl = fixture.debugElement.query(By.css('app-hero'));
-    expect(heroEl).toBeTruthy();
+  it('should render all sales-management-2 components in the specified order', () => {
+    const expectedSelectors = [
+      'app-hero',
+      'app-section-tabs',
+      'app-three-main-strengths',
+      'app-one-order',
+      'app-functional-depth',
+      'app-one-sales-order',
+      'app-from-shortcomings',
+      'app-subfooter',
+    ];
+
+    for (const selector of expectedSelectors) {
+      expect(fixture.debugElement.query(By.css(selector))).toBeTruthy();
+    }
+
+    const children = Array.from(
+      (fixture.nativeElement as HTMLElement).querySelector('div')?.children ?? [],
+    ).map((el) => el.tagName.toLowerCase());
+    expect(children).toEqual(expectedSelectors);
   });
 
   it('should scroll to top (0, 0) on initialization in browser when no hash is present', () => {
