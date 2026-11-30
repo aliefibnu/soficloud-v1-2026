@@ -1534,5 +1534,18 @@
       "TITLE": "See how your company's finance workflows\ncan run on SOFICloud.",
       "DESCRIPTION": "From operational transactions, approvals, and cash control,\nto financial statements and management analysis."
     }
+  },
+  "SALES_MANAGEMENT_2": {
+    "HERO": {
+      "TITLE_LINE_1": "Sales Management",
+      "TITLE_LINE_2": "That Connects",
+      "TITLE_LINE_3": "Demand, Cost,",
+      "TITLE_LINE_4": "Fulfillment and",
+      "TITLE_LINE_5": "Revenue",
+      "DESCRIPTION": "SOFICloud automatically connects the entire sales cycle from quotation, Sales Orders, and order fulfillment to delivery, invoicing, and revenue monitoring.",
+      "BADGE_NUMBER": "02",
+      "BADGE_LABEL": "Sales & Order Management",
+      "ILLUSTRATION_ALT": "Illustration of SOFICloud sales order clipboard, process gears, and stacked order documents"
+    }
   }
 }

@@ -1,1 +1,106 @@
-<section id="hero" class="relative w-full"></section>
+<section id="hero" class="relative w-full -mt-4 pt-4">
+  <div
+    class="relative w-full overflow-hidden rounded-b-[28px] sm:rounded-b-[44px] lg:rounded-b-[62px] shadow-[0px_3px_15px_0px_rgba(0,0,0,0.08)]"
+    [style.background]="heroBackground"
+  >
+    <div
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 pt-12 pb-10 sm:pt-16 sm:pb-14 lg:py-16 xl:py-18 short:lg:py-10 short:xl:py-10"
+    >
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-6 xl:gap-8">
+        <div class="w-full lg:w-[56%] xl:w-[57%] flex flex-col justify-center z-10 select-text">
+          <h1
+            class="font-inter font-extrabold text-[#23244E] text-[32px] sm:text-[42px] md:text-[50px] lg:text-[clamp(40px,4.44vw,64px)] short:lg:text-[clamp(34px,3.1vw,46px)] leading-[1.25] tracking-normal max-w-186.75"
+          >
+            <span class="block lg:whitespace-nowrap">{{ 'SALES_MANAGEMENT_2.HERO.TITLE_LINE_1' | translate }}</span>
+            <span class="block lg:whitespace-nowrap">{{ 'SALES_MANAGEMENT_2.HERO.TITLE_LINE_2' | translate }}</span>
+            <span class="block lg:whitespace-nowrap">{{ 'SALES_MANAGEMENT_2.HERO.TITLE_LINE_3' | translate }}</span>
+            <span class="block lg:whitespace-nowrap">{{ 'SALES_MANAGEMENT_2.HERO.TITLE_LINE_4' | translate }}</span>
+            <span class="block lg:whitespace-nowrap">{{ 'SALES_MANAGEMENT_2.HERO.TITLE_LINE_5' | translate }}</span>
+          </h1>
+
+          <p
+            class="mt-4 sm:mt-5 short:lg:mt-3.5 font-dm-sans font-normal text-[#23244E] text-[13.5px] sm:text-[14px] leading-[1.35] max-w-172.5"
+          >
+            {{ 'SALES_MANAGEMENT_2.HERO.DESCRIPTION' | translate }}
+          </p>
+
+          <div class="mt-6 sm:mt-7 short:lg:mt-5">
+            <div
+              class="inline-flex items-center gap-2.5 min-h-11.25 px-5 sm:px-6 sm:min-w-93.75 rounded-lg border border-white/80 shadow-[0px_3px_15px_0px_rgba(0,0,0,0.08)]"
+              [style.background]="badgeBackground"
+            >
+              <span class="font-dm-sans font-semibold text-[#23244E] text-[15px] sm:text-[16px] leading-[1.25] tabular-nums">
+                {{ 'SALES_MANAGEMENT_2.HERO.BADGE_NUMBER' | translate }}
+              </span>
+              <span class="font-dm-sans font-semibold text-[#23244E] text-[15px] sm:text-[16px] leading-[1.25]">
+                {{ 'SALES_MANAGEMENT_2.HERO.BADGE_LABEL' | translate }}
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="w-full lg:w-[44%] xl:w-[43%] flex items-center justify-center lg:justify-end">
+          <div
+            class="hero-illustration group relative w-full max-w-80 sm:max-w-100 lg:max-w-115 xl:max-w-140 short:lg:max-w-96 short:xl:max-w-112 aspect-560/505 select-none"
+          >
+            <div
+              class="hero-layer absolute left-[19.8%] top-[-3.0%] w-[60.4%] h-auto z-10 pointer-events-none origin-bottom translate-0 rotate-0 scale-100 transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+            >
+              <img
+                ngSrc="/images/landing/features/2/Group 10279.svg"
+                width="352"
+                height="527"
+                priority
+                draggable="false"
+                [alt]="'SALES_MANAGEMENT_2.HERO.ILLUSTRATION_ALT' | translate"
+                class="w-full h-auto object-contain pointer-events-none rotate-[7deg]"
+              />
+            </div>
+
+            <div
+              class="hero-layer absolute left-[3.0%] top-[35.0%] w-[26.9%] h-auto z-20 pointer-events-none translate-0 rotate-0 scale-100 transition-transform duration-300 ease-out group-hover:rotate-15 group-hover:-translate-x-1 group-hover:scale-105"
+            >
+              <img
+                ngSrc="/images/landing/features/2/Group 10277.svg"
+                width="157"
+                height="158"
+                alt=""
+                aria-hidden="true"
+                draggable="false"
+                class="w-full h-auto object-contain pointer-events-none rotate-[7deg]"
+              />
+            </div>
+
+            <div
+              class="hero-layer absolute left-[-4.1%] top-[24.9%] w-[17.5%] h-auto z-25 pointer-events-none translate-0 rotate-0 scale-100 transition-transform duration-300 ease-out group-hover:-rotate-60 group-hover:scale-110"
+            >
+              <img
+                ngSrc="/images/landing/features/2/Group 10276.svg"
+                width="102"
+                height="102"
+                alt=""
+                aria-hidden="true"
+                draggable="false"
+                class="w-full h-auto object-contain pointer-events-none rotate-[7deg]"
+              />
+            </div>
+
+            <div
+              class="hero-layer absolute left-[47.1%] top-[69.0%] w-[52.9%] h-auto z-20 pointer-events-none origin-bottom translate-0 rotate-0 scale-100 transition-transform duration-300 ease-out group-hover:translate-x-1.5 group-hover:scale-105"
+            >
+              <img
+                ngSrc="/images/landing/features/2/Group 10275.svg"
+                width="308"
+                height="173"
+                alt=""
+                aria-hidden="true"
+                draggable="false"
+                class="w-full h-auto object-contain pointer-events-none rotate-[7deg]"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1534,5 +1534,18 @@
       "TITLE": "Lihat bagaimana alur finance perusahaan\nAnda dapat dijalankan di SOFICloud.",
       "DESCRIPTION": "Mulai dari transaksi operasional, approval, cash control,\nsampai laporan keuangan dan analisa manajemen."
     }
+  },
+  "SALES_MANAGEMENT_2": {
+    "HERO": {
+      "TITLE_LINE_1": "Manajemen Penjualan",
+      "TITLE_LINE_2": "yang Menghubungkan",
+      "TITLE_LINE_3": "Permintaan, Biaya,",
+      "TITLE_LINE_4": "Pemenuhan, dan",
+      "TITLE_LINE_5": "Pendapatan",
+      "DESCRIPTION": "SOFICloud menghubungkan seluruh siklus penjualan secara otomatis mulai dari quotation, Sales Order, alokasi & pemenuhan pesanan, hingga delivery, invoicing, dan monitoring revenue.",
+      "BADGE_NUMBER": "02",
+      "BADGE_LABEL": "Sales & Order Management",
+      "ILLUSTRATION_ALT": "Ilustrasi papan klip pesanan penjualan, roda gigi proses, dan tumpukan dokumen order SOFICloud"
+    }
   }
 }
