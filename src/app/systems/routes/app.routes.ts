@@ -50,4 +50,11 @@ export const routes: Routes = [
         (m) => m.SalesManagement2,
       ),
   },
+  {
+    path: 'procurement-management-3',
+    loadComponent: () =>
+      import('../../pages/features/procurement-management-3/procurement-management-3').then(
+        (m) => m.ProcurementManagement3,
+      ),
+  },
 ];

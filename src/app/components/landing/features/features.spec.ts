@@ -18,6 +18,7 @@ describe('Features', () => {
         provideRouter([
           { path: 'financial-management-1', component: Features },
           { path: 'sales-management-2', component: Features },
+          { path: 'procurement-management-3', component: Features },
         ]),
         provideTranslateService({
           fallbackLang: 'id',
@@ -94,7 +95,7 @@ describe('Features', () => {
     expect(cardParagraphs.length).toBe(0);
   });
 
-  it('should link the first two feature cards to /financial-management-1 and /sales-management-2 and keep #contact anchor behavior for remaining cards', async () => {
+  it('should link the first three feature cards to /financial-management-1, /sales-management-2, and /procurement-management-3 and keep #contact anchor behavior for remaining cards', async () => {
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
     const links = Array.from(compiled.querySelectorAll('article a')) as HTMLAnchorElement[];
@@ -116,12 +117,18 @@ describe('Features', () => {
     expect(router.url).toBe('/sales-management-2');
     expect(anchorSpy).not.toHaveBeenCalled();
 
-    for (const link of links.slice(2)) {
+    expect(links[2].getAttribute('href')).toBe('/procurement-management-3');
+    links[2].click();
+    await fixture.whenStable();
+    expect(router.url).toBe('/procurement-management-3');
+    expect(anchorSpy).not.toHaveBeenCalled();
+
+    for (const link of links.slice(3)) {
       expect(link.getAttribute('href')).toBe('#contact');
     }
 
     const clickEvent = new MouseEvent('click', { bubbles: true, cancelable: true });
-    links[2].dispatchEvent(clickEvent);
+    links[3].dispatchEvent(clickEvent);
     expect(anchorSpy).toHaveBeenCalledWith('contact', clickEvent, true, true);
   });
 
