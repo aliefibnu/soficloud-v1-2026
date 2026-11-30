@@ -1613,6 +1613,53 @@
         "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
         "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
       }
+    },
+    "FUNCTIONAL_DEPTH": {
+      "TITLE_LINE_1": "助力销售精细管控与",
+      "TITLE_LINE_2": "全链路协同的深度功能",
+      "SUBTITLE": "十大核心能力将销售决策从成本定价推进至生产、物流、交付、开票与回款环节。",
+      "CARDS": {
+        "COST_ESTIMATION": {
+          "TITLE": "Cost & Sales Estimation",
+          "DESCRIPTION": "在生成报价单前完成成本估算与销售定价梳理。"
+        },
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing Cost Integration",
+          "DESCRIPTION": "以物料清单、工艺路线及生产成本作为估算 COGS 的核心依据。"
+        },
+        "QUOTATION_SO": {
+          "TITLE": "Quotation & Sales Order Management",
+          "DESCRIPTION": "统一管理报价单、转销售订单、数量、定价、交货排期及订单状态。"
+        },
+        "FLEXIBLE_PRICING": {
+          "TITLE": "Flexible Pricing & Price Category",
+          "DESCRIPTION": "支持多级会计科目、凭证录入、自动过账、总账、试算平衡表、明细账、期间控制与结账。"
+        },
+        "CREDIT_LIMIT": {
+          "TITLE": "Credit Limit & Customer Control",
+          "DESCRIPTION": "在订单继续推进前有效控制客户信用额度与风险敞口。"
+        },
+        "FG_RESERVATION": {
+          "TITLE": "FG Reservation & Availability",
+          "DESCRIPTION": "核查产成品（Finished Goods）可用库存并为指定销售订单预留库存。"
+        },
+        "SO_PRODUCTION": {
+          "TITLE": "SO to Production Planning",
+          "DESCRIPTION": "库存缺口自动进入 SO Unplanned 并直接流转至生产计划模块。"
+        },
+        "LOGISTICS_PACKING": {
+          "TITLE": "Logistics, Container & Packing List",
+          "DESCRIPTION": "在生成交货单（DO）前妥善管理发运准备、集装箱及装箱单据。"
+        },
+        "DELIVERY_INVOICE": {
+          "TITLE": "Delivery, Invoice, Prepaid & Sales Return",
+          "DESCRIPTION": "在一体化交易链路中完整闭环履约交付与开票结算。"
+        },
+        "ORDER_TO_CASH": {
+          "TITLE": "Order-to-Cash Pipeline",
+          "DESCRIPTION": "全流程追踪从报价、履约、开票到应收账款及回款的订单状态。"
+        }
+      }
     }
   }
 }

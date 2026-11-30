@@ -1613,6 +1613,53 @@
         "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
         "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
       }
+    },
+    "FUNCTIONAL_DEPTH": {
+      "TITLE_LINE_1": "統制と連携を実現する",
+      "TITLE_LINE_2": "販売機能の深層設計",
+      "SUBTITLE": "原価・価格決定から生産、物流、納品、請求、回収までを販売意思決定でつなぐ10の機能群。",
+      "CARDS": {
+        "COST_ESTIMATION": {
+          "TITLE": "Cost & Sales Estimation",
+          "DESCRIPTION": "見積書を作成する前に、原価見積と販売価格を正確に組み立てます。"
+        },
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing Cost Integration",
+          "DESCRIPTION": "部品表（BOM）、製造工程（Routing）、生産コストをCOGS見積の基礎として連携します。"
+        },
+        "QUOTATION_SO": {
+          "TITLE": "Quotation & Sales Order Management",
+          "DESCRIPTION": "見積管理、受注への変換、数量・価格・納期スケジュール・注文ステータスを一元管理します。"
+        },
+        "FLEXIBLE_PRICING": {
+          "TITLE": "Flexible Pricing & Price Category",
+          "DESCRIPTION": "マルチレベルCoA、仕訳入力、自動転記、総勘定元帳、試算表、補助元帳、期間管理、決算処理に対応。"
+        },
+        "CREDIT_LIMIT": {
+          "TITLE": "Credit Limit & Customer Control",
+          "DESCRIPTION": "受注処理を進める前に顧客の与信限度額とリスク管理を支援します。"
+        },
+        "FG_RESERVATION": {
+          "TITLE": "FG Reservation & Availability",
+          "DESCRIPTION": "完成品（Finished Goods）の在庫状況を確認し、特定の受注向けに在庫を引当します。"
+        },
+        "SO_PRODUCTION": {
+          "TITLE": "SO to Production Planning",
+          "DESCRIPTION": "在庫不足分はSO Unplannedへ自動計上され、生産計画へ直接引き継がれます。"
+        },
+        "LOGISTICS_PACKING": {
+          "TITLE": "Logistics, Container & Packing List",
+          "DESCRIPTION": "出荷手配、コンテナ管理、パッキングリストを出荷指示書（DO）作成前に整理します。"
+        },
+        "DELIVERY_INVOICE": {
+          "TITLE": "Delivery, Invoice, Prepaid & Sales Return",
+          "DESCRIPTION": "出荷・請求・前受・返品処理を一つの統合された取引フローとして完結させます。"
+        },
+        "ORDER_TO_CASH": {
+          "TITLE": "Order-to-Cash Pipeline",
+          "DESCRIPTION": "見積から入金、出荷、請求、売掛金管理まで受注状況をリアルタイムに追跡します。"
+        }
+      }
     }
   }
 }

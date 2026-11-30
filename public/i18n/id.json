@@ -1613,6 +1613,53 @@
         "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
         "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
       }
+    },
+    "FUNCTIONAL_DEPTH": {
+      "TITLE_LINE_1": "Kedalaman Fungsi Untuk Penjualan",
+      "TITLE_LINE_2": "Yang Terkontrol Dan Terhubung",
+      "SUBTITLE": "Sepuluh capability yang membawa keputusan sales dari cost dan pricing menuju production, logistics, delivery, invoice, dan collection.",
+      "CARDS": {
+        "COST_ESTIMATION": {
+          "TITLE": "Cost & Sales Estimation",
+          "DESCRIPTION": "Menyusun estimasi cost dan harga jual sebelum quotation dibuat."
+        },
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing Cost Integration",
+          "DESCRIPTION": "Material, process routing, dan production cost menjadi dasar estimasi COGS."
+        },
+        "QUOTATION_SO": {
+          "TITLE": "Quotation & Sales Order Management",
+          "DESCRIPTION": "Kelola quotation, konversi ke SO, quantity, pricing, delivery schedule, dan status order."
+        },
+        "FLEXIBLE_PRICING": {
+          "TITLE": "Flexible Pricing & Price Category",
+          "DESCRIPTION": "Multi-Level CoA, Journal Entry, Automatic Posting, General Ledger, Trial Balance, Subsidiary Ledger, Period Control, dan Closing."
+        },
+        "CREDIT_LIMIT": {
+          "TITLE": "Credit Limit & Customer Control",
+          "DESCRIPTION": "Membantu mengontrol credit exposure customer sebelum order dilanjutkan."
+        },
+        "FG_RESERVATION": {
+          "TITLE": "FG Reservation & Availability",
+          "DESCRIPTION": "Cek ketersediaan Finished Goods dan reserve stock untuk Sales Order tertentu."
+        },
+        "SO_PRODUCTION": {
+          "TITLE": "SO to Production Planning",
+          "DESCRIPTION": "Shortage masuk ke SO Unplanned dan diteruskan ke Production Planning."
+        },
+        "LOGISTICS_PACKING": {
+          "TITLE": "Logistics, Container & Packing List",
+          "DESCRIPTION": "Kelola persiapan shipment, container, dan packing list sebelum Delivery Order."
+        },
+        "DELIVERY_INVOICE": {
+          "TITLE": "Delivery, Invoice, Prepaid & Sales Return",
+          "DESCRIPTION": "Fulfillment dan billing lengkap dalam rangkaian transaksi yang terintegrasi."
+        },
+        "ORDER_TO_CASH": {
+          "TITLE": "Order-to-Cash Pipeline",
+          "DESCRIPTION": "Pantau order dari quotation hingga payment, fulfillment, invoice, dan receivable."
+        }
+      }
     }
   }
 }
