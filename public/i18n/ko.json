@@ -1569,7 +1569,7 @@
         "DESCRIPTION": "가용 완제품(Finished Goods)은 즉시 예약할 수 있습니다. 부족분은 SO Unplanned로 이동한 뒤 생산 계획 및 제조로 전달됩니다.",
         "STAGES": {
           "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
-          "FG_AVAILABLE": { "TITLE": "FG Available", "SUBTITLE": "Stock check" },
+          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
           "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
           "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
           "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }

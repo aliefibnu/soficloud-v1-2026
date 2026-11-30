@@ -1569,7 +1569,7 @@
         "DESCRIPTION": "利用可能な完成品（Finished Goods）は即座に引当可能。不足分はSO Unplannedに入り、生産計画および製造へ連携されます。",
         "STAGES": {
           "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
-          "FG_AVAILABLE": { "TITLE": "FG Available", "SUBTITLE": "Stock check" },
+          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
           "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
           "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
           "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
