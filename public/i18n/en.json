@@ -1589,6 +1589,30 @@
           "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
         }
       }
+    },
+    "ONE_ORDER": {
+      "TITLE_LINE_1": "One order becomes the central hub",
+      "TITLE_LINE_2": "connecting inquiry through payment",
+      "SUBTITLE": "Demand, reservation, production requirements, shipment, delivery, invoicing, and payment can all be traced from the exact same process chain.",
+      "CARD_TITLE": "CUSTOMER DEMAND TO REVENUE",
+      "CARD_SUBTITLE": "ORDER-TO-CASH PIPELINE",
+      "PREV_ARIA": "Previous pipeline stage",
+      "NEXT_ARIA": "Next pipeline stage",
+      "STAGES": {
+        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
+        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
+        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
+        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
+        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
+        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
+        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
+        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
+        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
+        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
+        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
+        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
+        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+      }
     }
   }
 }

@@ -1589,6 +1589,30 @@
           "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
         }
       }
+    },
+    "ONE_ORDER": {
+      "TITLE_LINE_1": "하나의 주문이 중심이 되어",
+      "TITLE_LINE_2": "견적 요청부터 수금까지 연결",
+      "SUBTITLE": "수요, 예약, 생산 소요, 선적, 배송, 청구 및 결제를 동일한 단일 프로세스 흐름에서 모두 추적할 수 있습니다.",
+      "CARD_TITLE": "CUSTOMER DEMAND TO REVENUE",
+      "CARD_SUBTITLE": "ORDER-TO-CASH PIPELINE",
+      "PREV_ARIA": "이전 파이프라인 단계",
+      "NEXT_ARIA": "다음 파이프라인 단계",
+      "STAGES": {
+        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
+        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
+        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
+        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
+        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
+        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
+        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
+        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
+        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
+        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
+        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
+        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
+        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+      }
     }
   }
 }
