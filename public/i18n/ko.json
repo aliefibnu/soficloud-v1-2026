@@ -1545,6 +1545,295 @@
       "BADGE_NUMBER": "03",
       "BADGE_LABEL": "구매 및 공급업체 관리",
       "ILLUSTRATION_ALT": "SOFICloud 구매 분석 모니터, 막대 및 꺾은선 그래프, 도넛 차트 일러스트"
+    },
+    "TABS": {
+      "NAV_ARIA_LABEL": "구매 관리 섹션",
+      "BIG_FEATURES": "핵심 기능",
+      "TWELVE_CAPABILITY": "12가지 기능",
+      "P2P_TRACKING": "P2P 추적",
+      "TIMELINESS": "적시성",
+      "CONTROL_CENTER": "통합 제어 센터"
+    },
+    "BIG_FEATURES": {
+      "TITLE": "더 나은 구매 의사결정을 위한\n4가지 핵심 통제 영역",
+      "SUBTITLE": "각 영역은 수요의 출처, 통제되는 프로세스, 구매 확약 전에 활용되는 핵심 정보를 보여줍니다.",
+      "DEMAND_CARD": {
+        "RIBBON_TITLE": "DEMAND-DRIVEN PROCUREMENT",
+        "RIBBON_SUBTITLE": "PLAN",
+        "HEADING": "구매는 실제 현장 수요에서\n출발합니다",
+        "DESCRIPTION": "MRP가 생산 지시에서 부족 수량을 파악하고, 안전 재고 기준이 보충 발주의 기준이 됩니다. 두 경로 모두 구매 요청으로 연결되어 처리됩니다.",
+        "STEPS_ARIA_LABEL": "생산 지시부터 RFQ/PO까지의 구매 수요 흐름",
+        "STEPS": {
+          "MANUFACTURING_ORDER": {
+            "TITLE": "Manufacturing\nOrder",
+            "SUBTITLE": "생산 수요"
+          },
+          "MRP_REQUIREMENT": {
+            "TITLE": "MRP\nRequirement",
+            "SUBTITLE": "자재 소요 산출"
+          },
+          "SHORTAGE": {
+            "TITLE": "Shortage",
+            "SUBTITLE": "순 부족량"
+          },
+          "PURCHASE_REQUISITION": {
+            "TITLE": "Purchase\nRequisition",
+            "SUBTITLE": "공식 구매 요청"
+          },
+          "RFQ_PO": {
+            "TITLE": "RFQ / PO",
+            "SUBTITLE": "구매 실행"
+          }
+        }
+      },
+      "PRICE_CARD": {
+        "RIBBON_TITLE": "SUPPLIER PRICE INTELLIGENCE",
+        "RIBBON_SUBTITLE": "SOURCE",
+        "HEADING": "공급업체 확정 전\n견적 조건을 한눈에 비교",
+        "DESCRIPTION": "RFQ와 공급업체 견적이 입찰 비교표(Bid Tabulation)와 연동되어 단가, MOQ, 결제 조건, 납기를 동시에 검토할 수 있습니다.",
+        "TABLE_ARIA_LABEL": "공급업체 견적 비교",
+        "COLUMNS": {
+          "SUPPLIER": "공급업체",
+          "UNIT_PRICE": "단가",
+          "TERM": "결제 조건",
+          "RESULT": "결과"
+        },
+        "ROWS": {
+          "ROW_1": {
+            "SUPPLIER": "PT Alpha Material",
+            "UNIT_PRICE": "Rp48.500",
+            "TERM": "30 Days",
+            "RESULT": "Best Price"
+          },
+          "ROW_2": {
+            "SUPPLIER": "PT Mitra Industri",
+            "UNIT_PRICE": "Rp49.200",
+            "TERM": "45 Days",
+            "RESULT": "Best Term"
+          },
+          "ROW_3": {
+            "SUPPLIER": "Global Supply",
+            "UNIT_PRICE": "Rp50.100",
+            "TERM": "30 Days",
+            "RESULT": "Review"
+          }
+        }
+      },
+      "GOVERNANCE_CARD": {
+        "RIBBON_TITLE": "GOVERNANCE & ACCOUNTABILITY",
+        "RIBBON_SUBTITLE": "CONTROL",
+        "HEADING": "회사 승인 권한에 따른\n구매 확약 통제",
+        "DESCRIPTION": "워크플로, 승인 권한, 첨부 문서, 공급업체 조건, 승인 이력이 동일한 거래 화면에서 함께 관리됩니다.",
+        "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
+        "BOARD_TITLE": "승인 순서",
+        "STEPS": {
+          "PURCHASING_MANAGER": "구매 관리자",
+          "FINANCE_CONTROLLER": "재무 컨트롤러",
+          "DIRECTOR": "디렉터"
+        }
+      },
+      "VISIBILITY_CARD": {
+        "RIBBON_TITLE": "PROCURE-TO-PAY VISIBILITY",
+        "RIBBON_SUBTITLE": "TRACK",
+        "HEADING": "하나의 거래를 지급 완료까지\n끝까지 추적",
+        "DESCRIPTION": "진행 상태, 미처리 잔액, 입력 지연, 관련 문서를 하나의 Procure-to-Pay 여정에서 확인할 수 있습니다.",
+        "BOARD_EYEBROW": "TRANSACTION",
+        "BOARD_TITLE": "PR-260908-014",
+        "STATUS_COMPLETED": "완료",
+        "METRICS_ARIA_LABEL": "Procure-to-Pay 거래 요약",
+        "METRICS": {
+          "PR_VALUE": {
+            "LABEL": "PR 금액",
+            "VALUE": "Rp100 Jt"
+          },
+          "PO_VALUE": {
+            "LABEL": "PO 금액",
+            "VALUE": "Rp96 Jt"
+          },
+          "RECEIVED": {
+            "LABEL": "입고율",
+            "VALUE": "100%"
+          },
+          "PAID": {
+            "LABEL": "지급액",
+            "VALUE": "Rp96 Jt"
+          }
+        }
+      }
+    },
+    "TWELVE_CAPABILITY": {
+      "TITLE": "계획부터 지급까지 연결하는\n깊이 있는 구매 기능",
+      "SUBTITLE": "수요, 소싱, 발주, 입고, 송장 처리, 거래 통제 및 경영 가시성을 하나로 잇는 핵심 역량",
+      "CARDS": {
+        "MRP_DRIVEN_PURCHASE": {
+          "EYEBROW": "PLAN",
+          "TITLE": "MRP 기반\n구매 소요량",
+          "DESCRIPTION": "생산 지시의 자재 부족분을 구매 소요량으로 자동 연계합니다"
+        },
+        "MINIMUM_STOCK": {
+          "EYEBROW": "REPLENISH",
+          "TITLE": "최소 재고\n보충 발주",
+          "DESCRIPTION": "안전 재고 기준과 재고 파라미터를 바탕으로 구매 수요를 생성합니다"
+        },
+        "PURCHASE_REQUISITION": {
+          "EYEBROW": "REQUEST",
+          "TITLE": "구매 요청(PR)\n관리",
+          "DESCRIPTION": "요청자, 부서, 프로젝트, 품목, 수량 및 구매 필요 내역을 체계적으로 기록합니다"
+        },
+        "REQUEST_FOR_QUOTATION": {
+          "EYEBROW": "SOURCE",
+          "TITLE": "견적 요청\n(RFQ)",
+          "DESCRIPTION": "PR을 공급업체 대상의 문서화된 공식 견적 요청으로 이어갑니다."
+        },
+        "QUOTATION_BID_TABULATION": {
+          "EYEBROW": "COMPARE",
+          "TITLE": "견적 비교 및\n입찰 평가",
+          "DESCRIPTION": "공급업체 견적을 나란히 비교하여 투명한 업체 선정을 지원합니다"
+        },
+        "SUPPLIER_PRODUCT_MAPPING": {
+          "EYEBROW": "MAP",
+          "TITLE": "공급업체-품목\n매핑",
+          "DESCRIPTION": "일관된 소싱을 위해 품목별 주 공급업체 및 우선 공급업체를 매핑합니다"
+        },
+        "SUPPLIER_PRODUCT_ALIAS": {
+          "EYEBROW": "IDENTIFY",
+          "TITLE": "공급업체 품목\n별칭 관리",
+          "DESCRIPTION": "공급업체의 품목 코드와 명칭을 내부 품목 마스터와 정확하게 연결합니다"
+        },
+        "PRICING_DISCOUNT_MOQ": {
+          "EYEBROW": "PRICE",
+          "TITLE": "가격, 할인 및\nMOQ 관리",
+          "DESCRIPTION": "공급업체별 단가, 수량 할인, 최소 주문 수량(MOQ)을 체계적으로 지원합니다"
+        },
+        "CREDIT_PURCHASE_TERMS": {
+          "EYEBROW": "TERMS",
+          "TITLE": "여신 및 구매\n거래 조건",
+          "DESCRIPTION": "여신 한도와 결제 조건을 구매 통제의 기준으로 명확히 적용합니다"
+        },
+        "PO_RECEIVING_CONTROL": {
+          "EYEBROW": "RECEIVE",
+          "TITLE": "발주 및 입고\n통제",
+          "DESCRIPTION": "발주 수량, 입고 수량, 미입고 잔량을 품목 단위까지 정밀하게 추적합니다"
+        },
+        "PROCURE_TO_PAY_TRACKING": {
+          "EYEBROW": "TRACK",
+          "TITLE": "Procure-to-Pay\n전 과정 추적",
+          "DESCRIPTION": "PR, RFQ, PO, GRN, 매입 송장 및 지급까지 하나의 화면에서 연결합니다"
+        },
+        "TIMELINESS_DASHBOARD": {
+          "EYEBROW": "CONTROL",
+          "TITLE": "적시성 및\n대시보드",
+          "DESCRIPTION": "입력 지연, 승인 대기, 미처리 잔량, 납기 지연 및 미결 발주를 손쉽게 모니터링합니다"
+        }
+      }
+    },
+    "P2P_TRACKING": {
+      "TITLE": "하나의 주문이 문의부터 지급까지\n모든 연결의 중심이 됩니다",
+      "SUBTITLE": "수요, 예약, 생산 소요, 선적, 납품, 송장 및 지급까지 동일한 프로세스 흐름에서 추적할 수 있습니다.",
+      "JOURNEY_EYEBROW": "PROCUREMENT JOURNEY",
+      "JOURNEY_CODE": "PR-260908-014",
+      "STEPS_ARIA_LABEL": "구매 요청부터 지급까지의 Procure-to-Pay 단계",
+      "SUMMARY_ARIA_LABEL": "PR-260908-014 거래 요약",
+      "STEPS": {
+        "PURCHASE_REQUISITION": {
+          "TITLE": "구매 요청(PR)",
+          "CODE": "PR-260908",
+          "METRIC": "Rp100.000.000"
+        },
+        "REQUEST_QUOTATION": {
+          "TITLE": "견적 요청(RFQ)",
+          "CODE": "RFQ-260908-009",
+          "METRIC": "3개 공급업체"
+        },
+        "BID_TABULATION": {
+          "TITLE": "입찰 비교표",
+          "CODE": "BT-260908-003",
+          "METRIC": "선정 완료"
+        },
+        "PURCHASE_ORDER": {
+          "TITLE": "발주서(PO)",
+          "CODE": "PO-260908-028",
+          "METRIC": "Rp96.000.000"
+        },
+        "GOODS_RECEIPT": {
+          "TITLE": "입고 검수(GRN)",
+          "CODE": "GRN-260910",
+          "METRIC": "100%"
+        },
+        "SUPPLIER_INVOICE": {
+          "TITLE": "매입 송장",
+          "CODE": "SI-290912-019",
+          "METRIC": "Rp96.000.000"
+        },
+        "PAYMENT": {
+          "TITLE": "지급",
+          "CODE": "PAY-260930-007",
+          "METRIC": "지급 완료"
+        }
+      },
+      "SUMMARY": {
+        "PR_DOC": {
+          "LABEL": "PR-260908",
+          "VALUE": "구매 요청(PR)"
+        },
+        "PO_VALUE": {
+          "LABEL": "PO 금액",
+          "VALUE": "Rp96 Jt"
+        },
+        "RECEIVED": {
+          "LABEL": "입고율",
+          "VALUE": "100%"
+        },
+        "PAID": {
+          "LABEL": "지급액",
+          "VALUE": "Rp96 Jt"
+        }
+      }
+    },
+    "TIMELINESS": {
+      "TITLE": "거래가 발생한 시점과 데이터가\n실제로 기록된 시점을 확인하세요",
+      "SUBTITLE": "Document Date는 실제 업무 일자를, Create Date는 SOFICloud에 거래가 생성된 시점을 보여줍니다. 두 날짜의 차이를 통해 재고, 원가 및 회계 마감에 영향을 미치는 행정 지연을 파악할 수 있습니다.",
+      "TABLE_ARIA_LABEL": "Document Date, Create Date 및 Entry Gap 비교표",
+      "CARDS_ARIA_LABEL": "적시성 모니터링의 세 가지 주요 이점",
+      "COLUMNS": {
+        "DOCUMENT": "DOCUMENT",
+        "DOCUMENT_DATE": "DOCUMENT DATE",
+        "CREATE_DATE": "CREATE DATE",
+        "ENTRY_GAP": "ENTRY GAP"
+      },
+      "ROWS": {
+        "PO": {
+          "DOCUMENT": "PO",
+          "DOCUMENT_DATE": "08 Sep 2026",
+          "CREATE_DATE": "08 Sep 2026",
+          "ENTRY_GAP": "0일"
+        },
+        "GRN": {
+          "DOCUMENT": "GRN",
+          "DOCUMENT_DATE": "10 Sep 2026",
+          "CREATE_DATE": "15 Sep 2026",
+          "ENTRY_GAP": "+5일 지연"
+        },
+        "SUPPLIER_INVOICE": {
+          "DOCUMENT": "매입 송장",
+          "DOCUMENT_DATE": "12 Sep 2026",
+          "CREATE_DATE": "16 Sep 2026",
+          "ENTRY_GAP": "+4일 지연"
+        }
+      },
+      "CARDS": {
+        "CARD_1": {
+          "DESCRIPTION": "입고 검수 및 공급업체 문서의 지연 입력을 감지합니다."
+        },
+        "CARD_2": {
+          "TITLE": "매출채권 및 매입채무",
+          "DESCRIPTION": "AR/AP 연령 분석, 거래처 명세서 및 만기일 분석을 제공합니다."
+        },
+        "CARD_3": {
+          "TITLE": "회계 리포트",
+          "DESCRIPTION": "총계정원장, 시산표, 분개장 및 계정 변동 내역을 지원합니다."
+        }
+      }
     }
   }
 }

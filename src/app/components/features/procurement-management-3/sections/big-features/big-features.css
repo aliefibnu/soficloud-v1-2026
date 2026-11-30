@@ -1,0 +1,136 @@
+.demand-flow-container {
+  container-type: inline-size;
+}
+
+.demand-flow-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.5rem;
+  align-items: stretch;
+}
+
+.demand-flow-item {
+  position: relative;
+}
+
+.demand-flow-connector {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: -0.5rem;
+  inline-size: 0.5rem;
+  transform: translateY(-50%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+@container (inline-size < 460px) {
+  .demand-flow-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.625rem;
+  }
+
+  .demand-flow-connector {
+    display: none;
+  }
+}
+
+.price-table-wrapper {
+  container-type: inline-size;
+}
+
+.price-table {
+  border-collapse: collapse;
+}
+
+@container (inline-size < 420px) {
+  .price-table,
+  .price-table tbody,
+  .price-table tr,
+  .price-table th,
+  .price-table td {
+    display: block;
+    inline-size: 100%;
+  }
+
+  .price-table thead {
+    /* Hide column headers from layout and screen readers; labels are injected per cell via ::before */
+    display: none;
+  }
+
+  .price-row {
+    padding: 0.75rem 1.25rem;
+  }
+
+  .price-cell-supplier,
+  .price-cell-unit,
+  .price-cell-term,
+  .price-cell-result {
+    padding: 0.2rem 0;
+  }
+
+  .price-cell-supplier {
+    padding-bottom: 0.375rem;
+    font-weight: 600;
+  }
+
+  .price-cell-unit,
+  .price-cell-term,
+  .price-cell-result {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: start;
+  }
+
+  .price-cell-unit::before,
+  .price-cell-term::before,
+  .price-cell-result::before {
+    content: attr(data-label) ':';
+    color: #686b82;
+    font-weight: 400;
+  }
+}
+
+.approval-seq-list {
+  --seq-node-size: 2.25rem;
+}
+
+@media (min-width: 640px) {
+  .approval-seq-list {
+    --seq-node-size: 2.5rem;
+  }
+}
+
+.approval-seq-node {
+  inline-size: var(--seq-node-size);
+  block-size: var(--seq-node-size);
+  position: relative;
+  z-index: 1;
+}
+
+.approval-seq-connector {
+  position: absolute;
+  inset-inline-start: calc(var(--seq-node-size) / 2);
+  inset-block-start: calc(var(--seq-node-size) + 0.3125rem);
+  inline-size: 2.5px;
+  block-size: calc(1.75rem - 0.625rem);
+  background-color: #365ad2;
+  border-radius: 9999px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+@media (forced-colors: active) {
+  .result-badge,
+  .visibility-status-badge {
+    border: 1px solid ButtonText;
+  }
+
+  .approval-seq-node {
+    border: 1px solid CanvasText;
+  }
+
+  .approval-seq-connector {
+    background-color: CanvasText;
+  }
+}

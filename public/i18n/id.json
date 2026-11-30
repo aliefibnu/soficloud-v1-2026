@@ -1537,14 +1537,303 @@
   },
   "PROCUREMENT_MANAGEMENT_3": {
     "HERO": {
-      "TITLE_LINE_1": "Smarter",
-      "TITLE_LINE_2": "Procurement. Better",
-      "TITLE_LINE_3": "Sourcing, Stronger",
-      "TITLE_LINE_4": "Control",
+      "TITLE_LINE_1": "Pengadaan Lebih",
+      "TITLE_LINE_2": "Cerdas. Pemilihan",
+      "TITLE_LINE_3": "Vendor Lebih Baik,",
+      "TITLE_LINE_4": "Kontrol Lebih Kuat",
       "DESCRIPTION": "SOFICloud menghubungkan kebutuhan material, supplier sourcing, Purchase Order, receiving, Supplier Invoice hingga pembayaran dalam satu alur Procurement yang terintegrasi, terukur dan mudah ditelusuri.",
       "BADGE_NUMBER": "03",
       "BADGE_LABEL": "Procurement & Vendor Management",
       "ILLUSTRATION_ALT": "Ilustrasi layar analitik pengadaan, grafik batang dan garis, serta diagram donat SOFICloud"
+    },
+    "TABS": {
+      "NAV_ARIA_LABEL": "Bagian manajemen pengadaan",
+      "BIG_FEATURES": "FITUR UTAMA",
+      "TWELVE_CAPABILITY": "12 KAPABILITAS",
+      "P2P_TRACKING": "PELACAKAN P2P",
+      "TIMELINESS": "KETEPATAN WAKTU",
+      "CONTROL_CENTER": "PUSAT KONTROL"
+    },
+    "BIG_FEATURES": {
+      "TITLE": "Empat Kendali Utama Untuk Keputusan\nPembelian Yang Lebih Baik",
+      "SUBTITLE": "Setiap area menunjukkan asal kebutuhan, proses yang dikendalikan, dan informasi yang dipakai sebelum perusahaan membuat purchasing commitment.",
+      "DEMAND_CARD": {
+        "RIBBON_TITLE": "DEMAND-DRIVEN PROCUREMENT",
+        "RIBBON_SUBTITLE": "PLAN",
+        "HEADING": "Procurement dimulai dari kebutuhan\nyang nyata",
+        "DESCRIPTION": "MRP membaca shortage dari Manufacturing Order, sementara minimum stock menjadi dasar replenishment. Keduanya diteruskan ke Purchase Requisition untuk diproses Purchasing.",
+        "STEPS_ARIA_LABEL": "Alur kebutuhan pengadaan dari Manufacturing Order hingga RFQ atau PO",
+        "STEPS": {
+          "MANUFACTURING_ORDER": {
+            "TITLE": "Manufacturing\nOrder",
+            "SUBTITLE": "Production demand"
+          },
+          "MRP_REQUIREMENT": {
+            "TITLE": "MRP\nRequirement",
+            "SUBTITLE": "Material calculation"
+          },
+          "SHORTAGE": {
+            "TITLE": "Shortage",
+            "SUBTITLE": "Net requirement"
+          },
+          "PURCHASE_REQUISITION": {
+            "TITLE": "Purchase\nRequisition",
+            "SUBTITLE": "Formal request"
+          },
+          "RFQ_PO": {
+            "TITLE": "RFQ / PO",
+            "SUBTITLE": "Purchasing action"
+          }
+        }
+      },
+      "PRICE_CARD": {
+        "RIBBON_TITLE": "SUPPLIER PRICE INTELLIGENCE",
+        "RIBBON_SUBTITLE": "SOURCE",
+        "HEADING": "Bandingkan penawaran sebelum\nmenentukan supplier",
+        "DESCRIPTION": "RFQ dan Supplier Quotation terhubung ke Bid Tabulation. Purchasing dapat melihat harga, MOQ, payment term, dan delivery sekaligus.",
+        "TABLE_ARIA_LABEL": "Perbandingan penawaran supplier",
+        "COLUMNS": {
+          "SUPPLIER": "SUPPLIER",
+          "UNIT_PRICE": "UNIT PRICE",
+          "TERM": "TERM",
+          "RESULT": "RESULT"
+        },
+        "ROWS": {
+          "ROW_1": {
+            "SUPPLIER": "PT Alpha Material",
+            "UNIT_PRICE": "Rp48.500",
+            "TERM": "30 Days",
+            "RESULT": "Best Price"
+          },
+          "ROW_2": {
+            "SUPPLIER": "PT Mitra Industri",
+            "UNIT_PRICE": "Rp49.200",
+            "TERM": "45 Days",
+            "RESULT": "Best Term"
+          },
+          "ROW_3": {
+            "SUPPLIER": "Global Supply",
+            "UNIT_PRICE": "Rp50.100",
+            "TERM": "30 Days",
+            "RESULT": "Review"
+          }
+        }
+      },
+      "GOVERNANCE_CARD": {
+        "RIBBON_TITLE": "GOVERNANCE & ACCOUNTABILITY",
+        "RIBBON_SUBTITLE": "CONTROL",
+        "HEADING": "Purchasing commitment mengikuti\notorisasi perusahaan",
+        "DESCRIPTION": "Workflow, authorization level, attachment, supplier terms, dan histori approval tersedia dalam transaksi yang sama.",
+        "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
+        "BOARD_TITLE": "Approval sequence",
+        "STEPS": {
+          "PURCHASING_MANAGER": "Purchasing Manager",
+          "FINANCE_CONTROLLER": "Finance Controller",
+          "DIRECTOR": "Director"
+        }
+      },
+      "VISIBILITY_CARD": {
+        "RIBBON_TITLE": "PROCURE-TO-PAY VISIBILITY",
+        "RIBBON_SUBTITLE": "TRACK",
+        "HEADING": "Satu transaksi dapat ditelusuri\nsampai pembayaran",
+        "DESCRIPTION": "Status, outstanding, keterlambatan entry, dan dokumen terkait tersedia dalam satu journey Procure-to-Pay.",
+        "BOARD_EYEBROW": "TRANSACTION",
+        "BOARD_TITLE": "PR-260908-014",
+        "STATUS_COMPLETED": "Completed",
+        "METRICS_ARIA_LABEL": "Ringkasan nilai transaksi Procure-to-Pay",
+        "METRICS": {
+          "PR_VALUE": {
+            "LABEL": "PR Value",
+            "VALUE": "Rp100 Jt"
+          },
+          "PO_VALUE": {
+            "LABEL": "PO Value",
+            "VALUE": "Rp96 Jt"
+          },
+          "RECEIVED": {
+            "LABEL": "Received",
+            "VALUE": "100%"
+          },
+          "PAID": {
+            "LABEL": "Paid",
+            "VALUE": "Rp96 Jt"
+          }
+        }
+      }
+    },
+    "TWELVE_CAPABILITY": {
+      "TITLE": "Kedalaman Fungsi Dari Perencanaan\nHingga Pembayaran",
+      "SUBTITLE": "Kapabilitas yang menghubungkan demand, sourcing, purchasing, receiving, invoice, kontrol transaksi, dan management visibility",
+      "CARDS": {
+        "MRP_DRIVEN_PURCHASE": {
+          "EYEBROW": "PLAN",
+          "TITLE": "MRP-Driven Purchase\nRequirement",
+          "DESCRIPTION": "Shortage material dari Manufacturing Order diteruskan sebagai purchase requirement"
+        },
+        "MINIMUM_STOCK": {
+          "EYEBROW": "REPLENISH",
+          "TITLE": "Minimum Stock\nReplenishment",
+          "DESCRIPTION": "Kebutuhan pembelian terbentuk dari minimum stock atau parameter persediaan"
+        },
+        "PURCHASE_REQUISITION": {
+          "EYEBROW": "REQUEST",
+          "TITLE": "Purchase Requisition\nManagement",
+          "DESCRIPTION": "PR mencatat requester, department, project, item, quantity, dan kebutuhan pembelian"
+        },
+        "REQUEST_FOR_QUOTATION": {
+          "EYEBROW": "SOURCE",
+          "TITLE": "Request for\nQuotation",
+          "DESCRIPTION": "RFQ melanjutkan PR menjadi permintaan penawaran supplier yang terdokumentasi."
+        },
+        "QUOTATION_BID_TABULATION": {
+          "EYEBROW": "COMPARE",
+          "TITLE": "Quotation & Bid\nTabulation",
+          "DESCRIPTION": "Penawaran supplier dibandingkan untuk mendukung pemilihan secara transparan"
+        },
+        "SUPPLIER_PRODUCT_MAPPING": {
+          "EYEBROW": "MAP",
+          "TITLE": "Supplier-Product\nMapping",
+          "DESCRIPTION": "Produk dipetakan ke main atau preferred supplier untuk konsistensi sourcing"
+        },
+        "SUPPLIER_PRODUCT_ALIAS": {
+          "EYEBROW": "IDENTIFY",
+          "TITLE": "Supplier Product\nAlias",
+          "DESCRIPTION": "Kode atau nama produk supplier tetap terhubung ke internal item master"
+        },
+        "PRICING_DISCOUNT_MOQ": {
+          "EYEBROW": "PRICE",
+          "TITLE": "Pricing, Discount &\nMOQ",
+          "DESCRIPTION": "Harga per supplier mendukung quantity discount dan Minimum Order Quantity"
+        },
+        "CREDIT_PURCHASE_TERMS": {
+          "EYEBROW": "TERMS",
+          "TITLE": "Credit & Purchase\nTerms",
+          "DESCRIPTION": "Credit dan payment terms tersedia sebagai dasar kontrol purchasing"
+        },
+        "PO_RECEIVING_CONTROL": {
+          "EYEBROW": "RECEIVE",
+          "TITLE": "PO & Receiving\nControl",
+          "DESCRIPTION": "Ordered, received, dan outstanding quantity dipantau sampai level item"
+        },
+        "PROCURE_TO_PAY_TRACKING": {
+          "EYEBROW": "TRACK",
+          "TITLE": "Procure-to-Pay\nTracking",
+          "DESCRIPTION": "PR, RFQ, PO, GRN, Supplier Invoice, dan Payment terhubung dalam satu view"
+        },
+        "TIMELINESS_DASHBOARD": {
+          "EYEBROW": "CONTROL",
+          "TITLE": "Timeliness &\nDashboard",
+          "DESCRIPTION": "Late entry, approval, outstanding, delay, dan open commitment mudah dipantau"
+        }
+      }
+    },
+    "P2P_TRACKING": {
+      "TITLE": "Satu order menjadi pusat keterhubungan\ndari inquiry hingga payment",
+      "SUBTITLE": "Demand, reservation, production requirement, shipment, delivery, invoice, dan payment dapat ditelusuri dari rangkaian proses yang sama.",
+      "JOURNEY_EYEBROW": "PROCUREMENT JOURNEY",
+      "JOURNEY_CODE": "PR-260908-014",
+      "STEPS_ARIA_LABEL": "Tahapan alur Procure-to-Pay dari Purchase Requisition hingga Payment",
+      "SUMMARY_ARIA_LABEL": "Ringkasan status transaksi PR-260908-014",
+      "STEPS": {
+        "PURCHASE_REQUISITION": {
+          "TITLE": "Purchase Requisition",
+          "CODE": "PR-260908",
+          "METRIC": "Rp100.000.000"
+        },
+        "REQUEST_QUOTATION": {
+          "TITLE": "Request Quotation",
+          "CODE": "RFQ-260908-009",
+          "METRIC": "3 Suppliers"
+        },
+        "BID_TABULATION": {
+          "TITLE": "Bid Tabulation",
+          "CODE": "BT-260908-003",
+          "METRIC": "Selected"
+        },
+        "PURCHASE_ORDER": {
+          "TITLE": "Purchase Order",
+          "CODE": "PO-260908-028",
+          "METRIC": "Rp96.000.000"
+        },
+        "GOODS_RECEIPT": {
+          "TITLE": "Goods Receipt",
+          "CODE": "GRN-260910",
+          "METRIC": "100%"
+        },
+        "SUPPLIER_INVOICE": {
+          "TITLE": "Supplier Invoice",
+          "CODE": "SI-290912-019",
+          "METRIC": "Rp96.000.000"
+        },
+        "PAYMENT": {
+          "TITLE": "Payment",
+          "CODE": "PAY-260930-007",
+          "METRIC": "Paid"
+        }
+      },
+      "SUMMARY": {
+        "PR_DOC": {
+          "LABEL": "PR-260908",
+          "VALUE": "Purchase Requisition"
+        },
+        "PO_VALUE": {
+          "LABEL": "PO VALUE",
+          "VALUE": "Rp96 Jt"
+        },
+        "RECEIVED": {
+          "LABEL": "RECEIVED",
+          "VALUE": "100%"
+        },
+        "PAID": {
+          "LABEL": "PAID",
+          "VALUE": "Rp96 Jt"
+        }
+      }
+    },
+    "TIMELINESS": {
+      "TITLE": "Ketahui Kapan Transaksi Terjadi Dan Kapan\nData Benar-benar Dicatat",
+      "SUBTITLE": "Document Date menunjukkan tanggal bisnis. Create Date menunjukkan waktu transaksi dibuat di SOFICloud. Selisihnya membantu management melihat keterlambatan administrasi yang memengaruhi stock, costing, dan accounting cut-off.",
+      "TABLE_ARIA_LABEL": "Perbandingan Document Date, Create Date, dan Entry Gap",
+      "CARDS_ARIA_LABEL": "Tiga manfaat utama pemantauan ketepatan waktu",
+      "COLUMNS": {
+        "DOCUMENT": "DOCUMENT",
+        "DOCUMENT_DATE": "DOCUMENT DATE",
+        "CREATE_DATE": "CREATE DATE",
+        "ENTRY_GAP": "ENTRY GAP"
+      },
+      "ROWS": {
+        "PO": {
+          "DOCUMENT": "PO",
+          "DOCUMENT_DATE": "08 Sep 2026",
+          "CREATE_DATE": "08 Sep 2026",
+          "ENTRY_GAP": "0 Day"
+        },
+        "GRN": {
+          "DOCUMENT": "GRN",
+          "DOCUMENT_DATE": "10 Sep 2026",
+          "CREATE_DATE": "15 Sep 2026",
+          "ENTRY_GAP": "+5 Days Late"
+        },
+        "SUPPLIER_INVOICE": {
+          "DOCUMENT": "Supplier Invoice",
+          "DOCUMENT_DATE": "12 Sep 2026",
+          "CREATE_DATE": "16 Sep 2026",
+          "ENTRY_GAP": "+4 Days Late"
+        }
+      },
+      "CARDS": {
+        "CARD_1": {
+          "DESCRIPTION": "Mendeteksi late entry penerimaan barang dan dokumen supplier."
+        },
+        "CARD_2": {
+          "TITLE": "Receivable & Payable",
+          "DESCRIPTION": "AR/AP Aging, Customer/Supplier Statement, dan Due Date Analysis."
+        },
+        "CARD_3": {
+          "TITLE": "Accounting Reports",
+          "DESCRIPTION": "General Ledger, Trial Balance, Journal Listing, dan Account Movement."
+        }
+      }
     }
   }
 }

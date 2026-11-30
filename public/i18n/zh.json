@@ -1545,6 +1545,295 @@
       "BADGE_NUMBER": "03",
       "BADGE_LABEL": "采购与供应商管理",
       "ILLUSTRATION_ALT": "SOFICloud 采购分析显示器、柱状折线图与环形图插图"
+    },
+    "TABS": {
+      "NAV_ARIA_LABEL": "采购管理板块",
+      "BIG_FEATURES": "核心亮点",
+      "TWELVE_CAPABILITY": "12项核心能力",
+      "P2P_TRACKING": "P2P 追踪",
+      "TIMELINESS": "时效控制",
+      "CONTROL_CENTER": "控制中心"
+    },
+    "BIG_FEATURES": {
+      "TITLE": "助力更优采购决策的\n四大核心控制",
+      "SUBTITLE": "每个板块都清晰展示需求来源、受控流程，以及企业在下达采购承诺前所需的关键信息。",
+      "DEMAND_CARD": {
+        "RIBBON_TITLE": "DEMAND-DRIVEN PROCUREMENT",
+        "RIBBON_SUBTITLE": "PLAN",
+        "HEADING": "采购始于真实业务需求",
+        "DESCRIPTION": "MRP 自动读取制造订单的物料短缺，同时安全库存作为补货依据。两者均流转至采购申请，由采购团队统一处理。",
+        "STEPS_ARIA_LABEL": "从制造订单到 RFQ 或 PO 的采购需求流程",
+        "STEPS": {
+          "MANUFACTURING_ORDER": {
+            "TITLE": "Manufacturing\nOrder",
+            "SUBTITLE": "生产需求"
+          },
+          "MRP_REQUIREMENT": {
+            "TITLE": "MRP\nRequirement",
+            "SUBTITLE": "物料需求计算"
+          },
+          "SHORTAGE": {
+            "TITLE": "Shortage",
+            "SUBTITLE": "净缺口"
+          },
+          "PURCHASE_REQUISITION": {
+            "TITLE": "Purchase\nRequisition",
+            "SUBTITLE": "正式请购"
+          },
+          "RFQ_PO": {
+            "TITLE": "RFQ / PO",
+            "SUBTITLE": "采购执行"
+          }
+        }
+      },
+      "PRICE_CARD": {
+        "RIBBON_TITLE": "SUPPLIER PRICE INTELLIGENCE",
+        "RIBBON_SUBTITLE": "SOURCE",
+        "HEADING": "选定供应商前全面比价",
+        "DESCRIPTION": "询价单与供应商报价直连比价表，采购团队可同步对比单价、最小起订量、付款账期及交期。",
+        "TABLE_ARIA_LABEL": "供应商报价对比",
+        "COLUMNS": {
+          "SUPPLIER": "供应商",
+          "UNIT_PRICE": "单价",
+          "TERM": "账期",
+          "RESULT": "结果"
+        },
+        "ROWS": {
+          "ROW_1": {
+            "SUPPLIER": "PT Alpha Material",
+            "UNIT_PRICE": "Rp48.500",
+            "TERM": "30 Days",
+            "RESULT": "Best Price"
+          },
+          "ROW_2": {
+            "SUPPLIER": "PT Mitra Industri",
+            "UNIT_PRICE": "Rp49.200",
+            "TERM": "45 Days",
+            "RESULT": "Best Term"
+          },
+          "ROW_3": {
+            "SUPPLIER": "Global Supply",
+            "UNIT_PRICE": "Rp50.100",
+            "TERM": "30 Days",
+            "RESULT": "Review"
+          }
+        }
+      },
+      "GOVERNANCE_CARD": {
+        "RIBBON_TITLE": "GOVERNANCE & ACCOUNTABILITY",
+        "RIBBON_SUBTITLE": "CONTROL",
+        "HEADING": "采购承诺严格遵循\n企业授权体系",
+        "DESCRIPTION": "审批流程、授权层级、附件、供应商条款与审批历史全部集中记录在同一笔业务单据中。",
+        "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
+        "BOARD_TITLE": "审批流程",
+        "STEPS": {
+          "PURCHASING_MANAGER": "采购经理",
+          "FINANCE_CONTROLLER": "财务总监",
+          "DIRECTOR": "董事"
+        }
+      },
+      "VISIBILITY_CARD": {
+        "RIBBON_TITLE": "PROCURE-TO-PAY VISIBILITY",
+        "RIBBON_SUBTITLE": "TRACK",
+        "HEADING": "单笔交易全流程可追溯\n直至付款完成",
+        "DESCRIPTION": "单据状态、未清余额、录入延迟及相关单证均在统一的采购到付款（P2P）链路中清晰呈现。",
+        "BOARD_EYEBROW": "TRANSACTION",
+        "BOARD_TITLE": "PR-260908-014",
+        "STATUS_COMPLETED": "已完成",
+        "METRICS_ARIA_LABEL": "采购到付款交易汇总",
+        "METRICS": {
+          "PR_VALUE": {
+            "LABEL": "请购金额",
+            "VALUE": "Rp100 Jt"
+          },
+          "PO_VALUE": {
+            "LABEL": "订单金额",
+            "VALUE": "Rp96 Jt"
+          },
+          "RECEIVED": {
+            "LABEL": "已收货",
+            "VALUE": "100%"
+          },
+          "PAID": {
+            "LABEL": "已付款",
+            "VALUE": "Rp96 Jt"
+          }
+        }
+      }
+    },
+    "TWELVE_CAPABILITY": {
+      "TITLE": "从计划到付款的\n深度采购功能",
+      "SUBTITLE": "贯通需求、寻源、采购、收货、发票、交易控制与管理层可视化的核心能力",
+      "CARDS": {
+        "MRP_DRIVEN_PURCHASE": {
+          "EYEBROW": "PLAN",
+          "TITLE": "MRP 驱动的\n采购需求",
+          "DESCRIPTION": "自动将制造订单的物料缺口转化为采购需求"
+        },
+        "MINIMUM_STOCK": {
+          "EYEBROW": "REPLENISH",
+          "TITLE": "安全库存\n自动补货",
+          "DESCRIPTION": "依据最小库存阈值与库存参数自动生成采购需求"
+        },
+        "PURCHASE_REQUISITION": {
+          "EYEBROW": "REQUEST",
+          "TITLE": "请购单（PR）\n管理",
+          "DESCRIPTION": "完整记录申请人、部门、项目、物料、数量及采购需求"
+        },
+        "REQUEST_FOR_QUOTATION": {
+          "EYEBROW": "SOURCE",
+          "TITLE": "询价单\n（RFQ）",
+          "DESCRIPTION": "将请购单流转为规范留痕的供应商询价请求。"
+        },
+        "QUOTATION_BID_TABULATION": {
+          "EYEBROW": "COMPARE",
+          "TITLE": "报价与\n比价核价",
+          "DESCRIPTION": "横向对比多家供应商报价，支撑公开透明的供应商决策"
+        },
+        "SUPPLIER_PRODUCT_MAPPING": {
+          "EYEBROW": "MAP",
+          "TITLE": "供应商-物料\n映射关系",
+          "DESCRIPTION": "为物料绑定主供或优选供应商，保障寻源一致性"
+        },
+        "SUPPLIER_PRODUCT_ALIAS": {
+          "EYEBROW": "IDENTIFY",
+          "TITLE": "供应商物料\n别名管理",
+          "DESCRIPTION": "将供应商物料编码和名称与企业内部物料主数据精准关联"
+        },
+        "PRICING_DISCOUNT_MOQ": {
+          "EYEBROW": "PRICE",
+          "TITLE": "价格、折扣与\nMOQ 管控",
+          "DESCRIPTION": "按供应商维度支持阶梯数量折扣与最小起订量（MOQ）设置"
+        },
+        "CREDIT_PURCHASE_TERMS": {
+          "EYEBROW": "TERMS",
+          "TITLE": "信用与采购\n条款控制",
+          "DESCRIPTION": "将信用额度与付款条款固化为采购风控基准"
+        },
+        "PO_RECEIVING_CONTROL": {
+          "EYEBROW": "RECEIVE",
+          "TITLE": "采购订单与\n收货管控",
+          "DESCRIPTION": "按明细物料级实时追踪已订购、已收货与未清数量"
+        },
+        "PROCURE_TO_PAY_TRACKING": {
+          "EYEBROW": "TRACK",
+          "TITLE": "采购到付款\n全链路追踪",
+          "DESCRIPTION": "在一个视图中打通请购、询价、订单、收货、发票与付款"
+        },
+        "TIMELINESS_DASHBOARD": {
+          "EYEBROW": "CONTROL",
+          "TITLE": "时效监控与\n管理看板",
+          "DESCRIPTION": "轻松掌握延迟录入、待审批、未清项、交期延误与未结承诺"
+        }
+      }
+    },
+    "P2P_TRACKING": {
+      "TITLE": "一张订单成为从询价到付款的\n全链路协同核心",
+      "SUBTITLE": "需求、预留、生产物料需求、发运、交付、发票及付款均可在同一业务链条中完整追溯。",
+      "JOURNEY_EYEBROW": "PROCUREMENT JOURNEY",
+      "JOURNEY_CODE": "PR-260908-014",
+      "STEPS_ARIA_LABEL": "从请购单到付款的采购到付款全流程步骤",
+      "SUMMARY_ARIA_LABEL": "PR-260908-014 交易状态汇总",
+      "STEPS": {
+        "PURCHASE_REQUISITION": {
+          "TITLE": "请购单（PR）",
+          "CODE": "PR-260908",
+          "METRIC": "Rp100.000.000"
+        },
+        "REQUEST_QUOTATION": {
+          "TITLE": "询价单（RFQ）",
+          "CODE": "RFQ-260908-009",
+          "METRIC": "3 家供应商"
+        },
+        "BID_TABULATION": {
+          "TITLE": "比价核价",
+          "CODE": "BT-260908-003",
+          "METRIC": "已选定"
+        },
+        "PURCHASE_ORDER": {
+          "TITLE": "采购订单（PO）",
+          "CODE": "PO-260908-028",
+          "METRIC": "Rp96.000.000"
+        },
+        "GOODS_RECEIPT": {
+          "TITLE": "收货入库（GRN）",
+          "CODE": "GRN-260910",
+          "METRIC": "100%"
+        },
+        "SUPPLIER_INVOICE": {
+          "TITLE": "供应商发票",
+          "CODE": "SI-290912-019",
+          "METRIC": "Rp96.000.000"
+        },
+        "PAYMENT": {
+          "TITLE": "付款",
+          "CODE": "PAY-260930-007",
+          "METRIC": "已付款"
+        }
+      },
+      "SUMMARY": {
+        "PR_DOC": {
+          "LABEL": "PR-260908",
+          "VALUE": "请购单（PR）"
+        },
+        "PO_VALUE": {
+          "LABEL": "订单金额",
+          "VALUE": "Rp96 Jt"
+        },
+        "RECEIVED": {
+          "LABEL": "已收货",
+          "VALUE": "100%"
+        },
+        "PAID": {
+          "LABEL": "已付款",
+          "VALUE": "Rp96 Jt"
+        }
+      }
+    },
+    "TIMELINESS": {
+      "TITLE": "掌握交易发生时间与数据\n实际录入时间",
+      "SUBTITLE": "Document Date 显示业务日期，Create Date 显示交易在 SOFICloud 中创建的时间。两者差值帮助管理层及时发现影响库存、成本核算与会计结账的录入延迟。",
+      "TABLE_ARIA_LABEL": "Document Date、Create Date 与 Entry Gap 对比表",
+      "CARDS_ARIA_LABEL": "时效性监控的三项核心价值",
+      "COLUMNS": {
+        "DOCUMENT": "DOCUMENT",
+        "DOCUMENT_DATE": "DOCUMENT DATE",
+        "CREATE_DATE": "CREATE DATE",
+        "ENTRY_GAP": "ENTRY GAP"
+      },
+      "ROWS": {
+        "PO": {
+          "DOCUMENT": "PO",
+          "DOCUMENT_DATE": "08 Sep 2026",
+          "CREATE_DATE": "08 Sep 2026",
+          "ENTRY_GAP": "0天"
+        },
+        "GRN": {
+          "DOCUMENT": "GRN",
+          "DOCUMENT_DATE": "10 Sep 2026",
+          "CREATE_DATE": "15 Sep 2026",
+          "ENTRY_GAP": "+5天延迟"
+        },
+        "SUPPLIER_INVOICE": {
+          "DOCUMENT": "供应商发票",
+          "DOCUMENT_DATE": "12 Sep 2026",
+          "CREATE_DATE": "16 Sep 2026",
+          "ENTRY_GAP": "+4天延迟"
+        }
+      },
+      "CARDS": {
+        "CARD_1": {
+          "DESCRIPTION": "自动识别收货入库及供应商单据的延迟录入。"
+        },
+        "CARD_2": {
+          "TITLE": "应收与应付",
+          "DESCRIPTION": "涵盖 AR/AP 账龄分析、客户/供应商对账单及到期日分析。"
+        },
+        "CARD_3": {
+          "TITLE": "财务会计报表",
+          "DESCRIPTION": "提供总账、试算平衡表、日记账清单及科目明细变动。"
+        }
+      }
     }
   }
 }

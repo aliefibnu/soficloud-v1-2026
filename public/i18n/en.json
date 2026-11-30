@@ -1545,6 +1545,295 @@
       "BADGE_NUMBER": "03",
       "BADGE_LABEL": "Procurement & Vendor Management",
       "ILLUSTRATION_ALT": "Illustration of SOFICloud procurement analytics monitor, bar and line charts, and donut chart"
+    },
+    "TABS": {
+      "NAV_ARIA_LABEL": "Procurement management sections",
+      "BIG_FEATURES": "BIG FEATURES",
+      "TWELVE_CAPABILITY": "12 CAPABILITY",
+      "P2P_TRACKING": "P2P TRACKING",
+      "TIMELINESS": "TIMELINESS",
+      "CONTROL_CENTER": "CONTROL CENTER"
+    },
+    "BIG_FEATURES": {
+      "TITLE": "Four Key Controls For Better\nPurchasing Decisions",
+      "SUBTITLE": "Each area highlights where demand originates, which processes are governed, and what data informs every purchasing commitment.",
+      "DEMAND_CARD": {
+        "RIBBON_TITLE": "DEMAND-DRIVEN PROCUREMENT",
+        "RIBBON_SUBTITLE": "PLAN",
+        "HEADING": "Procurement starts from real\noperational demand",
+        "DESCRIPTION": "MRP reads shortages from Manufacturing Orders, while minimum stock triggers replenishment. Both flow into Purchase Requisitions for Purchasing to process.",
+        "STEPS_ARIA_LABEL": "Procurement demand flow from Manufacturing Order to RFQ or PO",
+        "STEPS": {
+          "MANUFACTURING_ORDER": {
+            "TITLE": "Manufacturing\nOrder",
+            "SUBTITLE": "Production demand"
+          },
+          "MRP_REQUIREMENT": {
+            "TITLE": "MRP\nRequirement",
+            "SUBTITLE": "Material calculation"
+          },
+          "SHORTAGE": {
+            "TITLE": "Shortage",
+            "SUBTITLE": "Net requirement"
+          },
+          "PURCHASE_REQUISITION": {
+            "TITLE": "Purchase\nRequisition",
+            "SUBTITLE": "Formal request"
+          },
+          "RFQ_PO": {
+            "TITLE": "RFQ / PO",
+            "SUBTITLE": "Purchasing action"
+          }
+        }
+      },
+      "PRICE_CARD": {
+        "RIBBON_TITLE": "SUPPLIER PRICE INTELLIGENCE",
+        "RIBBON_SUBTITLE": "SOURCE",
+        "HEADING": "Compare supplier quotes before\nselecting a vendor",
+        "DESCRIPTION": "RFQs and Supplier Quotations feed directly into Bid Tabulation. Purchasing teams review unit price, MOQ, payment terms, and delivery side by side.",
+        "TABLE_ARIA_LABEL": "Supplier quote comparison",
+        "COLUMNS": {
+          "SUPPLIER": "SUPPLIER",
+          "UNIT_PRICE": "UNIT PRICE",
+          "TERM": "TERM",
+          "RESULT": "RESULT"
+        },
+        "ROWS": {
+          "ROW_1": {
+            "SUPPLIER": "PT Alpha Material",
+            "UNIT_PRICE": "Rp48.500",
+            "TERM": "30 Days",
+            "RESULT": "Best Price"
+          },
+          "ROW_2": {
+            "SUPPLIER": "PT Mitra Industri",
+            "UNIT_PRICE": "Rp49.200",
+            "TERM": "45 Days",
+            "RESULT": "Best Term"
+          },
+          "ROW_3": {
+            "SUPPLIER": "Global Supply",
+            "UNIT_PRICE": "Rp50.100",
+            "TERM": "30 Days",
+            "RESULT": "Review"
+          }
+        }
+      },
+      "GOVERNANCE_CARD": {
+        "RIBBON_TITLE": "GOVERNANCE & ACCOUNTABILITY",
+        "RIBBON_SUBTITLE": "CONTROL",
+        "HEADING": "Purchasing commitments follow\ncompany authorization",
+        "DESCRIPTION": "Workflows, authorization levels, attachments, supplier terms, and approval history stay together within the same transaction.",
+        "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
+        "BOARD_TITLE": "Approval sequence",
+        "STEPS": {
+          "PURCHASING_MANAGER": "Purchasing Manager",
+          "FINANCE_CONTROLLER": "Finance Controller",
+          "DIRECTOR": "Director"
+        }
+      },
+      "VISIBILITY_CARD": {
+        "RIBBON_TITLE": "PROCURE-TO-PAY VISIBILITY",
+        "RIBBON_SUBTITLE": "TRACK",
+        "HEADING": "Trace every transaction all the\nway to payment",
+        "DESCRIPTION": "Status, outstanding balances, entry delays, and linked documents are all accessible within one Procure-to-Pay journey.",
+        "BOARD_EYEBROW": "TRANSACTION",
+        "BOARD_TITLE": "PR-260908-014",
+        "STATUS_COMPLETED": "Completed",
+        "METRICS_ARIA_LABEL": "Procure-to-Pay transaction summary",
+        "METRICS": {
+          "PR_VALUE": {
+            "LABEL": "PR Value",
+            "VALUE": "Rp100 Jt"
+          },
+          "PO_VALUE": {
+            "LABEL": "PO Value",
+            "VALUE": "Rp96 Jt"
+          },
+          "RECEIVED": {
+            "LABEL": "Received",
+            "VALUE": "100%"
+          },
+          "PAID": {
+            "LABEL": "Paid",
+            "VALUE": "Rp96 Jt"
+          }
+        }
+      }
+    },
+    "TWELVE_CAPABILITY": {
+      "TITLE": "Functional Depth From Planning\nTo Payment",
+      "SUBTITLE": "Capabilities connecting demand, sourcing, purchasing, receiving, invoicing, transaction control, and management visibility",
+      "CARDS": {
+        "MRP_DRIVEN_PURCHASE": {
+          "EYEBROW": "PLAN",
+          "TITLE": "MRP-Driven Purchase\nRequirement",
+          "DESCRIPTION": "Material shortages from Manufacturing Orders are forwarded automatically as purchase requirements"
+        },
+        "MINIMUM_STOCK": {
+          "EYEBROW": "REPLENISH",
+          "TITLE": "Minimum Stock\nReplenishment",
+          "DESCRIPTION": "Purchasing demand is generated from minimum stock levels or inventory parameters"
+        },
+        "PURCHASE_REQUISITION": {
+          "EYEBROW": "REQUEST",
+          "TITLE": "Purchase Requisition\nManagement",
+          "DESCRIPTION": "PR records the requester, department, project, item, quantity, and purchasing need"
+        },
+        "REQUEST_FOR_QUOTATION": {
+          "EYEBROW": "SOURCE",
+          "TITLE": "Request for\nQuotation",
+          "DESCRIPTION": "RFQ converts PRs into structured, documented supplier quotation requests."
+        },
+        "QUOTATION_BID_TABULATION": {
+          "EYEBROW": "COMPARE",
+          "TITLE": "Quotation & Bid\nTabulation",
+          "DESCRIPTION": "Supplier quotations are compared side by side to support transparent vendor selection"
+        },
+        "SUPPLIER_PRODUCT_MAPPING": {
+          "EYEBROW": "MAP",
+          "TITLE": "Supplier-Product\nMapping",
+          "DESCRIPTION": "Products are mapped to primary or preferred suppliers for consistent sourcing"
+        },
+        "SUPPLIER_PRODUCT_ALIAS": {
+          "EYEBROW": "IDENTIFY",
+          "TITLE": "Supplier Product\nAlias",
+          "DESCRIPTION": "Supplier product codes and names stay linked directly to the internal item master"
+        },
+        "PRICING_DISCOUNT_MOQ": {
+          "EYEBROW": "PRICE",
+          "TITLE": "Pricing, Discount &\nMOQ",
+          "DESCRIPTION": "Per-supplier pricing supports quantity discounts and Minimum Order Quantities"
+        },
+        "CREDIT_PURCHASE_TERMS": {
+          "EYEBROW": "TERMS",
+          "TITLE": "Credit & Purchase\nTerms",
+          "DESCRIPTION": "Credit limits and payment terms serve as the baseline for purchasing control"
+        },
+        "PO_RECEIVING_CONTROL": {
+          "EYEBROW": "RECEIVE",
+          "TITLE": "PO & Receiving\nControl",
+          "DESCRIPTION": "Ordered, received, and outstanding quantities are monitored down to the item level"
+        },
+        "PROCURE_TO_PAY_TRACKING": {
+          "EYEBROW": "TRACK",
+          "TITLE": "Procure-to-Pay\nTracking",
+          "DESCRIPTION": "PR, RFQ, PO, GRN, Supplier Invoice, and Payment connect in one unified view"
+        },
+        "TIMELINESS_DASHBOARD": {
+          "EYEBROW": "CONTROL",
+          "TITLE": "Timeliness &\nDashboard",
+          "DESCRIPTION": "Late entries, approvals, outstanding items, delays, and open commitments stay easy to monitor"
+        }
+      }
+    },
+    "P2P_TRACKING": {
+      "TITLE": "One order becomes the central link\nfrom inquiry to payment",
+      "SUBTITLE": "Demand, reservations, production requirements, shipments, deliveries, invoices, and payments stay traceable across the same workflow.",
+      "JOURNEY_EYEBROW": "PROCUREMENT JOURNEY",
+      "JOURNEY_CODE": "PR-260908-014",
+      "STEPS_ARIA_LABEL": "Procure-to-Pay workflow steps from Purchase Requisition to Payment",
+      "SUMMARY_ARIA_LABEL": "Transaction summary for PR-260908-014",
+      "STEPS": {
+        "PURCHASE_REQUISITION": {
+          "TITLE": "Purchase Requisition",
+          "CODE": "PR-260908",
+          "METRIC": "Rp100.000.000"
+        },
+        "REQUEST_QUOTATION": {
+          "TITLE": "Request Quotation",
+          "CODE": "RFQ-260908-009",
+          "METRIC": "3 Suppliers"
+        },
+        "BID_TABULATION": {
+          "TITLE": "Bid Tabulation",
+          "CODE": "BT-260908-003",
+          "METRIC": "Selected"
+        },
+        "PURCHASE_ORDER": {
+          "TITLE": "Purchase Order",
+          "CODE": "PO-260908-028",
+          "METRIC": "Rp96.000.000"
+        },
+        "GOODS_RECEIPT": {
+          "TITLE": "Goods Receipt",
+          "CODE": "GRN-260910",
+          "METRIC": "100%"
+        },
+        "SUPPLIER_INVOICE": {
+          "TITLE": "Supplier Invoice",
+          "CODE": "SI-290912-019",
+          "METRIC": "Rp96.000.000"
+        },
+        "PAYMENT": {
+          "TITLE": "Payment",
+          "CODE": "PAY-260930-007",
+          "METRIC": "Paid"
+        }
+      },
+      "SUMMARY": {
+        "PR_DOC": {
+          "LABEL": "PR-260908",
+          "VALUE": "Purchase Requisition"
+        },
+        "PO_VALUE": {
+          "LABEL": "PO VALUE",
+          "VALUE": "Rp96 Jt"
+        },
+        "RECEIVED": {
+          "LABEL": "RECEIVED",
+          "VALUE": "100%"
+        },
+        "PAID": {
+          "LABEL": "PAID",
+          "VALUE": "Rp96 Jt"
+        }
+      }
+    },
+    "TIMELINESS": {
+      "TITLE": "Know When a Transaction Happened and When\nData Was Actually Recorded",
+      "SUBTITLE": "Document Date shows the business date. Create Date shows when the transaction was created in SOFICloud. The gap helps management spot administrative delays affecting stock, costing, and accounting cut-off.",
+      "TABLE_ARIA_LABEL": "Comparison of Document Date, Create Date, and Entry Gap",
+      "CARDS_ARIA_LABEL": "Three key benefits of timeliness monitoring",
+      "COLUMNS": {
+        "DOCUMENT": "DOCUMENT",
+        "DOCUMENT_DATE": "DOCUMENT DATE",
+        "CREATE_DATE": "CREATE DATE",
+        "ENTRY_GAP": "ENTRY GAP"
+      },
+      "ROWS": {
+        "PO": {
+          "DOCUMENT": "PO",
+          "DOCUMENT_DATE": "08 Sep 2026",
+          "CREATE_DATE": "08 Sep 2026",
+          "ENTRY_GAP": "0 Day"
+        },
+        "GRN": {
+          "DOCUMENT": "GRN",
+          "DOCUMENT_DATE": "10 Sep 2026",
+          "CREATE_DATE": "15 Sep 2026",
+          "ENTRY_GAP": "+5 Days Late"
+        },
+        "SUPPLIER_INVOICE": {
+          "DOCUMENT": "Supplier Invoice",
+          "DOCUMENT_DATE": "12 Sep 2026",
+          "CREATE_DATE": "16 Sep 2026",
+          "ENTRY_GAP": "+4 Days Late"
+        }
+      },
+      "CARDS": {
+        "CARD_1": {
+          "DESCRIPTION": "Detects late entries in goods receipts and supplier documents."
+        },
+        "CARD_2": {
+          "TITLE": "Receivable & Payable",
+          "DESCRIPTION": "AR/AP Aging, Customer/Supplier Statements, and Due Date Analysis."
+        },
+        "CARD_3": {
+          "TITLE": "Accounting Reports",
+          "DESCRIPTION": "General Ledger, Trial Balance, Journal Listing, and Account Movement."
+        }
+      }
     }
   }
 }

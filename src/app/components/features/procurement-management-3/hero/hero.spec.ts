@@ -23,16 +23,32 @@ describe('ProcurementManagement3 Hero', () => {
     translateService.setTranslation('id', {
       PROCUREMENT_MANAGEMENT_3: {
         HERO: {
-          TITLE_LINE_1: 'Smarter',
-          TITLE_LINE_2: 'Procurement. Better',
-          TITLE_LINE_3: 'Sourcing, Stronger',
-          TITLE_LINE_4: 'Control',
+          TITLE_LINE_1: 'Pengadaan Lebih',
+          TITLE_LINE_2: 'Cerdas. Pemilihan',
+          TITLE_LINE_3: 'Vendor Lebih Baik,',
+          TITLE_LINE_4: 'Kontrol Lebih Kuat',
           DESCRIPTION:
             'SOFICloud menghubungkan kebutuhan material, supplier sourcing, Purchase Order, receiving, Supplier Invoice hingga pembayaran dalam satu alur Procurement yang terintegrasi, terukur dan mudah ditelusuri.',
           BADGE_NUMBER: '03',
           BADGE_LABEL: 'Procurement & Vendor Management',
           ILLUSTRATION_ALT:
             'Ilustrasi layar analitik pengadaan, grafik batang dan garis, serta diagram donat SOFICloud',
+        },
+      },
+    });
+    translateService.setTranslation('en', {
+      PROCUREMENT_MANAGEMENT_3: {
+        HERO: {
+          TITLE_LINE_1: 'Smarter',
+          TITLE_LINE_2: 'Procurement. Better',
+          TITLE_LINE_3: 'Sourcing, Stronger',
+          TITLE_LINE_4: 'Control',
+          DESCRIPTION:
+            'SOFICloud connects material requirements, supplier sourcing, Purchase Orders, receiving, and Supplier Invoices through to payment in one integrated, measurable, and traceable procurement flow.',
+          BADGE_NUMBER: '03',
+          BADGE_LABEL: 'Procurement & Vendor Management',
+          ILLUSTRATION_ALT:
+            'Illustration of SOFICloud procurement analytics monitor, bar and line charts, and donut chart',
         },
       },
     });
@@ -48,17 +64,34 @@ describe('ProcurementManagement3 Hero', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render a single h1 heading with all 4 lines, Inter font, and extrabold weight', () => {
+  it('should render a single h1 heading with all 4 localized Indonesian lines, Inter font, and extrabold weight', () => {
     const headings = fixture.debugElement.queryAll(By.css('h1'));
     expect(headings.length).toBe(1);
 
     const heading = headings[0].nativeElement as HTMLHeadingElement;
+    expect(heading.textContent).toContain('Pengadaan Lebih');
+    expect(heading.textContent).toContain('Cerdas. Pemilihan');
+    expect(heading.textContent).toContain('Vendor Lebih Baik,');
+    expect(heading.textContent).toContain('Kontrol Lebih Kuat');
+    expect(heading.classList.contains('font-inter')).toBe(true);
+    expect(heading.classList.contains('font-extrabold')).toBe(true);
+    expect(heading.classList.contains('lg:text-[clamp(44px,4.44vw,64px)]')).toBe(true);
+    expect(heading.classList.contains('leading-[1.2]')).toBe(true);
+  });
+
+  it('should render distinct localized titles when switching from Indonesian to English', async () => {
+    const heading = fixture.debugElement.query(By.css('h1')).nativeElement as HTMLHeadingElement;
+    const indonesianTitle = heading.textContent?.trim();
+
+    translateService.use('en');
+    fixture.detectChanges();
+    await fixture.whenStable();
+
     expect(heading.textContent).toContain('Smarter');
     expect(heading.textContent).toContain('Procurement. Better');
     expect(heading.textContent).toContain('Sourcing, Stronger');
     expect(heading.textContent).toContain('Control');
-    expect(heading.classList.contains('font-inter')).toBe(true);
-    expect(heading.classList.contains('font-extrabold')).toBe(true);
+    expect(heading.textContent?.trim()).not.toBe(indonesianTitle);
   });
 
   it('should render the description paragraph with DM Sans font', () => {
@@ -120,19 +153,33 @@ describe('ProcurementManagement3 Hero', () => {
     expect(donutChartCard?.nativeElement.getAttribute('draggable')).toBe('false');
   });
 
-  it('should allow text selection on the typography column', () => {
-    const textCol = fixture.debugElement.query(By.css('.select-text'));
+  it('should match the financial-management-1 column widths and illustration stage dimensions', () => {
+    const textCol = fixture.debugElement.query(By.css('.select-text'))?.nativeElement as HTMLElement;
     expect(textCol).toBeTruthy();
+    expect(textCol.classList.contains('lg:w-[54%]')).toBe(true);
+    expect(textCol.classList.contains('xl:w-[53%]')).toBe(true);
+
+    const stage = fixture.debugElement.query(By.css('.hero-illustration'))?.nativeElement as HTMLElement;
+    expect(stage).toBeTruthy();
+    expect(stage.classList.contains('max-w-85')).toBe(true);
+    expect(stage.classList.contains('sm:max-w-105')).toBe(true);
+    expect(stage.classList.contains('lg:max-w-120')).toBe(true);
+    expect(stage.classList.contains('xl:max-w-136.5')).toBe(true);
+    expect(stage.classList.contains('aspect-546/531')).toBe(true);
+
+    const illustrationCol = stage.parentElement as HTMLElement;
+    expect(illustrationCol.classList.contains('lg:w-[46%]')).toBe(true);
+    expect(illustrationCol.classList.contains('xl:w-[47%]')).toBe(true);
   });
 
-  it('should position the 3 illustration layers proportionally inside the stage', () => {
+  it('should position the 3 illustration layers proportionally inside the 546x531 stage', () => {
     const layers = fixture.debugElement.queryAll(By.css('.hero-illustration .hero-layer'));
     expect(layers.length).toBe(3);
 
     const expectedLayouts = [
-      { left: 'left-[1.6%]', top: 'top-0', width: 'w-[85%]', imgWidth: '640', imgHeight: '455' },
-      { left: 'left-[62.8%]', top: 'top-[16.4%]', width: 'w-[37.2%]', imgWidth: '284', imgHeight: '190' },
-      { left: 'left-0', top: 'top-[48.7%]', width: 'w-[23.5%]', imgWidth: '183', imgHeight: '123' },
+      { left: 'left-[1.6%]', top: 'top-[18.9%]', width: 'w-[85%]', imgWidth: '640', imgHeight: '455' },
+      { left: 'left-[62.8%]', top: 'top-[29.5%]', width: 'w-[37.2%]', imgWidth: '284', imgHeight: '190' },
+      { left: 'left-0', top: 'top-[50.3%]', width: 'w-[23.5%]', imgWidth: '183', imgHeight: '123' },
     ];
 
     layers.forEach((layerDe, index) => {

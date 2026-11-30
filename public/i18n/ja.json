@@ -1545,6 +1545,295 @@
       "BADGE_NUMBER": "03",
       "BADGE_LABEL": "購買・サプライヤー管理",
       "ILLUSTRATION_ALT": "SOFICloudの購買分析モニター、棒グラフ・折れ線グラフ、ドーナツグラフのイラスト"
+    },
+    "TABS": {
+      "NAV_ARIA_LABEL": "購買管理セクション",
+      "BIG_FEATURES": "主要機能",
+      "TWELVE_CAPABILITY": "12の機能",
+      "P2P_TRACKING": "P2P追跡",
+      "TIMELINESS": "納期遵守",
+      "CONTROL_CENTER": "コントロールセンター"
+    },
+    "BIG_FEATURES": {
+      "TITLE": "より良い購買意思決定を支える\n4つの主要コントロール",
+      "SUBTITLE": "各領域で需要の発生源、統制対象のプロセス、発注コミットメント前に確認すべき情報を明確に示します。",
+      "DEMAND_CARD": {
+        "RIBBON_TITLE": "DEMAND-DRIVEN PROCUREMENT",
+        "RIBBON_SUBTITLE": "PLAN",
+        "HEADING": "購買は実際の業務需要から\n始まります",
+        "DESCRIPTION": "MRPが製造指図書から不足分を算出し、安全在庫基準が補充の起点となります。いずれも購買依頼（PR）に集約され、購買部門が処理します。",
+        "STEPS_ARIA_LABEL": "製造指図からRFQ/POまでの購買需要フロー",
+        "STEPS": {
+          "MANUFACTURING_ORDER": {
+            "TITLE": "Manufacturing\nOrder",
+            "SUBTITLE": "生産需要"
+          },
+          "MRP_REQUIREMENT": {
+            "TITLE": "MRP\nRequirement",
+            "SUBTITLE": "所要量計算"
+          },
+          "SHORTAGE": {
+            "TITLE": "Shortage",
+            "SUBTITLE": "正味不足量"
+          },
+          "PURCHASE_REQUISITION": {
+            "TITLE": "Purchase\nRequisition",
+            "SUBTITLE": "正式購買依頼"
+          },
+          "RFQ_PO": {
+            "TITLE": "RFQ / PO",
+            "SUBTITLE": "購買アクション"
+          }
+        }
+      },
+      "PRICE_CARD": {
+        "RIBBON_TITLE": "SUPPLIER PRICE INTELLIGENCE",
+        "RIBBON_SUBTITLE": "SOURCE",
+        "HEADING": "サプライヤー選定前に\n見積条件を比較",
+        "DESCRIPTION": "RFQとサプライヤー見積は比較表（Bid Tabulation）に連携され、単価・MOQ・支払条件・納期を一覧で確認できます。",
+        "TABLE_ARIA_LABEL": "サプライヤー見積比較",
+        "COLUMNS": {
+          "SUPPLIER": "サプライヤー",
+          "UNIT_PRICE": "単価",
+          "TERM": "支払条件",
+          "RESULT": "評価"
+        },
+        "ROWS": {
+          "ROW_1": {
+            "SUPPLIER": "PT Alpha Material",
+            "UNIT_PRICE": "Rp48.500",
+            "TERM": "30 Days",
+            "RESULT": "Best Price"
+          },
+          "ROW_2": {
+            "SUPPLIER": "PT Mitra Industri",
+            "UNIT_PRICE": "Rp49.200",
+            "TERM": "45 Days",
+            "RESULT": "Best Term"
+          },
+          "ROW_3": {
+            "SUPPLIER": "Global Supply",
+            "UNIT_PRICE": "Rp50.100",
+            "TERM": "30 Days",
+            "RESULT": "Review"
+          }
+        }
+      },
+      "GOVERNANCE_CARD": {
+        "RIBBON_TITLE": "GOVERNANCE & ACCOUNTABILITY",
+        "RIBBON_SUBTITLE": "CONTROL",
+        "HEADING": "購買コミットメントを\n社内承認権限に沿って統制",
+        "DESCRIPTION": "ワークフロー、承認権限、添付資料、取引条件、承認履歴を同一トランザクション内で一元管理できます。",
+        "BOARD_EYEBROW": "PURCHASE ORDER - PO - 260909-028",
+        "BOARD_TITLE": "承認シーケンス",
+        "STEPS": {
+          "PURCHASING_MANAGER": "購買マネージャー",
+          "FINANCE_CONTROLLER": "財務コントローラー",
+          "DIRECTOR": "ディレクター"
+        }
+      },
+      "VISIBILITY_CARD": {
+        "RIBBON_TITLE": "PROCURE-TO-PAY VISIBILITY",
+        "RIBBON_SUBTITLE": "TRACK",
+        "HEADING": "1つの取引を支払完了まで\nシームレスに追跡",
+        "DESCRIPTION": "ステータス、未処理残高、入力遅延、関連伝票を1つのProcure-to-Payジャーニー上で確認できます。",
+        "BOARD_EYEBROW": "TRANSACTION",
+        "BOARD_TITLE": "PR-260908-014",
+        "STATUS_COMPLETED": "完了",
+        "METRICS_ARIA_LABEL": "Procure-to-Pay取引サマリー",
+        "METRICS": {
+          "PR_VALUE": {
+            "LABEL": "PR金額",
+            "VALUE": "Rp100 Jt"
+          },
+          "PO_VALUE": {
+            "LABEL": "PO金額",
+            "VALUE": "Rp96 Jt"
+          },
+          "RECEIVED": {
+            "LABEL": "検収済",
+            "VALUE": "100%"
+          },
+          "PAID": {
+            "LABEL": "支払済",
+            "VALUE": "Rp96 Jt"
+          }
+        }
+      }
+    },
+    "TWELVE_CAPABILITY": {
+      "TITLE": "計画から支払までを支える\n充実した購買機能",
+      "SUBTITLE": "需要、ソーシング、発注、検収、請求書処理、取引統制、経営可視化を一貫して結ぶ機能群",
+      "CARDS": {
+        "MRP_DRIVEN_PURCHASE": {
+          "EYEBROW": "PLAN",
+          "TITLE": "MRP連動型\n購買所要量",
+          "DESCRIPTION": "製造指図書の資材不足を自動的に購買所要量として引き継ぎます"
+        },
+        "MINIMUM_STOCK": {
+          "EYEBROW": "REPLENISH",
+          "TITLE": "安全在庫による\n自動補充計画",
+          "DESCRIPTION": "最小在庫基準や在庫パラメータから必要な購買需要を自動生成します"
+        },
+        "PURCHASE_REQUISITION": {
+          "EYEBROW": "REQUEST",
+          "TITLE": "購買依頼（PR）\n管理",
+          "DESCRIPTION": "申請者、部門、プロジェクト、品目、数量、購買目的を体系的に記録します"
+        },
+        "REQUEST_FOR_QUOTATION": {
+          "EYEBROW": "SOURCE",
+          "TITLE": "見積依頼\n（RFQ）",
+          "DESCRIPTION": "PRをサプライヤーへの体系的な見積依頼書としてドキュメント化します。"
+        },
+        "QUOTATION_BID_TABULATION": {
+          "EYEBROW": "COMPARE",
+          "TITLE": "見積比較・\n入札評価表",
+          "DESCRIPTION": "複数サプライヤーの見積条件を一覧比較し、透明性の高い選定を支援します"
+        },
+        "SUPPLIER_PRODUCT_MAPPING": {
+          "EYEBROW": "MAP",
+          "TITLE": "サプライヤー・\n品目マッピング",
+          "DESCRIPTION": "品目ごとに主要または推奨サプライヤーを紐付け、一貫した調達を維持します"
+        },
+        "SUPPLIER_PRODUCT_ALIAS": {
+          "EYEBROW": "IDENTIFY",
+          "TITLE": "サプライヤー\n品目エイリアス",
+          "DESCRIPTION": "サプライヤー固有の品目コードや名称を社内品目マスタと自動連携します"
+        },
+        "PRICING_DISCOUNT_MOQ": {
+          "EYEBROW": "PRICE",
+          "TITLE": "価格・割引・\nMOQ管理",
+          "DESCRIPTION": "サプライヤー別単価、数量割引、最小発注数量（MOQ）を柔軟に管理します"
+        },
+        "CREDIT_PURCHASE_TERMS": {
+          "EYEBROW": "TERMS",
+          "TITLE": "与信・購買\n取引条件",
+          "DESCRIPTION": "与信枠や支払条件を購買統制の基準として取引ごとに適用します"
+        },
+        "PO_RECEIVING_CONTROL": {
+          "EYEBROW": "RECEIVE",
+          "TITLE": "発注・検収\n数量コントロール",
+          "DESCRIPTION": "発注数・検収済数・未入荷残数を明細品目レベルまで正確に追跡します"
+        },
+        "PROCURE_TO_PAY_TRACKING": {
+          "EYEBROW": "TRACK",
+          "TITLE": "Procure-to-Pay\n一貫追跡",
+          "DESCRIPTION": "PR、RFQ、PO、GRN、仕入請求書、支払までを単一ビューで連結します"
+        },
+        "TIMELINESS_DASHBOARD": {
+          "EYEBROW": "CONTROL",
+          "TITLE": "タイムリネス・\nダッシュボード",
+          "DESCRIPTION": "入力遅延、承認待ち、未処理残、納期遅れ、発注コミットメントを一目で把握できます"
+        }
+      }
+    },
+    "P2P_TRACKING": {
+      "TITLE": "1つのオーダーが問い合わせから\n支払までをつなぐ中枢に",
+      "SUBTITLE": "需要、引当、製造所要量、出荷、納品、請求書、支払まで同一プロセス上でシームレスに追跡できます。",
+      "JOURNEY_EYEBROW": "PROCUREMENT JOURNEY",
+      "JOURNEY_CODE": "PR-260908-014",
+      "STEPS_ARIA_LABEL": "購買依頼から支払までのProcure-to-Payステップ",
+      "SUMMARY_ARIA_LABEL": "PR-260908-014の取引サマリー",
+      "STEPS": {
+        "PURCHASE_REQUISITION": {
+          "TITLE": "購買依頼（PR）",
+          "CODE": "PR-260908",
+          "METRIC": "Rp100.000.000"
+        },
+        "REQUEST_QUOTATION": {
+          "TITLE": "見積依頼（RFQ）",
+          "CODE": "RFQ-260908-009",
+          "METRIC": "3社"
+        },
+        "BID_TABULATION": {
+          "TITLE": "見積比較表",
+          "CODE": "BT-260908-003",
+          "METRIC": "選定済"
+        },
+        "PURCHASE_ORDER": {
+          "TITLE": "発注書（PO）",
+          "CODE": "PO-260908-028",
+          "METRIC": "Rp96.000.000"
+        },
+        "GOODS_RECEIPT": {
+          "TITLE": "入荷検収（GRN）",
+          "CODE": "GRN-260910",
+          "METRIC": "100%"
+        },
+        "SUPPLIER_INVOICE": {
+          "TITLE": "仕入請求書",
+          "CODE": "SI-290912-019",
+          "METRIC": "Rp96.000.000"
+        },
+        "PAYMENT": {
+          "TITLE": "支払処理",
+          "CODE": "PAY-260930-007",
+          "METRIC": "支払済"
+        }
+      },
+      "SUMMARY": {
+        "PR_DOC": {
+          "LABEL": "PR-260908",
+          "VALUE": "購買依頼（PR）"
+        },
+        "PO_VALUE": {
+          "LABEL": "PO金額",
+          "VALUE": "Rp96 Jt"
+        },
+        "RECEIVED": {
+          "LABEL": "検収済",
+          "VALUE": "100%"
+        },
+        "PAID": {
+          "LABEL": "支払済",
+          "VALUE": "Rp96 Jt"
+        }
+      }
+    },
+    "TIMELINESS": {
+      "TITLE": "取引の発生日と実際に記録された\n日時を正確に把握",
+      "SUBTITLE": "Document Date は業務発生日、Create Date は SOFICloud 上で取引が作成された日時を示します。両者の差分から、在庫・原価・会計締め日に影響する事務遅延を経営層が把握できます。",
+      "TABLE_ARIA_LABEL": "Document Date、Create Date、Entry Gap の比較表",
+      "CARDS_ARIA_LABEL": "タイムリー性監視の3つの主な効果",
+      "COLUMNS": {
+        "DOCUMENT": "DOCUMENT",
+        "DOCUMENT_DATE": "DOCUMENT DATE",
+        "CREATE_DATE": "CREATE DATE",
+        "ENTRY_GAP": "ENTRY GAP"
+      },
+      "ROWS": {
+        "PO": {
+          "DOCUMENT": "PO",
+          "DOCUMENT_DATE": "08 Sep 2026",
+          "CREATE_DATE": "08 Sep 2026",
+          "ENTRY_GAP": "0日"
+        },
+        "GRN": {
+          "DOCUMENT": "GRN",
+          "DOCUMENT_DATE": "10 Sep 2026",
+          "CREATE_DATE": "15 Sep 2026",
+          "ENTRY_GAP": "+5日遅延"
+        },
+        "SUPPLIER_INVOICE": {
+          "DOCUMENT": "仕入請求書",
+          "DOCUMENT_DATE": "12 Sep 2026",
+          "CREATE_DATE": "16 Sep 2026",
+          "ENTRY_GAP": "+4日遅延"
+        }
+      },
+      "CARDS": {
+        "CARD_1": {
+          "DESCRIPTION": "入荷検収やサプライヤー書類の遅延入力を検知します。"
+        },
+        "CARD_2": {
+          "TITLE": "売掛・買掛管理",
+          "DESCRIPTION": "AR/AP年齢調べ、取引先明細、支払期日分析を網羅。"
+        },
+        "CARD_3": {
+          "TITLE": "会計レポート",
+          "DESCRIPTION": "総勘定元帳、試算表、仕訳一覧、勘定推移表に対応。"
+        }
+      }
     }
   }
 }
