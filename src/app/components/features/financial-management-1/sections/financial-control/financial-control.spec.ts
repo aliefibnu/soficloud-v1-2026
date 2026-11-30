@@ -323,6 +323,8 @@ describe('FinancialManagement1 FinancialControl', () => {
     ]);
     for (const pill of statusPills) {
       expect(pill.nativeElement.classList.contains('bg-[#0F7E7F]')).toBe(true);
+      expect(pill.nativeElement.classList.contains('min-w-20')).toBe(true);
+      expect(pill.nativeElement.classList.contains('min-w-17')).toBe(false);
       const bgImage = (pill.nativeElement as HTMLElement).style.backgroundImage;
       expect(bgImage).toContain('linear-gradient');
       expect(bgImage).toContain('90deg');
