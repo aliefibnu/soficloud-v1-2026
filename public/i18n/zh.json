@@ -1537,11 +1537,10 @@
   },
   "SALES_MANAGEMENT_2": {
     "HERO": {
-      "TITLE_LINE_1": "连接需求、成本、",
-      "TITLE_LINE_2": "订单履约与",
-      "TITLE_LINE_3": "营收增长的",
-      "TITLE_LINE_4": "一体化销售与",
-      "TITLE_LINE_5": "订单管理",
+      "TITLE_LINE_1": "连接需求与成本",
+      "TITLE_LINE_2": "打通订单履约",
+      "TITLE_LINE_3": "直达营收增长的",
+      "TITLE_LINE_4": "销售管理系统",
       "DESCRIPTION": "SOFICloud 自动打通从报价单、销售订单、库存分配与履约到发货开票及收入监控的完整销售周期。",
       "BADGE_NUMBER": "02",
       "BADGE_LABEL": "销售与订单管理",

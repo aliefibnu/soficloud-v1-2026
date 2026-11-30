@@ -1537,11 +1537,10 @@
   },
   "SALES_MANAGEMENT_2": {
     "HERO": {
-      "TITLE_LINE_1": "수요·원가·",
-      "TITLE_LINE_2": "이행·매출을",
-      "TITLE_LINE_3": "하나로 연결하는",
-      "TITLE_LINE_4": "통합 영업 및",
-      "TITLE_LINE_5": "주문 관리",
+      "TITLE_LINE_1": "수요와 원가에서",
+      "TITLE_LINE_2": "주문 이행과",
+      "TITLE_LINE_3": "매출까지 연결하는",
+      "TITLE_LINE_4": "통합 영업 관리",
       "DESCRIPTION": "SOFICloud는 견적, 판매 주문, 재고 할당 및 주문 이행부터 배송, 청구, 매출 모니터링까지 전체 영업 주기를 자동으로 연결합니다.",
       "BADGE_NUMBER": "02",
       "BADGE_LABEL": "영업 및 주문 관리",

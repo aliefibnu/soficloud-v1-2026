@@ -26,8 +26,7 @@ describe('SalesManagement2 Hero', () => {
           TITLE_LINE_1: 'Sales Management',
           TITLE_LINE_2: 'That Connects',
           TITLE_LINE_3: 'Demand, Cost,',
-          TITLE_LINE_4: 'Fulfillment and',
-          TITLE_LINE_5: 'Revenue',
+          TITLE_LINE_4: 'Fulfillment & Revenue',
           DESCRIPTION:
             'SOFICloud automatically connects the entire sales cycle from quotation, Sales Orders, and order fulfillment to delivery, invoicing, and revenue monitoring.',
           BADGE_NUMBER: '02',
@@ -49,7 +48,7 @@ describe('SalesManagement2 Hero', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render a single h1 heading with all 5 lines, Inter font, and extrabold weight', () => {
+  it('should render a single h1 heading with all 4 lines, Inter font, and extrabold weight', () => {
     const headings = fixture.debugElement.queryAll(By.css('h1'));
     expect(headings.length).toBe(1);
 
@@ -57,12 +56,11 @@ describe('SalesManagement2 Hero', () => {
     expect(heading.textContent).toContain('Sales Management');
     expect(heading.textContent).toContain('That Connects');
     expect(heading.textContent).toContain('Demand, Cost,');
-    expect(heading.textContent).toContain('Fulfillment and');
-    expect(heading.textContent).toContain('Revenue');
+    expect(heading.textContent).toContain('Fulfillment & Revenue');
     expect(heading.classList.contains('font-inter')).toBe(true);
     expect(heading.classList.contains('font-extrabold')).toBe(true);
-    expect(heading.classList.contains('text-[#23244E]')).toBe(true);
-    expect(heading.classList.contains('leading-[1.25]')).toBe(true);
+    expect(heading.classList.contains('leading-[1.2]')).toBe(true);
+    expect(heading.classList.contains('tracking-tight')).toBe(true);
   });
 
   it('should render the description paragraph with DM Sans font', () => {
@@ -71,28 +69,32 @@ describe('SalesManagement2 Hero', () => {
       'SOFICloud automatically connects the entire sales cycle',
     );
     expect(paragraph.classList.contains('font-dm-sans')).toBe(true);
+    expect(paragraph.classList.contains('leading-[1.58]')).toBe(true);
   });
 
-  it('should render the module badge with number 02, label, and conic-gradient background', () => {
+  it('should render the module badge with number 02, label, and linear-gradient background', () => {
     const badgeText = fixture.debugElement.nativeElement.textContent;
     expect(badgeText).toContain('02');
     expect(badgeText).toContain('Sales & Order Management');
 
     const badge = fixture.debugElement.query(By.css('.rounded-lg'));
     expect(badge).toBeTruthy();
-    expect(badge.nativeElement.style.background).toContain('conic-gradient');
+    expect(badge.nativeElement.style.background).toContain('linear-gradient');
   });
 
-  it('should apply the linear-gradient background and 62px bottom radius', () => {
+  it('should apply the full-bleed 180deg linear-gradient background and rounded bottom corners', () => {
     const banner = fixture.debugElement.query(By.css('section > div'));
     expect(banner).toBeTruthy();
     expect(banner.nativeElement.style.background).toContain('linear-gradient');
-    expect(banner.nativeElement.style.background).toContain('rgb(215, 228, 250)');
-    expect(banner.nativeElement.style.background).toContain('rgb(235, 242, 253)');
-    expect(banner.nativeElement.className).toContain('lg:rounded-b-[62px]');
+    expect(banner.nativeElement.style.background).toContain('rgb(237, 243, 251)');
+    expect(banner.nativeElement.style.background).toContain('rgb(195, 215, 247)');
+    expect(banner.nativeElement.className).toContain('lg:rounded-b-[48px]');
   });
 
-  it('should render all 4 SVG illustration layers from landing features card 2 with hover animations and 7deg tilt', () => {
+  it('should render all 4 upright SVG illustration layers in aspect-546/531 stage with landing hover animations', () => {
+    const stage = fixture.debugElement.query(By.css('.hero-illustration'));
+    expect(stage.nativeElement.classList.contains('aspect-546/531')).toBe(true);
+
     const layers = fixture.debugElement.queryAll(By.css('.hero-illustration .hero-layer'));
     expect(layers.length).toBe(4);
 
@@ -117,14 +119,14 @@ describe('SalesManagement2 Hero', () => {
     expect(clipboard?.nativeElement.getAttribute('alt')).toBe(
       'Illustration of SOFICloud sales order clipboard, process gears, and stacked order documents',
     );
-    expect(clipboard?.nativeElement.classList.contains('rotate-[7deg]')).toBe(true);
+    expect(clipboard?.nativeElement.classList.contains('rotate-[7deg]')).toBe(false);
 
     for (const decorative of [bigGear, smallGear, boxes]) {
       expect(decorative).toBeTruthy();
       expect(decorative?.nativeElement.getAttribute('alt')).toBe('');
       expect(decorative?.nativeElement.getAttribute('aria-hidden')).toBe('true');
       expect(decorative?.nativeElement.getAttribute('draggable')).toBe('false');
-      expect(decorative?.nativeElement.classList.contains('rotate-[7deg]')).toBe(true);
+      expect(decorative?.nativeElement.classList.contains('rotate-[7deg]')).toBe(false);
     }
 
     expect(layers[0].nativeElement.className).toContain('group-hover:scale-[1.02]');
