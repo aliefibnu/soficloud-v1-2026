@@ -1534,5 +1534,17 @@
       "TITLE": "了解贵司的财务业务流程如何\n在 SOFICloud 上高效运行。",
       "DESCRIPTION": "从日常业务单据、审批流程、资金控制，\n直达财务报表与管理分析。"
     }
+  },
+  "PROCUREMENT_MANAGEMENT_3": {
+    "HERO": {
+      "TITLE_LINE_1": "更智能的采购，",
+      "TITLE_LINE_2": "更高效的寻源，",
+      "TITLE_LINE_3": "更强有力的",
+      "TITLE_LINE_4": "采购管控",
+      "DESCRIPTION": "SOFICloud 将物料需求、供应商寻源、采购订单、收货入库、供应商发票直至付款，整合到统一、可衡量且可追溯的采购流程中。",
+      "BADGE_NUMBER": "03",
+      "BADGE_LABEL": "采购与供应商管理",
+      "ILLUSTRATION_ALT": "SOFICloud 采购分析显示器、柱状折线图与环形图插图"
+    }
   }
 }

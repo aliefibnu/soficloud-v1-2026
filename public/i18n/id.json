@@ -1534,5 +1534,17 @@
       "TITLE": "Lihat bagaimana alur finance perusahaan\nAnda dapat dijalankan di SOFICloud.",
       "DESCRIPTION": "Mulai dari transaksi operasional, approval, cash control,\nsampai laporan keuangan dan analisa manajemen."
     }
+  },
+  "PROCUREMENT_MANAGEMENT_3": {
+    "HERO": {
+      "TITLE_LINE_1": "Smarter",
+      "TITLE_LINE_2": "Procurement. Better",
+      "TITLE_LINE_3": "Sourcing, Stronger",
+      "TITLE_LINE_4": "Control",
+      "DESCRIPTION": "SOFICloud menghubungkan kebutuhan material, supplier sourcing, Purchase Order, receiving, Supplier Invoice hingga pembayaran dalam satu alur Procurement yang terintegrasi, terukur dan mudah ditelusuri.",
+      "BADGE_NUMBER": "03",
+      "BADGE_LABEL": "Procurement & Vendor Management",
+      "ILLUSTRATION_ALT": "Ilustrasi layar analitik pengadaan, grafik batang dan garis, serta diagram donat SOFICloud"
+    }
   }
 }

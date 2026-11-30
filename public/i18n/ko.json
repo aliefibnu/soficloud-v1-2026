@@ -1534,5 +1534,17 @@
       "TITLE": "귀사의 재무 업무 흐름이 SOFICloud에서\n어떻게 실행되는지 확인해 보세요.",
       "DESCRIPTION": "운영 거래, 승인, 자금 통제부터\n재무제표 및 경영 분석까지 하나로 연결됩니다."
     }
+  },
+  "PROCUREMENT_MANAGEMENT_3": {
+    "HERO": {
+      "TITLE_LINE_1": "더 스마트한 구매,",
+      "TITLE_LINE_2": "더 나은 소싱,",
+      "TITLE_LINE_3": "더 강력한",
+      "TITLE_LINE_4": "조달 통제",
+      "DESCRIPTION": "SOFICloud는 자재 소요, 공급업체 소싱, 발주서(PO), 입고, 매입 송장부터 지급까지 통합되고 측정 가능하며 추적이 용이한 하나의 구매 흐름으로 연결합니다.",
+      "BADGE_NUMBER": "03",
+      "BADGE_LABEL": "구매 및 공급업체 관리",
+      "ILLUSTRATION_ALT": "SOFICloud 구매 분석 모니터, 막대 및 꺾은선 그래프, 도넛 차트 일러스트"
+    }
   }
 }

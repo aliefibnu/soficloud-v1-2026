@@ -1534,5 +1534,17 @@
       "TITLE": "See how your company's finance workflows\ncan run on SOFICloud.",
       "DESCRIPTION": "From operational transactions, approvals, and cash control,\nto financial statements and management analysis."
     }
+  },
+  "PROCUREMENT_MANAGEMENT_3": {
+    "HERO": {
+      "TITLE_LINE_1": "Smarter",
+      "TITLE_LINE_2": "Procurement. Better",
+      "TITLE_LINE_3": "Sourcing, Stronger",
+      "TITLE_LINE_4": "Control",
+      "DESCRIPTION": "SOFICloud connects material requirements, supplier sourcing, Purchase Orders, receiving, and Supplier Invoices through to payment in one integrated, measurable, and traceable procurement flow.",
+      "BADGE_NUMBER": "03",
+      "BADGE_LABEL": "Procurement & Vendor Management",
+      "ILLUSTRATION_ALT": "Illustration of SOFICloud procurement analytics monitor, bar and line charts, and donut chart"
+    }
   }
 }

@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { provideRouter, Router } from '@angular/router';
+import { provideTranslateService } from '@ngx-translate/core';
 import { ProcurementManagement3 } from './procurement-management-3';
 
 describe('ProcurementManagement3', () => {
@@ -17,6 +18,10 @@ describe('ProcurementManagement3', () => {
         provideRouter([
           { path: 'procurement-management-3', component: ProcurementManagement3 },
         ]),
+        provideTranslateService({
+          fallbackLang: 'id',
+          lang: 'id',
+        }),
       ],
     }).compileComponents();
 

@@ -1534,5 +1534,17 @@
       "TITLE": "貴社の財務業務フローがSOFICloudで\nどのように運用できるかご覧ください。",
       "DESCRIPTION": "日々の業務取引、承認、資金管理から、\n財務諸表および経営分析まで一貫して対応します。"
     }
+  },
+  "PROCUREMENT_MANAGEMENT_3": {
+    "HERO": {
+      "TITLE_LINE_1": "よりスマートな調達、",
+      "TITLE_LINE_2": "より良いソーシング、",
+      "TITLE_LINE_3": "より強固な",
+      "TITLE_LINE_4": "購買統制へ",
+      "DESCRIPTION": "SOFICloudは資材所要量、サプライヤー選定、発注書（PO）、検収、仕入請求書から支払までを、統合され測定可能かつ追跡しやすい単一の購買フローで連携します。",
+      "BADGE_NUMBER": "03",
+      "BADGE_LABEL": "購買・サプライヤー管理",
+      "ILLUSTRATION_ALT": "SOFICloudの購買分析モニター、棒グラフ・折れ線グラフ、ドーナツグラフのイラスト"
+    }
   }
 }
