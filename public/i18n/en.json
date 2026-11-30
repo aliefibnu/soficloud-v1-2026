@@ -1545,6 +1545,50 @@
       "BADGE_NUMBER": "02",
       "BADGE_LABEL": "Sales & Order Management",
       "ILLUSTRATION_ALT": "Illustration of SOFICloud sales order clipboard, process gears, and stacked order documents"
+    },
+    "THREE_MAIN_STRENGTHS": {
+      "TITLE": "Three Core Strengths Connecting Commercial Decisions With Execution",
+      "SUBTITLE": "Sales goes beyond order entry. Every decision moves forward backed by cost clarity, fulfillment readiness, and visibility through payment.",
+      "COSTING": {
+        "RIBBON_TITLE": "SMART SALES COSTING & ESTIMATION",
+        "RIBBON_TAG": "ESTIMATE",
+        "HEADING": "Build selling prices with clearer cost and margin foundations",
+        "DESCRIPTION": "Estimates connect directly with BOM and Routing so materials, production processes, and estimated COGS form the pricing basis before a quotation is issued.",
+        "STEPS": {
+          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
+          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
+          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
+          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
+          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+        }
+      },
+      "FULFILLMENT": {
+        "RIBBON_TITLE": "SALES-DRIVEN INVENTORY & PRODUCTION",
+        "RIBBON_TAG": "FULFILL",
+        "HEADING": "Customer demand becomes actionable input for inventory and production",
+        "DESCRIPTION": "Available Finished Goods can be reserved right away. Shortages flow into SO Unplanned and continue to Production Planning and Manufacturing.",
+        "STAGES": {
+          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
+          "FG_AVAILABLE": { "TITLE": "FG Available", "SUBTITLE": "Stock check" },
+          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
+          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
+          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+        }
+      },
+      "VISIBILITY": {
+        "RIBBON_TITLE": "COMPLETE ORDER-TO-CASH VISIBILITY",
+        "RIBBON_TAG": "TRACE",
+        "HEADING": "Track commercial, fulfillment, delivery, billing, and collection status.",
+        "DESCRIPTION": "Quotations, Sales Orders, logistics, packing, Delivery Orders, invoices, Accounts Receivable, and payments stay connected in one transaction chain.",
+        "BOARD_EYEBROW": "ORDER-TO-CASH STATUS",
+        "BOARD_ORDER_CODE": "SO-2609-0182",
+        "BOARD_BADGE": "67% complete",
+        "ROWS": {
+          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
+          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
+          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+        }
+      }
     }
   }
 }

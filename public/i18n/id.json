@@ -1545,6 +1545,50 @@
       "BADGE_NUMBER": "02",
       "BADGE_LABEL": "Sales & Order Management",
       "ILLUSTRATION_ALT": "Ilustrasi papan klip pesanan penjualan, roda gigi proses, dan tumpukan dokumen order SOFICloud"
+    },
+    "THREE_MAIN_STRENGTHS": {
+      "TITLE": "Tiga Kekuatan Utama Yang Menghubungkan Keputusan Commercial Dengan Execution",
+      "SUBTITLE": "Sales tidak hanya mencatat order. Setiap keputusan bergerak dengan dasar cost, kesiapan fulfillment, dan visibility hingga pembayaran.",
+      "COSTING": {
+        "RIBBON_TITLE": "SMART SALES COSTING & ESTIMATION",
+        "RIBBON_TAG": "ESTIMATE",
+        "HEADING": "Bangun harga jual dengan dasar cost dan margin yang lebih jelas",
+        "DESCRIPTION": "Estimasi dapat terhubung dengan BOM dan Routing sehingga material, proses produksi, serta estimasi COGS menjadi dasar pricing sebelum quotation dibuat.",
+        "STEPS": {
+          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
+          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
+          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
+          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
+          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+        }
+      },
+      "FULFILLMENT": {
+        "RIBBON_TITLE": "SALES-DRIVEN INVENTORY & PRODUCTION",
+        "RIBBON_TAG": "FULFILL",
+        "HEADING": "Demand customer menjadi input nyata bagi inventory dan produksi",
+        "DESCRIPTION": "Finished Goods yang tersedia dapat di-reserve. Shortage masuk ke SO Unplanned lalu diteruskan ke Production Planning dan Manufacturing.",
+        "STAGES": {
+          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
+          "FG_AVAILABLE": { "TITLE": "FG Available", "SUBTITLE": "Stock check" },
+          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
+          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
+          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+        }
+      },
+      "VISIBILITY": {
+        "RIBBON_TITLE": "COMPLETE ORDER-TO-CASH VISIBILITY",
+        "RIBBON_TAG": "TRACE",
+        "HEADING": "Telusuri status commercial, fulfillment, delivery, billing, dan collection.",
+        "DESCRIPTION": "Quotation, Sales Order, logistics, packing, Delivery Order, invoice, Account Receivable, serta payment berada dalam satu rangkaian transaksi.",
+        "BOARD_EYEBROW": "ORDER-TO-CASH STATUS",
+        "BOARD_ORDER_CODE": "SO-2609-0182",
+        "BOARD_BADGE": "67% complete",
+        "ROWS": {
+          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
+          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
+          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+        }
+      }
     }
   }
 }

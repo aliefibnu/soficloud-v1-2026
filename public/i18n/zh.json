@@ -1545,6 +1545,50 @@
       "BADGE_NUMBER": "02",
       "BADGE_LABEL": "销售与订单管理",
       "ILLUSTRATION_ALT": "SOFICloud 销售订单写字板、流程齿轮与订单文档堆叠插图"
+    },
+    "THREE_MAIN_STRENGTHS": {
+      "TITLE": "连接商务决策与执行落地的三大核心优势",
+      "SUBTITLE": "销售不止于录入订单。每项决策都基于成本依据、履约准备度以及直至收款的全程可视性推进。",
+      "COSTING": {
+        "RIBBON_TITLE": "SMART SALES COSTING & ESTIMATION",
+        "RIBBON_TAG": "ESTIMATE",
+        "HEADING": "基于更清晰的成本与毛利依据制定销售价格",
+        "DESCRIPTION": "估算可关联 BOM 与工艺路线（Routing），在生成报价单前即以物料、生产工序及估算 COGS 作为定价依据。",
+        "STEPS": {
+          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
+          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
+          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
+          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
+          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+        }
+      },
+      "FULFILLMENT": {
+        "RIBBON_TITLE": "SALES-DRIVEN INVENTORY & PRODUCTION",
+        "RIBBON_TAG": "FULFILL",
+        "HEADING": "让客户需求成为库存与生产的实际驱动输入",
+        "DESCRIPTION": "可用的产成品（Finished Goods）可立即预留；缺口将进入 SO Unplanned 并传递至生产计划与制造环节。",
+        "STAGES": {
+          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
+          "FG_AVAILABLE": { "TITLE": "FG Available", "SUBTITLE": "Stock check" },
+          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
+          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
+          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+        }
+      },
+      "VISIBILITY": {
+        "RIBBON_TITLE": "COMPLETE ORDER-TO-CASH VISIBILITY",
+        "RIBBON_TAG": "TRACE",
+        "HEADING": "全流程追踪商务、履约、交付、开票与回款状态。",
+        "DESCRIPTION": "报价单、销售订单、物流、装箱、交货单、发票、应收账款及收款全部串联在同一交易链路中。",
+        "BOARD_EYEBROW": "ORDER-TO-CASH STATUS",
+        "BOARD_ORDER_CODE": "SO-2609-0182",
+        "BOARD_BADGE": "67% complete",
+        "ROWS": {
+          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
+          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
+          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+        }
+      }
     }
   }
 }
