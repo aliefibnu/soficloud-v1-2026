@@ -1569,7 +1569,7 @@
         "DESCRIPTION": "可用的产成品（Finished Goods）可立即预留；缺口将进入 SO Unplanned 并传递至生产计划与制造环节。",
         "STAGES": {
           "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
-          "FG_AVAILABLE": { "TITLE": "FG Available", "SUBTITLE": "Stock check" },
+          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
           "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
           "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
           "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }

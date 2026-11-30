@@ -36,7 +36,7 @@ export interface OrderStatusRow {
 })
 export class ThreeMainStrengths {
   protected readonly ribbonBackground =
-    'linear-gradient(108.08deg, #D7E4FA 12.76%, #EBF2FD 69.26%, rgba(169, 196, 241, 0.4) 111.44%)';
+    'linear-gradient(108.08deg, #D7E4FA 15.62%, #EBF2FD 63.94%, rgba(169, 196, 241, 0.4) 100%)';
 
   protected readonly stepIconBackground =
     'radial-gradient(64.37% 118.95% at 50.57% 50%, #C3D7F7 0%, #EBF2FD 65.38%)';
@@ -45,7 +45,7 @@ export class ThreeMainStrengths {
     'linear-gradient(90deg, #1E37E1 0%, #1C7DD8 69.97%, #6694EB 100%)';
 
   protected readonly statusPillGradient =
-    'linear-gradient(90deg, #0A7B7D 0%, #0E9395 100%)';
+    'linear-gradient(90deg, #0D9596 0%, #10BFC1 100%)';
 
   protected readonly completionPercent = 67;
 

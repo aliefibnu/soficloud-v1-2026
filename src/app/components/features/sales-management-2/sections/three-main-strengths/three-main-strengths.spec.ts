@@ -48,7 +48,7 @@ describe('ThreeMainStrengths', () => {
               'Available Finished Goods can be reserved right away. Shortages flow into SO Unplanned and continue to Production Planning and Manufacturing.',
             STAGES: {
               SALES_ORDER: { TITLE: 'Sales Order', SUBTITLE: 'Customer demand' },
-              FG_AVAILABLE: { TITLE: 'FG Available', SUBTITLE: 'Stock check' },
+              FG_AVAILABLE: { TITLE: 'FG Availability', SUBTITLE: 'Stock check' },
               RESERVE_FG: { TITLE: 'Reserve FG', SUBTITLE: 'Available' },
               SO_UNPLANNED: { TITLE: 'SO Unplanned', SUBTITLE: 'Shortage' },
               PRODUCTION: { TITLE: 'Production', SUBTITLE: 'Fulfill' },
@@ -109,6 +109,7 @@ describe('ThreeMainStrengths', () => {
 
     expect(stageCards.length).toBe(5);
     expect(stageCards[0].nativeElement.textContent).toContain('Sales Order');
+    expect(stageCards[1].nativeElement.textContent).toContain('FG Availability');
     expect(stageCards[4].nativeElement.textContent).toContain('Production');
   });
 
