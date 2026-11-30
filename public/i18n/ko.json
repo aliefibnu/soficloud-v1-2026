@@ -1613,6 +1613,53 @@
         "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
         "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
       }
+    },
+    "FUNCTIONAL_DEPTH": {
+      "TITLE_LINE_1": "통제되고 연결된 영업을 위한",
+      "TITLE_LINE_2": "깊이 있는 기능 체계",
+      "SUBTITLE": "원가와 가격 결정부터 생산, 물류, 배송, 청구 및 수금까지 연결하는 10가지 핵심 역량입니다.",
+      "CARDS": {
+        "COST_ESTIMATION": {
+          "TITLE": "Cost & Sales Estimation",
+          "DESCRIPTION": "견적서를 발행하기 전 예상 원가와 판매 가격을 체계적으로 산출합니다."
+        },
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing Cost Integration",
+          "DESCRIPTION": "자재, 공정 라우팅 및 생산 원가가 COGS 추정의 직접적인 근거가 됩니다."
+        },
+        "QUOTATION_SO": {
+          "TITLE": "Quotation & Sales Order Management",
+          "DESCRIPTION": "견적 관리, 주문 전환, 수량, 가격, 납품 일정 및 주문 상태를 통합 관리합니다."
+        },
+        "FLEXIBLE_PRICING": {
+          "TITLE": "Flexible Pricing & Price Category",
+          "DESCRIPTION": "다계층 계정과목(CoA), 전표 입력, 자동 전기, 총계정원장, 시산표, 보조원장, 기간 통제 및 결산을 지원합니다."
+        },
+        "CREDIT_LIMIT": {
+          "TITLE": "Credit Limit & Customer Control",
+          "DESCRIPTION": "주문을 진행하기 전에 고객의 여신 노출 위험을 사전에 통제합니다."
+        },
+        "FG_RESERVATION": {
+          "TITLE": "FG Reservation & Availability",
+          "DESCRIPTION": "완제품(Finished Goods) 가용 재고를 확인하고 특정 판매 주문에 재고를 예약합니다."
+        },
+        "SO_PRODUCTION": {
+          "TITLE": "SO to Production Planning",
+          "DESCRIPTION": "부족 수량은 SO Unplanned로 전달되어 생산 계획으로 자연스럽게 이어집니다."
+        },
+        "LOGISTICS_PACKING": {
+          "TITLE": "Logistics, Container & Packing List",
+          "DESCRIPTION": "납품 지시서(DO) 이전 단계의 선적 준비, 컨테이너 및 패킹 리스트를 관리합니다."
+        },
+        "DELIVERY_INVOICE": {
+          "TITLE": "Delivery, Invoice, Prepaid & Sales Return",
+          "DESCRIPTION": "통합된 단일 거래 흐름 안에서 완전한 납품 및 청구 프로세스를 처리합니다."
+        },
+        "ORDER_TO_CASH": {
+          "TITLE": "Order-to-Cash Pipeline",
+          "DESCRIPTION": "견적부터 수금, 이행, 청구서 및 매출채권까지 전체 주문 현황을 한눈에 모니터링합니다."
+        }
+      }
     }
   }
 }

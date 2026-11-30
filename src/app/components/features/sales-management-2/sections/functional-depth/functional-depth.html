@@ -1,1 +1,56 @@
-<p>functional-depth works!</p>
+<section
+  id="functional-depth"
+  tabindex="-1"
+  aria-labelledby="functional-depth-heading"
+  class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-12 sm:pt-6 sm:pb-16 lg:pt-8 lg:pb-20 scroll-mt-14 sm:scroll-mt-16 lg:scroll-mt-14 focus:outline-none"
+>
+  <header class="text-center max-w-4xl mx-auto">
+    <h2
+      id="functional-depth-heading"
+      class="font-inter font-semibold text-[#23244E] text-[26px] sm:text-[34px] lg:text-[42px] leading-[1.2] tracking-[-0.02em]"
+    >
+      {{ 'SALES_MANAGEMENT_2.FUNCTIONAL_DEPTH.TITLE_LINE_1' | translate }}
+      <br class="hidden sm:inline" />
+      {{ 'SALES_MANAGEMENT_2.FUNCTIONAL_DEPTH.TITLE_LINE_2' | translate }}
+    </h2>
+
+    <p
+      class="mt-3 sm:mt-3.5 font-normal text-[#23244E] text-[14px] sm:text-[15.5px] leading-[1.5] max-w-[990px] mx-auto"
+    >
+      {{ 'SALES_MANAGEMENT_2.FUNCTIONAL_DEPTH.SUBTITLE' | translate }}
+    </p>
+  </header>
+
+  <div class="mt-8 sm:mt-10 lg:mt-11 grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
+    @for (item of capabilities; track item.id) {
+      <article
+        class="functional-depth-card rounded-[8px] shadow-[0_3px_15px_rgba(0,0,0,0.08)]"
+      >
+        <div class="functional-depth-copy">
+          <h3
+            class="font-inter font-bold text-[#23244E] text-[21px] sm:text-[24px] xl:text-[26px] leading-[1.18] tracking-[-0.02em]"
+          >
+            {{ item.titleKey | translate }}
+          </h3>
+          <p class="mt-2.5 font-normal text-[#23244E] text-[12px] sm:text-[12.5px] leading-[1.45]">
+            {{ item.descriptionKey | translate }}
+          </p>
+        </div>
+
+        <img
+          [ngSrc]="item.imageSrc"
+          [width]="item.imageWidth"
+          [height]="item.imageHeight"
+          alt=""
+          aria-hidden="true"
+          draggable="false"
+          loading="lazy"
+          [style.--fd-img-w]="item.illustrationWidthCqi"
+          [style.--fd-img-x]="item.offsetX"
+          [style.--fd-img-y]="item.offsetY"
+          class="functional-depth-illustration select-none pointer-events-none"
+        />
+      </article>
+    }
+  </div>
+</section>

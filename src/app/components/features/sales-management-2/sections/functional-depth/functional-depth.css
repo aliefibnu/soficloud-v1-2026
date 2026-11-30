@@ -1,0 +1,46 @@
+.functional-depth-card {
+  container: functional-depth-card / inline-size;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-block-size: 16.9rem;
+  overflow: clip;
+  background-color: #fdfdfd;
+  background-image: conic-gradient(
+    from -2.93deg at 87.54% 30.63%,
+    #fdfdfd -64.78deg,
+    rgba(205, 223, 251, 0.9) 45.88deg,
+    #fdfdfd 295.22deg,
+    rgba(205, 223, 251, 0.9) 405.88deg
+  );
+}
+
+.functional-depth-copy {
+  position: relative;
+  z-index: 1;
+  padding: 1.75rem 1.5rem 0.5rem;
+}
+
+.functional-depth-illustration {
+  display: block;
+  align-self: flex-end;
+  inline-size: min(72%, 15.5rem);
+  block-size: auto;
+  translate: var(--fd-img-x, 0%) var(--fd-img-y, 0%);
+}
+
+@container functional-depth-card (inline-size >= 420px) {
+  .functional-depth-copy {
+    inline-size: 54%;
+    margin-block: auto;
+    padding: 2rem 0.75rem 2rem 2.25rem;
+  }
+
+  .functional-depth-illustration {
+    position: absolute;
+    inset-inline-end: 0;
+    inset-block-end: 0;
+    inline-size: var(--fd-img-w, 43cqi);
+  }
+}

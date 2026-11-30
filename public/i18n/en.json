@@ -1613,6 +1613,53 @@
         "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
         "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
       }
+    },
+    "FUNCTIONAL_DEPTH": {
+      "TITLE_LINE_1": "Functional Depth For Controlled",
+      "TITLE_LINE_2": "And Connected Sales",
+      "SUBTITLE": "Ten capabilities taking sales decisions from cost and pricing through production, logistics, delivery, invoicing, and collection.",
+      "CARDS": {
+        "COST_ESTIMATION": {
+          "TITLE": "Cost & Sales Estimation",
+          "DESCRIPTION": "Build cost estimates and selling prices before issuing customer quotations."
+        },
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing Cost Integration",
+          "DESCRIPTION": "Materials, process routing, and production costs form the basis for COGS estimation."
+        },
+        "QUOTATION_SO": {
+          "TITLE": "Quotation & Sales Order Management",
+          "DESCRIPTION": "Manage quotations, conversion to Sales Orders, quantities, pricing, delivery schedules, and order status."
+        },
+        "FLEXIBLE_PRICING": {
+          "TITLE": "Flexible Pricing & Price Category",
+          "DESCRIPTION": "Multi-Level CoA, Journal Entry, Automatic Posting, General Ledger, Trial Balance, Subsidiary Ledger, Period Control, and Closing."
+        },
+        "CREDIT_LIMIT": {
+          "TITLE": "Credit Limit & Customer Control",
+          "DESCRIPTION": "Helps control customer credit exposure before an order proceeds further."
+        },
+        "FG_RESERVATION": {
+          "TITLE": "FG Reservation & Availability",
+          "DESCRIPTION": "Check Finished Goods availability and reserve stock for specific Sales Orders."
+        },
+        "SO_PRODUCTION": {
+          "TITLE": "SO to Production Planning",
+          "DESCRIPTION": "Shortages flow into SO Unplanned and continue directly to Production Planning."
+        },
+        "LOGISTICS_PACKING": {
+          "TITLE": "Logistics, Container & Packing List",
+          "DESCRIPTION": "Manage shipment preparation, containers, and packing lists ahead of Delivery Orders."
+        },
+        "DELIVERY_INVOICE": {
+          "TITLE": "Delivery, Invoice, Prepaid & Sales Return",
+          "DESCRIPTION": "Complete fulfillment and billing connected in a single integrated transaction chain."
+        },
+        "ORDER_TO_CASH": {
+          "TITLE": "Order-to-Cash Pipeline",
+          "DESCRIPTION": "Monitor orders from quotation through payment, fulfillment, invoicing, and receivables."
+        }
+      }
     }
   }
 }
