@@ -88,49 +88,25 @@
               </div>
 
               @if (step.connectorDirection === 'right-down') {
-                <svg
-                  viewBox="0 0 44 52"
-                  fill="none"
+                <img
+                  ngSrc="/images/landing/features/1/arrow-kanan.svg"
+                  width="64"
+                  height="40"
+                  alt=""
                   aria-hidden="true"
-                  class="block absolute left-[calc(74%+4px)] top-1/2 w-10 h-11 short:h-10 text-[#4A83DF] pointer-events-none select-none"
-                >
-                  <path
-                    d="M 2 6 H 24 Q 32 6 32 14 V 44"
-                    stroke="currentColor"
-                    stroke-width="2.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M 26.5 39 L 32 45.5 L 37.5 39"
-                    stroke="currentColor"
-                    stroke-width="2.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
+                  draggable="false"
+                  class="block absolute left-[74%] top-1/2 w-14 sm:w-16 short:w-15 h-auto pointer-events-none select-none"
+                />
               } @else if (step.connectorDirection === 'left-down') {
-                <svg
-                  viewBox="0 0 44 52"
-                  fill="none"
+                <img
+                  ngSrc="/images/landing/features/1/arrow-kiri.svg"
+                  width="64"
+                  height="40"
+                  alt=""
                   aria-hidden="true"
-                  class="block absolute right-[calc(74%+4px)] top-1/2 w-10 h-11 short:h-10 text-[#4A83DF] pointer-events-none select-none"
-                >
-                  <path
-                    d="M 42 6 H 20 Q 12 6 12 14 V 44"
-                    stroke="currentColor"
-                    stroke-width="2.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M 6.5 39 L 12 45.5 L 17.5 39"
-                    stroke="currentColor"
-                    stroke-width="2.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
+                  draggable="false"
+                  class="block absolute right-[74%] top-1/2 w-14 sm:w-16 short:w-15 h-auto pointer-events-none select-none"
+                />
               }
             </li>
           }

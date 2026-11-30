@@ -266,9 +266,9 @@ describe('FinancialManagement1 FinancialControl', () => {
     expect(stepCards[2].nativeElement.classList.contains('mr-auto')).toBe(true);
     expect(stepCards[3].nativeElement.classList.contains('ml-auto')).toBe(true);
 
-    const images = reportingCard.queryAll(By.css('ol img'));
-    expect(images.length).toBe(4);
-    for (const img of images) {
+    const stepIcons = reportingCard.queryAll(By.css('ol .flow-step-card img'));
+    expect(stepIcons.length).toBe(4);
+    for (const img of stepIcons) {
       expect(img.nativeElement.getAttribute('src')).toContain(
         '/images/landing/why-choose-us/calendar.svg',
       );
@@ -276,11 +276,22 @@ describe('FinancialManagement1 FinancialControl', () => {
       expect(img.nativeElement.getAttribute('aria-hidden')).toBe('true');
     }
 
-    const connectors = reportingCard.queryAll(By.css('ol svg'));
+    const connectors = reportingCard.queryAll(By.css('ol > li > img'));
     expect(connectors.length).toBe(3);
-    for (const svg of connectors) {
-      expect(svg.nativeElement.getAttribute('aria-hidden')).toBe('true');
+    expect(connectors.map((img) => img.nativeElement.getAttribute('src'))).toEqual([
+      '/images/landing/features/1/arrow-kanan.svg',
+      '/images/landing/features/1/arrow-kiri.svg',
+      '/images/landing/features/1/arrow-kanan.svg',
+    ]);
+    for (const img of connectors) {
+      expect(img.nativeElement.getAttribute('width')).toBe('64');
+      expect(img.nativeElement.getAttribute('height')).toBe('40');
+      expect(img.nativeElement.getAttribute('alt')).toBe('');
+      expect(img.nativeElement.getAttribute('aria-hidden')).toBe('true');
+      expect(img.nativeElement.getAttribute('draggable')).toBe('false');
     }
+
+    expect(reportingCard.queryAll(By.css('ol svg')).length).toBe(0);
   });
 
   it('should render semantic Payment Priority table with accessible headers, rows, and WCAG AA teal status pills', () => {
