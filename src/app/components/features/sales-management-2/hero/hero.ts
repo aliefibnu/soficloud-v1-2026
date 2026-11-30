@@ -22,8 +22,6 @@ import { TranslatePipe } from '@ngx-translate/core';
   },
 })
 export class Hero {
-  readonly heroBackground =
-    'linear-gradient(108.08deg, #D7E4FA 12.76%, #EBF2FD 69.26%, rgba(169, 196, 241, 0.4) 111.44%)';
-  readonly badgeBackground =
-    'conic-gradient(from 19.5deg at 53.25% 48.04%, #FDFDFD -157.5deg, rgba(235, 242, 253, 0.9) 74.42deg, #FDFDFD 202.5deg, rgba(235, 242, 253, 0.9) 434.42deg)';
+  readonly heroBackground = 'linear-gradient(180deg, #EDF3FB 0%, #C3D7F7 100%)';
+  readonly badgeBackground = 'linear-gradient(90deg, #FFFFFF 0%, #EEF2F9 100%)';
 }

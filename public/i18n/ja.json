@@ -1537,11 +1537,10 @@
   },
   "SALES_MANAGEMENT_2": {
     "HERO": {
-      "TITLE_LINE_1": "需要・原価・",
-      "TITLE_LINE_2": "出荷・売上を",
-      "TITLE_LINE_3": "一つにつなぐ",
-      "TITLE_LINE_4": "統合販売・受注",
-      "TITLE_LINE_5": "管理",
+      "TITLE_LINE_1": "需要と原価から",
+      "TITLE_LINE_2": "受注・出荷、そして",
+      "TITLE_LINE_3": "売上までをつなぐ",
+      "TITLE_LINE_4": "統合販売管理",
       "DESCRIPTION": "SOFICloudは見積もり、受注、在庫引当・注文処理から出荷、請求、売上モニタリングまでの販売サイクル全体を自動で連携します。",
       "BADGE_NUMBER": "02",
       "BADGE_LABEL": "販売・受注管理",
