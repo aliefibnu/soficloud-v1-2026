@@ -1,0 +1,24 @@
+.perspective-card {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.perspective-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(35, 36, 78, 0.1);
+}
+
+.metric-split-cell {
+  border-bottom: 0.5px solid #d7d7d7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .perspective-card {
+    transition: none;
+  }
+
+  .perspective-card:hover {
+    transform: none;
+  }
+}
