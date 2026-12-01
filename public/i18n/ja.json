@@ -1661,7 +1661,7 @@
         }
       }
     },
-    "ONE_SALES_ORDER": {
+    "FROM_SHORTCOMINGS": {
       "TITLE_LINE_1": "完成品不足の把握から",
       "TITLE_LINE_2": "出荷・請求までを一貫実行",
       "SUBTITLE": "Sales Orderが生産計画、製造、物流、配送をひとつの測定可能な実行レイヤーとして動かします。",

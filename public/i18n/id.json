@@ -1661,7 +1661,7 @@
         }
       }
     },
-    "ONE_SALES_ORDER": {
+    "FROM_SHORTCOMINGS": {
       "TITLE_LINE_1": "Dari kekurangan Finished Goods Sampai",
       "TITLE_LINE_2": "Shipment Dan Billing",
       "SUBTITLE": "Sales Order menggerakkan planning, manufacturing, logistics, dan delivery sebagai satu execution layer yang terukur.",
