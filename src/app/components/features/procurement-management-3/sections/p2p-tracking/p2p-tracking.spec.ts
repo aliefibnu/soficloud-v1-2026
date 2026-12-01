@@ -238,7 +238,9 @@ describe('ProcurementManagement3 P2pTracking', () => {
 
     summaryCards.forEach((card, index) => {
       const el = card.nativeElement as HTMLElement;
-      expect(el.classList.contains('border-[#3C6DBA]')).toBe(true);
+      expect(el.classList.contains('border-2')).toBe(true);
+      expect(el.classList.contains('border-[#1C73E8]')).toBe(true);
+      expect(el.classList.contains('shadow-[0_3px_12px_rgba(28,115,232,0.12)]')).toBe(true);
       expect(card.query(By.css('dt')).nativeElement.textContent.trim()).toBe(
         expectedSummary[index][0],
       );

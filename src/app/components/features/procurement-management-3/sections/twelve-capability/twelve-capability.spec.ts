@@ -212,87 +212,90 @@ describe('ProcurementManagement3 TwelveCapability', () => {
     expect(h2.nativeElement.textContent).toContain('Hingga Pembayaran');
   });
 
-  it('should render all 12 capability cards in order with eyebrows, headings, descriptions, and no illustrations yet', () => {
+  it('should render all 12 capability cards in order without eyebrows and with FunctionalDepth illustrations', () => {
     const cards = fixture.debugElement.queryAll(By.css('article.capability-card'));
     expect(cards.length).toBe(12);
 
     const expectedCards = [
       {
-        eyebrow: 'PLAN',
         title: 'MRP-Driven Purchase\nRequirement',
         description:
           'Shortage material dari Manufacturing Order diteruskan sebagai purchase requirement',
+        imageSrc: '/images/landing/features/2/functional-depth/cost.svg',
       },
       {
-        eyebrow: 'REPLENISH',
         title: 'Minimum Stock\nReplenishment',
         description: 'Kebutuhan pembelian terbentuk dari minimum stock atau parameter persediaan',
+        imageSrc: '/images/landing/features/2/functional-depth/bom.svg',
       },
       {
-        eyebrow: 'REQUEST',
         title: 'Purchase Requisition\nManagement',
         description:
           'PR mencatat requester, department, project, item, quantity, dan kebutuhan pembelian',
+        imageSrc: '/images/landing/features/2/functional-depth/quotation.svg',
       },
       {
-        eyebrow: 'SOURCE',
         title: 'Request for\nQuotation',
         description:
           'RFQ melanjutkan PR menjadi permintaan penawaran supplier yang terdokumentasi.',
+        imageSrc: '/images/landing/features/2/functional-depth/flexible.svg',
       },
       {
-        eyebrow: 'COMPARE',
         title: 'Quotation & Bid\nTabulation',
         description:
           'Penawaran supplier dibandingkan untuk mendukung pemilihan secara transparan',
+        imageSrc: '/images/landing/features/2/functional-depth/credit.svg',
       },
       {
-        eyebrow: 'MAP',
         title: 'Supplier-Product\nMapping',
         description: 'Produk dipetakan ke main atau preferred supplier untuk konsistensi sourcing',
+        imageSrc: '/images/landing/features/2/functional-depth/fg.svg',
       },
       {
-        eyebrow: 'IDENTIFY',
         title: 'Supplier Product\nAlias',
         description: 'Kode atau nama produk supplier tetap terhubung ke internal item master',
+        imageSrc: '/images/landing/features/2/functional-depth/so.svg',
       },
       {
-        eyebrow: 'PRICE',
         title: 'Pricing, Discount &\nMOQ',
         description: 'Harga per supplier mendukung quantity discount dan Minimum Order Quantity',
+        imageSrc: '/images/landing/features/2/functional-depth/logistik.svg',
       },
       {
-        eyebrow: 'TERMS',
         title: 'Credit & Purchase\nTerms',
         description: 'Credit dan payment terms tersedia sebagai dasar kontrol purchasing',
+        imageSrc: '/images/landing/features/2/functional-depth/delivery.svg',
       },
       {
-        eyebrow: 'RECEIVE',
         title: 'PO & Receiving\nControl',
         description: 'Ordered, received, dan outstanding quantity dipantau sampai level item',
+        imageSrc: '/images/landing/features/2/functional-depth/order.svg',
       },
       {
-        eyebrow: 'TRACK',
         title: 'Procure-to-Pay\nTracking',
         description: 'PR, RFQ, PO, GRN, Supplier Invoice, dan Payment terhubung dalam satu view',
+        imageSrc: '/images/landing/features/2/functional-depth/delivery.svg',
       },
       {
-        eyebrow: 'CONTROL',
         title: 'Timeliness &\nDashboard',
         description: 'Late entry, approval, outstanding, delay, dan open commitment mudah dipantau',
+        imageSrc: '/images/landing/features/2/functional-depth/order.svg',
       },
     ];
 
     cards.forEach((card, index) => {
-      const eyebrow = card.query(By.css('.capability-card-eyebrow'))?.nativeElement as HTMLElement;
-      const heading = card.query(By.css('h3'))?.nativeElement as HTMLElement;
-      const desc = card.query(By.css('.capability-card-desc'))?.nativeElement as HTMLElement;
-      const img = card.query(By.css('img'));
+      const eyebrow = card.query(By.css('.capability-card-eyebrow'));
+      const heading = card.query(By.css('.capability-card-copy h3'))?.nativeElement as HTMLElement;
+      const desc = card.query(By.css('.capability-card-copy p'))?.nativeElement as HTMLElement;
+      const img = card.query(By.css('img.capability-card-illustration'))?.nativeElement as HTMLImageElement;
 
-      expect(eyebrow.textContent?.trim()).toBe(expectedCards[index].eyebrow);
+      expect(eyebrow).toBeNull();
       expect(heading.textContent?.trim()).toBe(expectedCards[index].title);
       expect(desc.textContent?.trim()).toBe(expectedCards[index].description);
-      expect(img).toBeNull();
+      expect(img).toBeTruthy();
+      expect(img.getAttribute('aria-hidden')).toBe('true');
+      expect(img.getAttribute('alt')).toBe('');
+      expect(img.getAttribute('src')).toBe(expectedCards[index].imageSrc);
     });
   });
 
@@ -306,7 +309,7 @@ describe('ProcurementManagement3 TwelveCapability', () => {
     expect(h2.textContent).toContain('To Payment');
 
     const descriptions = fixture.debugElement.queryAll(
-      By.css('article.capability-card .capability-card-desc'),
+      By.css('article.capability-card .capability-card-copy p'),
     );
     expect(descriptions.length).toBe(12);
     expect(descriptions[0].nativeElement.textContent.trim()).toContain(

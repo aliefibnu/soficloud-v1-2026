@@ -3,13 +3,12 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  min-block-size: 15.5rem;
-  padding: 1.5rem 1.75rem 2rem;
+  justify-content: space-between;
+  min-block-size: 16.9rem;
   overflow: clip;
   background-color: #fdfdfd;
   background-image: conic-gradient(
-    from -2.93deg at 87.54% 30.63% var(--in-oklab),
+    from -2.93deg at 87.54% 30.63%,
     #fdfdfd -64.78deg,
     rgba(205, 223, 251, 0.9) 45.88deg,
     #fdfdfd 295.22deg,
@@ -17,35 +16,25 @@
   );
 }
 
-.capability-card-header,
-.capability-card-desc {
+.capability-card-copy {
   position: relative;
   z-index: 1;
-}
-
-.capability-card-desc {
-  margin-block-start: 0.625rem;
-  max-inline-size: 38ch;
+  padding: 1.75rem 1.5rem 0.5rem;
 }
 
 .capability-card-illustration {
   display: block;
   align-self: flex-end;
-  margin-block-start: auto;
   inline-size: min(72%, 15.5rem);
   block-size: auto;
   translate: var(--cap-img-x, 0%) var(--cap-img-y, 0%);
 }
 
 @container capability-card (inline-size >= 420px) {
-  .capability-card {
-    padding: 1.75rem 2.25rem 2.25rem;
-  }
-
-  .capability-card:has(> img) .capability-card-header,
-  .capability-card:has(> img) .capability-card-desc {
-    inline-size: 56%;
-    max-inline-size: none;
+  .capability-card-copy {
+    inline-size: 54%;
+    margin-block: auto;
+    padding: 2rem 0.75rem 2rem 2.25rem;
   }
 
   .capability-card-illustration {
