@@ -1660,6 +1660,35 @@
           "DESCRIPTION": "見積から入金、出荷、請求、売掛金管理まで受注状況をリアルタイムに追跡します。"
         }
       }
+    },
+    "ONE_SALES_ORDER": {
+      "TITLE_LINE_1": "完成品不足の把握から",
+      "TITLE_LINE_2": "出荷・請求までを一貫実行",
+      "SUBTITLE": "Sales Orderが生産計画、製造、物流、配送をひとつの測定可能な実行レイヤーとして動かします。",
+      "CARDS": {
+        "DEMAND_TO_PLANNING": {
+          "HEADING": "顧客需要が生産計画へダイレクトに連携。",
+          "DESCRIPTION": "利用可能な在庫は引当され、不足分はSO Unplannedとして生産計画の確認を経て製造へ連携されます。",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        },
+        "PACKING_TO_DELIVERY": {
+          "HEADING": "梱包工程がDelivery Order前の実行レイヤーとして機能。",
+          "DESCRIPTION": "利用可能な在庫は引当され、不足分はSO Unplannedとして生産計画の確認を経て製造へ連携されます。",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        }
+      }
     }
   }
 }

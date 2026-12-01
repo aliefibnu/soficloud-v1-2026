@@ -1660,6 +1660,35 @@
           "DESCRIPTION": "Pantau order dari quotation hingga payment, fulfillment, invoice, dan receivable."
         }
       }
+    },
+    "ONE_SALES_ORDER": {
+      "TITLE_LINE_1": "Dari kekurangan Finished Goods Sampai",
+      "TITLE_LINE_2": "Shipment Dan Billing",
+      "SUBTITLE": "Sales Order menggerakkan planning, manufacturing, logistics, dan delivery sebagai satu execution layer yang terukur.",
+      "CARDS": {
+        "DEMAND_TO_PLANNING": {
+          "HEADING": "Customer demand masuk langsung ke production planning.",
+          "DESCRIPTION": "Stok yang tersedia di-reserve. Kekurangannya menjadi SO Unplanned untuk ditinjau Planning sebelum diteruskan ke Manufacturing.",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        },
+        "PACKING_TO_DELIVERY": {
+          "HEADING": "Packing menjadi layer operasional sebelum Delivery Order.",
+          "DESCRIPTION": "Stok yang tersedia di-reserve. Kekurangannya menjadi SO Unplanned untuk ditinjau Planning sebelum diteruskan ke Manufacturing.",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        }
+      }
     }
   }
 }

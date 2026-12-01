@@ -1660,6 +1660,35 @@
           "DESCRIPTION": "全流程追踪从报价、履约、开票到应收账款及回款的订单状态。"
         }
       }
+    },
+    "ONE_SALES_ORDER": {
+      "TITLE_LINE_1": "从产成品缺货响应",
+      "TITLE_LINE_2": "直达发运与开票结算",
+      "SUBTITLE": "销售订单驱动计划、制造、物流与交付，成为一体化可度量的执行层。",
+      "CARDS": {
+        "DEMAND_TO_PLANNING": {
+          "HEADING": "客户需求直接进入生产计划环节。",
+          "DESCRIPTION": "可用库存即时预留，缺口将转为 SO Unplanned 并由计划部门审核后流转至制造。",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        },
+        "PACKING_TO_DELIVERY": {
+          "HEADING": "装箱成为生成交货单（DO）前的运营执行层。",
+          "DESCRIPTION": "可用库存即时预留，缺口将转为 SO Unplanned 并由计划部门审核后流转至制造。",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        }
+      }
     }
   }
 }

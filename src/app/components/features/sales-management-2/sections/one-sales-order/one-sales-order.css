@@ -1,0 +1,20 @@
+.execution-step-badge {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.execution-step-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(28, 115, 232, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .execution-step-badge {
+    transition: none;
+  }
+
+  .execution-step-badge:hover {
+    transform: none;
+  }
+}
