@@ -1660,6 +1660,35 @@
           "DESCRIPTION": "Monitor orders from quotation through payment, fulfillment, invoicing, and receivables."
         }
       }
+    },
+    "ONE_SALES_ORDER": {
+      "TITLE_LINE_1": "From Finished Goods Shortages",
+      "TITLE_LINE_2": "To Shipment And Billing",
+      "SUBTITLE": "Sales Orders drive planning, manufacturing, logistics, and delivery as one measurable execution layer.",
+      "CARDS": {
+        "DEMAND_TO_PLANNING": {
+          "HEADING": "Customer demand flows directly into production planning.",
+          "DESCRIPTION": "Available stock is reserved. Any shortage becomes an SO Unplanned order for Planning review before continuing to Manufacturing.",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        },
+        "PACKING_TO_DELIVERY": {
+          "HEADING": "Packing becomes the operational layer ahead of Delivery Order.",
+          "DESCRIPTION": "Available stock is reserved. Any shortage becomes an SO Unplanned order for Planning review before continuing to Manufacturing.",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        }
+      }
     }
   }
 }

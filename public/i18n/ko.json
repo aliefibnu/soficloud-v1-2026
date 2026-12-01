@@ -1660,6 +1660,35 @@
           "DESCRIPTION": "견적부터 수금, 이행, 청구서 및 매출채권까지 전체 주문 현황을 한눈에 모니터링합니다."
         }
       }
+    },
+    "ONE_SALES_ORDER": {
+      "TITLE_LINE_1": "완제품 재고 부족 대응부터",
+      "TITLE_LINE_2": "선적 및 청구까지 하나로 연결",
+      "SUBTITLE": "Sales Order가 계획, 제조, 물류 및 배송을 하나의 측정 가능한 실행 레이어로 구동합니다.",
+      "CARDS": {
+        "DEMAND_TO_PLANNING": {
+          "HEADING": "고객 수요가 생산 계획으로 직접 유입됩니다.",
+          "DESCRIPTION": "가용 재고는 예약되며, 부족 수량은 SO Unplanned로 전환되어 생산 계획 검토 후 제조로 전달됩니다.",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        },
+        "PACKING_TO_DELIVERY": {
+          "HEADING": "포장이 Delivery Order 이전의 운영 레이어가 됩니다.",
+          "DESCRIPTION": "가용 재고는 예약되며, 부족 수량은 SO Unplanned로 전환되어 생산 계획 검토 후 제조로 전달됩니다.",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        }
+      }
     }
   }
 }
