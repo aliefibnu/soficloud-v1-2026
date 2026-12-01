@@ -1689,6 +1689,10 @@
           }
         }
       }
+    },
+    "SUBFOOTER": {
+      "TITLE": "Satu Sales Order\nEmpat Perspektif Management",
+      "DESCRIPTION": "Diskusikan costing, pricing, credit control, Finished Goods reservation,\nproduction planning, logistics, invoicing, dan collection bersama tim SOFICloud."
     }
   }
 }
