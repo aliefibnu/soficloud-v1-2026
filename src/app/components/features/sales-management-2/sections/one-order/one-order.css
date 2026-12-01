@@ -1,0 +1,26 @@
+.pipeline-track {
+  transition: transform 450ms cubic-bezier(0.22, 0.8, 0.25, 1);
+  will-change: transform;
+}
+
+.pipeline-stage-card {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.pipeline-stage-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(35, 36, 78, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pipeline-track,
+  .pipeline-stage-card {
+    transition: none;
+  }
+
+  .pipeline-stage-card:hover {
+    transform: none;
+  }
+}

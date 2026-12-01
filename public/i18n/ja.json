@@ -1535,6 +1535,162 @@
       "DESCRIPTION": "日々の業務取引、承認、資金管理から、\n財務諸表および経営分析まで一貫して対応します。"
     }
   },
+  "SALES_MANAGEMENT_2": {
+    "HERO": {
+      "TITLE_LINE_1": "需要と原価から",
+      "TITLE_LINE_2": "受注・出荷、そして",
+      "TITLE_LINE_3": "売上までをつなぐ",
+      "TITLE_LINE_4": "統合販売管理",
+      "DESCRIPTION": "SOFICloudは見積もり、受注、在庫引当・注文処理から出荷、請求、売上モニタリングまでの販売サイクル全体を自動で連携します。",
+      "BADGE_NUMBER": "02",
+      "BADGE_LABEL": "販売・受注管理",
+      "ILLUSTRATION_ALT": "SOFICloudの受注管理クリップボード、プロセス歯車、および注文書類のイラスト"
+    },
+    "THREE_MAIN_STRENGTHS": {
+      "TITLE": "商談判断と実行プロセスを結ぶ3つの強み",
+      "SUBTITLE": "販売管理は単なる受注記録にとどまりません。原価根拠、供給準備、そして入金までの可視性に基づいて意思決定が進みます。",
+      "COSTING": {
+        "RIBBON_TITLE": "SMART SALES COSTING & ESTIMATION",
+        "RIBBON_TAG": "ESTIMATE",
+        "HEADING": "原価と利益率の明確な根拠に基づいた販売価格設定",
+        "DESCRIPTION": "見積はBOMおよびRoutingと連携でき、材料費・製造工程・推定COGSを根拠に見積書作成前の価格設計を行えます。",
+        "STEPS": {
+          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
+          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
+          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
+          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
+          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+        }
+      },
+      "FULFILLMENT": {
+        "RIBBON_TITLE": "SALES-DRIVEN INVENTORY & PRODUCTION",
+        "RIBBON_TAG": "FULFILL",
+        "HEADING": "顧客需要が在庫と生産計画への実データ入力に直結",
+        "DESCRIPTION": "利用可能な完成品（Finished Goods）は即座に引当可能。不足分はSO Unplannedに入り、生産計画および製造へ連携されます。",
+        "STAGES": {
+          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
+          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
+          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
+          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
+          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+        }
+      },
+      "VISIBILITY": {
+        "RIBBON_TITLE": "COMPLETE ORDER-TO-CASH VISIBILITY",
+        "RIBBON_TAG": "TRACE",
+        "HEADING": "商談・出荷手配・配送・請求・回収のステータスを一貫追跡。",
+        "DESCRIPTION": "見積、受注、物流、梱包、納品書、請求書、売掛金、入金までを一連のトランザクションとして統合管理します。",
+        "BOARD_EYEBROW": "ORDER-TO-CASH STATUS",
+        "BOARD_ORDER_CODE": "SO-2609-0182",
+        "BOARD_BADGE": "67% complete",
+        "ROWS": {
+          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
+          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
+          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+        }
+      }
+    },
+    "ONE_ORDER": {
+      "TITLE_LINE_1": "ひとつの受注が中核となり",
+      "TITLE_LINE_2": "見積依頼から入金までをつなぐ",
+      "SUBTITLE": "需要、引当、生産所要、出荷手配、配送、請求、そして入金までを同一のプロセスチェーン上で一貫して追跡できます。",
+      "CARD_TITLE": "CUSTOMER DEMAND TO REVENUE",
+      "CARD_SUBTITLE": "ORDER-TO-CASH PIPELINE",
+      "PREV_ARIA": "前のパイプラインステージ",
+      "NEXT_ARIA": "次のパイプラインステージ",
+      "STAGES": {
+        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
+        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
+        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
+        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
+        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
+        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
+        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
+        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
+        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
+        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
+        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
+        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
+        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+      }
+    },
+    "FUNCTIONAL_DEPTH": {
+      "TITLE_LINE_1": "統制と連携を実現する",
+      "TITLE_LINE_2": "販売機能の深層設計",
+      "SUBTITLE": "原価・価格決定から生産、物流、納品、請求、回収までを販売意思決定でつなぐ10の機能群。",
+      "CARDS": {
+        "COST_ESTIMATION": {
+          "TITLE": "Cost & Sales Estimation",
+          "DESCRIPTION": "見積書を作成する前に、原価見積と販売価格を正確に組み立てます。"
+        },
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing Cost Integration",
+          "DESCRIPTION": "部品表（BOM）、製造工程（Routing）、生産コストをCOGS見積の基礎として連携します。"
+        },
+        "QUOTATION_SO": {
+          "TITLE": "Quotation & Sales Order Management",
+          "DESCRIPTION": "見積管理、受注への変換、数量・価格・納期スケジュール・注文ステータスを一元管理します。"
+        },
+        "FLEXIBLE_PRICING": {
+          "TITLE": "Flexible Pricing & Price Category",
+          "DESCRIPTION": "マルチレベルCoA、仕訳入力、自動転記、総勘定元帳、試算表、補助元帳、期間管理、決算処理に対応。"
+        },
+        "CREDIT_LIMIT": {
+          "TITLE": "Credit Limit & Customer Control",
+          "DESCRIPTION": "受注処理を進める前に顧客の与信限度額とリスク管理を支援します。"
+        },
+        "FG_RESERVATION": {
+          "TITLE": "FG Reservation & Availability",
+          "DESCRIPTION": "完成品（Finished Goods）の在庫状況を確認し、特定の受注向けに在庫を引当します。"
+        },
+        "SO_PRODUCTION": {
+          "TITLE": "SO to Production Planning",
+          "DESCRIPTION": "在庫不足分はSO Unplannedへ自動計上され、生産計画へ直接引き継がれます。"
+        },
+        "LOGISTICS_PACKING": {
+          "TITLE": "Logistics, Container & Packing List",
+          "DESCRIPTION": "出荷手配、コンテナ管理、パッキングリストを出荷指示書（DO）作成前に整理します。"
+        },
+        "DELIVERY_INVOICE": {
+          "TITLE": "Delivery, Invoice, Prepaid & Sales Return",
+          "DESCRIPTION": "出荷・請求・前受・返品処理を一つの統合された取引フローとして完結させます。"
+        },
+        "ORDER_TO_CASH": {
+          "TITLE": "Order-to-Cash Pipeline",
+          "DESCRIPTION": "見積から入金、出荷、請求、売掛金管理まで受注状況をリアルタイムに追跡します。"
+        }
+      }
+    },
+    "ONE_SALES_ORDER": {
+      "TITLE_LINE_1": "完成品不足の把握から",
+      "TITLE_LINE_2": "出荷・請求までを一貫実行",
+      "SUBTITLE": "Sales Orderが生産計画、製造、物流、配送をひとつの測定可能な実行レイヤーとして動かします。",
+      "CARDS": {
+        "DEMAND_TO_PLANNING": {
+          "HEADING": "顧客需要が生産計画へダイレクトに連携。",
+          "DESCRIPTION": "利用可能な在庫は引当され、不足分はSO Unplannedとして生産計画の確認を経て製造へ連携されます。",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        },
+        "PACKING_TO_DELIVERY": {
+          "HEADING": "梱包工程がDelivery Order前の実行レイヤーとして機能。",
+          "DESCRIPTION": "利用可能な在庫は引当され、不足分はSO Unplannedとして生産計画の確認を経て製造へ連携されます。",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        }
+      }
+    }
+  },
   "PROCUREMENT_MANAGEMENT_3": {
     "HERO": {
       "TITLE_LINE_1": "よりスマートな調達、",

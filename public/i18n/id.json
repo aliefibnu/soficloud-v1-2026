@@ -1535,6 +1535,162 @@
       "DESCRIPTION": "Mulai dari transaksi operasional, approval, cash control,\nsampai laporan keuangan dan analisa manajemen."
     }
   },
+  "SALES_MANAGEMENT_2": {
+    "HERO": {
+      "TITLE_LINE_1": "Manajemen Penjualan",
+      "TITLE_LINE_2": "yang Menghubungkan",
+      "TITLE_LINE_3": "Permintaan, Biaya,",
+      "TITLE_LINE_4": "Pemenuhan & Revenue",
+      "DESCRIPTION": "SOFICloud menghubungkan seluruh siklus penjualan secara otomatis mulai dari quotation, Sales Order, alokasi & pemenuhan pesanan, hingga delivery, invoicing, dan monitoring revenue.",
+      "BADGE_NUMBER": "02",
+      "BADGE_LABEL": "Sales & Order Management",
+      "ILLUSTRATION_ALT": "Ilustrasi papan klip pesanan penjualan, roda gigi proses, dan tumpukan dokumen order SOFICloud"
+    },
+    "THREE_MAIN_STRENGTHS": {
+      "TITLE": "Tiga Kekuatan Utama Yang Menghubungkan Keputusan Commercial Dengan Execution",
+      "SUBTITLE": "Sales tidak hanya mencatat order. Setiap keputusan bergerak dengan dasar cost, kesiapan fulfillment, dan visibility hingga pembayaran.",
+      "COSTING": {
+        "RIBBON_TITLE": "SMART SALES COSTING & ESTIMATION",
+        "RIBBON_TAG": "ESTIMATE",
+        "HEADING": "Bangun harga jual dengan dasar cost dan margin yang lebih jelas",
+        "DESCRIPTION": "Estimasi dapat terhubung dengan BOM dan Routing sehingga material, proses produksi, serta estimasi COGS menjadi dasar pricing sebelum quotation dibuat.",
+        "STEPS": {
+          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
+          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
+          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
+          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
+          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+        }
+      },
+      "FULFILLMENT": {
+        "RIBBON_TITLE": "SALES-DRIVEN INVENTORY & PRODUCTION",
+        "RIBBON_TAG": "FULFILL",
+        "HEADING": "Demand customer menjadi input nyata bagi inventory dan produksi",
+        "DESCRIPTION": "Finished Goods yang tersedia dapat di-reserve. Shortage masuk ke SO Unplanned lalu diteruskan ke Production Planning dan Manufacturing.",
+        "STAGES": {
+          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
+          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
+          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
+          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
+          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+        }
+      },
+      "VISIBILITY": {
+        "RIBBON_TITLE": "COMPLETE ORDER-TO-CASH VISIBILITY",
+        "RIBBON_TAG": "TRACE",
+        "HEADING": "Telusuri status commercial, fulfillment, delivery, billing, dan collection.",
+        "DESCRIPTION": "Quotation, Sales Order, logistics, packing, Delivery Order, invoice, Account Receivable, serta payment berada dalam satu rangkaian transaksi.",
+        "BOARD_EYEBROW": "ORDER-TO-CASH STATUS",
+        "BOARD_ORDER_CODE": "SO-2609-0182",
+        "BOARD_BADGE": "67% complete",
+        "ROWS": {
+          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
+          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
+          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+        }
+      }
+    },
+    "ONE_ORDER": {
+      "TITLE_LINE_1": "Satu order menjadi pusat keterhubungan",
+      "TITLE_LINE_2": "dari inquiry hingga payment",
+      "SUBTITLE": "Demand, reservation, production requirement, shipment, delivery, invoice, dan payment dapat ditelusuri dari rangkaian proses yang sama.",
+      "CARD_TITLE": "CUSTOMER DEMAND TO REVENUE",
+      "CARD_SUBTITLE": "ORDER-TO-CASH PIPELINE",
+      "PREV_ARIA": "Tahap pipeline sebelumnya",
+      "NEXT_ARIA": "Tahap pipeline berikutnya",
+      "STAGES": {
+        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
+        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
+        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
+        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
+        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
+        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
+        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
+        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
+        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
+        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
+        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
+        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
+        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+      }
+    },
+    "FUNCTIONAL_DEPTH": {
+      "TITLE_LINE_1": "Kedalaman Fungsi Untuk Penjualan",
+      "TITLE_LINE_2": "Yang Terkontrol Dan Terhubung",
+      "SUBTITLE": "Sepuluh capability yang membawa keputusan sales dari cost dan pricing menuju production, logistics, delivery, invoice, dan collection.",
+      "CARDS": {
+        "COST_ESTIMATION": {
+          "TITLE": "Cost & Sales Estimation",
+          "DESCRIPTION": "Menyusun estimasi cost dan harga jual sebelum quotation dibuat."
+        },
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing Cost Integration",
+          "DESCRIPTION": "Material, process routing, dan production cost menjadi dasar estimasi COGS."
+        },
+        "QUOTATION_SO": {
+          "TITLE": "Quotation & Sales Order Management",
+          "DESCRIPTION": "Kelola quotation, konversi ke SO, quantity, pricing, delivery schedule, dan status order."
+        },
+        "FLEXIBLE_PRICING": {
+          "TITLE": "Flexible Pricing & Price Category",
+          "DESCRIPTION": "Multi-Level CoA, Journal Entry, Automatic Posting, General Ledger, Trial Balance, Subsidiary Ledger, Period Control, dan Closing."
+        },
+        "CREDIT_LIMIT": {
+          "TITLE": "Credit Limit & Customer Control",
+          "DESCRIPTION": "Membantu mengontrol credit exposure customer sebelum order dilanjutkan."
+        },
+        "FG_RESERVATION": {
+          "TITLE": "FG Reservation & Availability",
+          "DESCRIPTION": "Cek ketersediaan Finished Goods dan reserve stock untuk Sales Order tertentu."
+        },
+        "SO_PRODUCTION": {
+          "TITLE": "SO to Production Planning",
+          "DESCRIPTION": "Shortage masuk ke SO Unplanned dan diteruskan ke Production Planning."
+        },
+        "LOGISTICS_PACKING": {
+          "TITLE": "Logistics, Container & Packing List",
+          "DESCRIPTION": "Kelola persiapan shipment, container, dan packing list sebelum Delivery Order."
+        },
+        "DELIVERY_INVOICE": {
+          "TITLE": "Delivery, Invoice, Prepaid & Sales Return",
+          "DESCRIPTION": "Fulfillment dan billing lengkap dalam rangkaian transaksi yang terintegrasi."
+        },
+        "ORDER_TO_CASH": {
+          "TITLE": "Order-to-Cash Pipeline",
+          "DESCRIPTION": "Pantau order dari quotation hingga payment, fulfillment, invoice, dan receivable."
+        }
+      }
+    },
+    "ONE_SALES_ORDER": {
+      "TITLE_LINE_1": "Dari kekurangan Finished Goods Sampai",
+      "TITLE_LINE_2": "Shipment Dan Billing",
+      "SUBTITLE": "Sales Order menggerakkan planning, manufacturing, logistics, dan delivery sebagai satu execution layer yang terukur.",
+      "CARDS": {
+        "DEMAND_TO_PLANNING": {
+          "HEADING": "Customer demand masuk langsung ke production planning.",
+          "DESCRIPTION": "Stok yang tersedia di-reserve. Kekurangannya menjadi SO Unplanned untuk ditinjau Planning sebelum diteruskan ke Manufacturing.",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        },
+        "PACKING_TO_DELIVERY": {
+          "HEADING": "Packing menjadi layer operasional sebelum Delivery Order.",
+          "DESCRIPTION": "Stok yang tersedia di-reserve. Kekurangannya menjadi SO Unplanned untuk ditinjau Planning sebelum diteruskan ke Manufacturing.",
+          "STEPS": {
+            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
+            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
+            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
+            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
+            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+          }
+        }
+      }
+    }
+  },
   "PROCUREMENT_MANAGEMENT_3": {
     "HERO": {
       "TITLE_LINE_1": "Pengadaan Lebih",
