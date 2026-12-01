@@ -1661,7 +1661,7 @@
         }
       }
     },
-    "ONE_SALES_ORDER": {
+    "FROM_SHORTCOMINGS": {
       "TITLE_LINE_1": "완제품 재고 부족 대응부터",
       "TITLE_LINE_2": "선적 및 청구까지 하나로 연결",
       "SUBTITLE": "Sales Order가 계획, 제조, 물류 및 배송을 하나의 측정 가능한 실행 레이어로 구동합니다.",

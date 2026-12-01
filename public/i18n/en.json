@@ -1661,7 +1661,7 @@
         }
       }
     },
-    "ONE_SALES_ORDER": {
+    "FROM_SHORTCOMINGS": {
       "TITLE_LINE_1": "From Finished Goods Shortages",
       "TITLE_LINE_2": "To Shipment And Billing",
       "SUBTITLE": "Sales Orders drive planning, manufacturing, logistics, and delivery as one measurable execution layer.",
