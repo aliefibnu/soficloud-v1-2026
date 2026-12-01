@@ -1,9 +1,12 @@
 import { Component } from '@angular/core';
+import { TranslatePipe } from '@ngx-translate/core';
 
 @Component({
-  imports: [],
+  imports: [TranslatePipe],
   selector: 'app-subfooter',
-  styles: ``,
   templateUrl: './subfooter.html',
+  host: {
+    class: 'block w-full',
+  },
 })
 export class Subfooter {}

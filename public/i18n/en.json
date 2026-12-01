@@ -1689,6 +1689,10 @@
           }
         }
       }
+    },
+    "SUBFOOTER": {
+      "TITLE": "One Sales Order\nFour Management Perspectives",
+      "DESCRIPTION": "Discuss costing, pricing, credit control, Finished Goods reservation,\nproduction planning, logistics, invoicing, and collection with the SOFICloud team."
     }
   }
 }
