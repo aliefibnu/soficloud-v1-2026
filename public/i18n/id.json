@@ -1741,6 +1741,14 @@
           }
         }
       }
+    },
+    "TABS": {
+      "NAV_ARIA_LABEL": "Bagian manajemen penjualan",
+      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
+      "ONE_ORDER": "ORDER TO CASH",
+      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
+      "ONE_SALES_ORDER": "ORDER 360°",
+      "FROM_SHORTCOMINGS": "EXECUTION"
     }
   }
 }
