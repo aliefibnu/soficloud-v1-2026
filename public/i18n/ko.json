@@ -1661,7 +1661,7 @@
         }
       }
     },
-    "ONE_SALES_ORDER": {
+    "FROM_SHORTCOMINGS": {
       "TITLE_LINE_1": "완제품 재고 부족 대응부터",
       "TITLE_LINE_2": "선적 및 청구까지 하나로 연결",
       "SUBTITLE": "Sales Order가 계획, 제조, 물류 및 배송을 하나의 측정 가능한 실행 레이어로 구동합니다.",
@@ -1689,6 +1689,66 @@
           }
         }
       }
+    },
+    "SUBFOOTER": {
+      "TITLE": "하나의 Sales Order로 연결되는\n네 가지 경영 관점",
+      "DESCRIPTION": "원가 산정, 가격 정책, 여신 관리, 완제품 예약, 생산 계획,\n물류, 청구 및 수금까지 SOFICloud 팀과 상담해 보세요."
+    },
+    "ONE_SALES_ORDER": {
+      "TITLE": "하나의 Sales Order\n네 가지 경영 관점",
+      "SUBTITLE": "영업, 운영, 물류 및 재무 부서가 프로세스 간 연결성을 잃지 않고 동일한 주문을 함께 확인합니다.",
+      "HEADER_TAG": "SALES ORDER  •  SO-2609-0182",
+      "CUSTOMER_NAME": "PT Nusantara Manufacturing",
+      "CARDS": {
+        "ORDER": {
+          "TAG": "ORDER",
+          "TITLE": "Commercial",
+          "METRICS": {
+            "M1": { "LABEL": "Order value", "VALUE": "Rp428 Jt" },
+            "M2": { "LABEL": "Price category", "VALUE": "Industrial A" },
+            "M3": { "LABEL": "Est. margin", "VALUE": "24.8%" },
+            "M4": { "LABEL": "Requested date", "VALUE": "18 Sep" }
+          }
+        },
+        "FULFILLMENT": {
+          "TAG": "FULFILLMENT",
+          "TITLE": "Inventory & Production",
+          "METRICS": {
+            "M1": { "LABEL": "FG available", "VALUE": "18 unit" },
+            "M2": { "LABEL": "Reserved", "VALUE": "18 unit" },
+            "M3": { "LABEL": "Outstanding", "VALUE": "7 unit" },
+            "M4": { "LABEL": "Production", "VALUE": "In planning" }
+          }
+        },
+        "LOGISTICS": {
+          "TAG": "LOGISTICS",
+          "TITLE": "Shipment & Delivery",
+          "METRICS": {
+            "M1": { "LABEL": "Packing", "VALUE": "Draft" },
+            "M2": { "LABEL": "Container", "VALUE": "1 × 20 FT" },
+            "M3": { "LABEL": "Shipment ref.", "VALUE": "Pending" },
+            "M4": { "LABEL": "Delivery", "VALUE": "Scheduled" }
+          }
+        },
+        "FINANCIAL": {
+          "TAG": "FINANCIAL",
+          "TITLE": "Billing & Collection",
+          "METRICS": {
+            "M1": { "LABEL": "Invoice", "VALUE": "Not issued" },
+            "M2": { "LABEL": "Outstanding AR", "VALUE": "Rp0" },
+            "M3": { "LABEL": "Amount paid", "VALUE": "Prepaid 20%" },
+            "M4": { "LABEL": "Credit exposure", "VALUE": "Within limit" }
+          }
+        }
+      }
+    },
+    "TABS": {
+      "NAV_ARIA_LABEL": "영업 관리 섹션",
+      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
+      "ONE_ORDER": "ORDER TO CASH",
+      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
+      "ONE_SALES_ORDER": "ORDER 360°",
+      "FROM_SHORTCOMINGS": "EXECUTION"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {

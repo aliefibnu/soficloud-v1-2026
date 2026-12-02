@@ -1,20 +1,24 @@
-.execution-step-badge {
+.perspective-card {
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
 }
 
-.execution-step-badge:hover {
+.perspective-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 14px rgba(28, 115, 232, 0.16);
+  box-shadow: 0 8px 22px rgba(35, 36, 78, 0.1);
+}
+
+.metric-split-cell {
+  border-bottom: 0.5px solid #d7d7d7;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .execution-step-badge {
+  .perspective-card {
     transition: none;
   }
 
-  .execution-step-badge:hover {
+  .perspective-card:hover {
     transform: none;
   }
 }

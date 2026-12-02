@@ -1,1 +1,28 @@
-<p>subfooter works!</p>
+<section
+  id="subfooter"
+  aria-labelledby="subfooter-heading"
+  class="w-full bg-white pt-2 sm:pt-4 pb-16 sm:pb-20 lg:pb-24 text-center"
+>
+  <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
+    <div
+      data-testid="subfooter-divider"
+      aria-hidden="true"
+      class="w-full h-[2px] bg-[#365AD2]"
+    ></div>
+
+    <div class="max-w-4xl mx-auto pt-10 sm:pt-12 lg:pt-14 flex flex-col items-center">
+      <h2
+        id="subfooter-heading"
+        class="font-inter font-semibold text-[#23244E] text-2xl sm:text-3xl md:text-4xl lg:text-[42px] xl:text-[46px] leading-[1.18] tracking-[-0.02em] text-center whitespace-pre-line"
+      >
+        {{ 'SALES_MANAGEMENT_2.SUBFOOTER.TITLE' | translate }}
+      </h2>
+
+      <p
+        class="font-dm-sans font-normal text-[#23244E]/90 text-[14px] sm:text-[15px] md:text-[16px] leading-[1.45] text-center max-w-[600px] mx-auto mt-3.5 sm:mt-4 whitespace-pre-line"
+      >
+        {{ 'SALES_MANAGEMENT_2.SUBFOOTER.DESCRIPTION' | translate }}
+      </p>
+    </div>
+  </div>
+</section>

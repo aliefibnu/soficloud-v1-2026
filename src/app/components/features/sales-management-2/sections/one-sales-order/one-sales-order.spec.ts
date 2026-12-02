@@ -13,50 +13,67 @@ describe('OneSalesOrder', () => {
       imports: [OneSalesOrder],
       providers: [
         provideTranslateService({
-          fallbackLang: 'en',
-          lang: 'en',
+          fallbackLang: 'id',
+          lang: 'id',
         }),
       ],
     }).compileComponents();
 
     translateService = TestBed.inject(TranslateService);
-    translateService.setTranslation('en', {
+    translateService.setTranslation('id', {
       SALES_MANAGEMENT_2: {
         ONE_SALES_ORDER: {
-          TITLE_LINE_1: 'From Finished Goods Shortages',
-          TITLE_LINE_2: 'To Shipment And Billing',
+          TITLE: 'Satu Sales Order\nEmpat Perspektif Management',
           SUBTITLE:
-            'Sales Orders drive planning, manufacturing, logistics, and delivery as one measurable execution layer.',
+            'Commercial, operation, logistics, dan finance membaca order yang sama tanpa kehilangan hubungan antarproses.',
+          HEADER_TAG: 'SALES ORDER  •  SO-2609-0182',
+          CUSTOMER_NAME: 'PT Nusantara Manufacturing',
           CARDS: {
-            DEMAND_TO_PLANNING: {
-              HEADING: 'Customer demand flows directly into production planning.',
-              DESCRIPTION:
-                'Available stock is reserved. Any shortage becomes an SO Unplanned order for Planning review before continuing to Manufacturing.',
-              STEPS: {
-                STEP_01: { NUMBER: '01', LABEL: 'Sales Order' },
-                STEP_02: { NUMBER: '02', LABEL: 'FG Reservation' },
-                STEP_03: { NUMBER: '03', LABEL: 'SO Unplanned' },
-                STEP_04: { NUMBER: '04', LABEL: 'Production Planning' },
-                STEP_05: { NUMBER: '05', LABEL: 'Manufacturing' },
+            ORDER: {
+              TAG: 'ORDER',
+              TITLE: 'Commercial',
+              METRICS: {
+                M1: { LABEL: 'Order value', VALUE: 'Rp428 Jt' },
+                M2: { LABEL: 'Price category', VALUE: 'Industrial A' },
+                M3: { LABEL: 'Est. margin', VALUE: '24.8%' },
+                M4: { LABEL: 'Requested date', VALUE: '18 Sep' },
               },
             },
-            PACKING_TO_DELIVERY: {
-              HEADING: 'Packing becomes the operational layer ahead of Delivery Order.',
-              DESCRIPTION:
-                'Available stock is reserved. Any shortage becomes an SO Unplanned order for Planning review before continuing to Manufacturing.',
-              STEPS: {
-                STEP_01: { NUMBER: '01', LABEL: 'Logistics' },
-                STEP_02: { NUMBER: '02', LABEL: 'Container' },
-                STEP_03: { NUMBER: '03', LABEL: 'Packing List' },
-                STEP_04: { NUMBER: '04', LABEL: 'Production Planning' },
-                STEP_05: { NUMBER: '05', LABEL: 'Manufacturing' },
+            FULFILLMENT: {
+              TAG: 'FULFILLMENT',
+              TITLE: 'Inventory & Production',
+              METRICS: {
+                M1: { LABEL: 'FG available', VALUE: '18 unit' },
+                M2: { LABEL: 'Reserved', VALUE: '18 unit' },
+                M3: { LABEL: 'Outstanding', VALUE: '7 unit' },
+                M4: { LABEL: 'Production', VALUE: 'In planning' },
+              },
+            },
+            LOGISTICS: {
+              TAG: 'LOGISTICS',
+              TITLE: 'Shipment & Delivery',
+              METRICS: {
+                M1: { LABEL: 'Packing', VALUE: 'Draft' },
+                M2: { LABEL: 'Container', VALUE: '1 × 20 FT' },
+                M3: { LABEL: 'Shipment ref.', VALUE: 'Pending' },
+                M4: { LABEL: 'Delivery', VALUE: 'Scheduled' },
+              },
+            },
+            FINANCIAL: {
+              TAG: 'FINANCIAL',
+              TITLE: 'Billing & Collection',
+              METRICS: {
+                M1: { LABEL: 'Invoice', VALUE: 'Not issued' },
+                M2: { LABEL: 'Outstanding AR', VALUE: 'Rp0' },
+                M3: { LABEL: 'Amount paid', VALUE: 'Prepaid 20%' },
+                M4: { LABEL: 'Credit exposure', VALUE: 'Within limit' },
               },
             },
           },
         },
       },
     });
-    translateService.use('en');
+    translateService.use('id');
 
     fixture = TestBed.createComponent(OneSalesOrder);
     component = fixture.componentInstance;
@@ -68,29 +85,30 @@ describe('OneSalesOrder', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render section heading and both execution layer cards', () => {
-    const section = fixture.debugElement.query(By.css('#one-sales-order'));
+  it('should render heading, sales order header bar, and 4 management perspective cards', () => {
     const heading = fixture.debugElement.query(By.css('#one-sales-order-heading'));
-    const cards = fixture.debugElement.queryAll(By.css('.execution-card'));
+    const cards = fixture.debugElement.queryAll(By.css('.perspective-card'));
+    const nativeEl = fixture.nativeElement as HTMLElement;
 
-    expect(section).toBeTruthy();
-    expect(heading.nativeElement.textContent).toContain('From Finished Goods Shortages');
-    expect(cards.length).toBe(2);
-    expect(cards[0].nativeElement.textContent).toContain(
-      'Customer demand flows directly into production planning.',
+    expect(heading.nativeElement.textContent.replace(/\s+/g, ' ').trim()).toBe(
+      'Satu Sales Order Empat Perspektif Management',
     );
-    expect(cards[1].nativeElement.textContent).toContain(
-      'Packing becomes the operational layer ahead of Delivery Order.',
-    );
+    expect(nativeEl.textContent).toContain('SO-2609-0182');
+    expect(nativeEl.textContent).toContain('PT Nusantara Manufacturing');
+    expect(cards.length).toBe(4);
+    expect(cards[0].nativeElement.textContent).toContain('Commercial');
+    expect(cards[1].nativeElement.textContent).toContain('Inventory & Production');
+    expect(cards[2].nativeElement.textContent).toContain('Shipment & Delivery');
+    expect(cards[3].nativeElement.textContent).toContain('Billing & Collection');
   });
 
-  it('should render 5 steps per card and mark active steps with aria-current="step"', () => {
-    const badges = fixture.debugElement.queryAll(By.css('.execution-step-badge'));
-    const activeBadges = fixture.debugElement.queryAll(By.css('[aria-current="step"]'));
+  it('should render 16 split-underline metric rows across the 4 cards', () => {
+    const terms = fixture.debugElement.queryAll(By.css('dl dt.metric-split-cell'));
+    const values = fixture.debugElement.queryAll(By.css('dl dd.metric-split-cell'));
 
-    expect(badges.length).toBe(10);
-    expect(activeBadges.length).toBe(2);
-    expect(activeBadges[0].nativeElement.textContent.trim()).toBe('03');
-    expect(activeBadges[1].nativeElement.textContent.trim()).toBe('02');
+    expect(terms.length).toBe(16);
+    expect(values.length).toBe(16);
+    expect(values[0].nativeElement.textContent.trim()).toBe('Rp428 Jt');
+    expect(values[15].nativeElement.textContent.trim()).toBe('Within limit');
   });
 });

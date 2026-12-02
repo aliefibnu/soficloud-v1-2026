@@ -1,19 +1,18 @@
 import { Component } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 
-export interface ExecutionStep {
+export interface PerspectiveMetric {
   readonly id: string;
-  readonly numberKey: string;
   readonly labelKey: string;
-  readonly active: boolean;
-  readonly activeColor?: string;
+  readonly valueKey: string;
 }
 
-export interface ExecutionCard {
+export interface PerspectiveCard {
   readonly id: string;
-  readonly headingKey: string;
-  readonly descriptionKey: string;
-  readonly steps: readonly ExecutionStep[];
+  readonly number: string;
+  readonly tagKey: string;
+  readonly titleKey: string;
+  readonly metrics: readonly PerspectiveMetric[];
 }
 
 @Component({
@@ -26,83 +25,116 @@ export interface ExecutionCard {
   },
 })
 export class OneSalesOrder {
-  protected readonly connectorGradient =
-    'linear-gradient(90deg, #1E37E1 0%, #1C7DD8 69.97%, #6694EB 100%)';
-
-  protected readonly cards: readonly ExecutionCard[] = [
+  protected readonly cards: readonly PerspectiveCard[] = [
     {
-      id: 'demand-to-planning',
-      headingKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.HEADING',
-      descriptionKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.DESCRIPTION',
-      steps: [
+      id: 'order',
+      number: '01',
+      tagKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.TAG',
+      titleKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.TITLE',
+      metrics: [
         {
-          id: 'card1-step1',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_01.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_01.LABEL',
-          active: false,
+          id: 'order-value',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.METRICS.M1.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.METRICS.M1.VALUE',
         },
         {
-          id: 'card1-step2',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_02.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_02.LABEL',
-          active: false,
+          id: 'price-category',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.METRICS.M2.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.METRICS.M2.VALUE',
         },
         {
-          id: 'card1-step3',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_03.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_03.LABEL',
-          active: true,
-          activeColor: '#186AD7',
+          id: 'est-margin',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.METRICS.M3.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.METRICS.M3.VALUE',
         },
         {
-          id: 'card1-step4',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_04.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_04.LABEL',
-          active: false,
-        },
-        {
-          id: 'card1-step5',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_05.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.DEMAND_TO_PLANNING.STEPS.STEP_05.LABEL',
-          active: false,
+          id: 'requested-date',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.METRICS.M4.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.ORDER.METRICS.M4.VALUE',
         },
       ],
     },
     {
-      id: 'packing-to-delivery',
-      headingKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.HEADING',
-      descriptionKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.DESCRIPTION',
-      steps: [
+      id: 'fulfillment',
+      number: '02',
+      tagKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.TAG',
+      titleKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.TITLE',
+      metrics: [
         {
-          id: 'card2-step1',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_01.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_01.LABEL',
-          active: false,
+          id: 'fg-available',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.METRICS.M1.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.METRICS.M1.VALUE',
         },
         {
-          id: 'card2-step2',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_02.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_02.LABEL',
-          active: true,
-          activeColor: '#365AD2',
+          id: 'reserved',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.METRICS.M2.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.METRICS.M2.VALUE',
         },
         {
-          id: 'card2-step3',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_03.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_03.LABEL',
-          active: false,
+          id: 'outstanding',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.METRICS.M3.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.METRICS.M3.VALUE',
         },
         {
-          id: 'card2-step4',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_04.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_04.LABEL',
-          active: false,
+          id: 'production',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.METRICS.M4.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FULFILLMENT.METRICS.M4.VALUE',
+        },
+      ],
+    },
+    {
+      id: 'logistics',
+      number: '03',
+      tagKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.TAG',
+      titleKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.TITLE',
+      metrics: [
+        {
+          id: 'packing',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.METRICS.M1.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.METRICS.M1.VALUE',
         },
         {
-          id: 'card2-step5',
-          numberKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_05.NUMBER',
-          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.PACKING_TO_DELIVERY.STEPS.STEP_05.LABEL',
-          active: false,
+          id: 'container',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.METRICS.M2.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.METRICS.M2.VALUE',
+        },
+        {
+          id: 'shipment-ref',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.METRICS.M3.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.METRICS.M3.VALUE',
+        },
+        {
+          id: 'delivery',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.METRICS.M4.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.LOGISTICS.METRICS.M4.VALUE',
+        },
+      ],
+    },
+    {
+      id: 'financial',
+      number: '04',
+      tagKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.TAG',
+      titleKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.TITLE',
+      metrics: [
+        {
+          id: 'invoice',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.METRICS.M1.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.METRICS.M1.VALUE',
+        },
+        {
+          id: 'outstanding-ar',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.METRICS.M2.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.METRICS.M2.VALUE',
+        },
+        {
+          id: 'amount-paid',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.METRICS.M3.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.METRICS.M3.VALUE',
+        },
+        {
+          id: 'credit-exposure',
+          labelKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.METRICS.M4.LABEL',
+          valueKey: 'SALES_MANAGEMENT_2.ONE_SALES_ORDER.CARDS.FINANCIAL.METRICS.M4.VALUE',
         },
       ],
     },
