@@ -7,19 +7,19 @@
   <header class="text-left">
     <h2
       id="one-order-heading"
-      class="text-[26px] sm:text-[34px] lg:text-[42px] xl:text-[44px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#23244E] max-w-[980px]"
+      class="text-[26px] sm:text-[34px] lg:text-[42px] xl:text-[44px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#23244E] max-w-245"
     >
       {{ 'SALES_MANAGEMENT_2.ONE_ORDER.TITLE_LINE_1' | translate }}
       <br class="hidden lg:inline" />
       {{ 'SALES_MANAGEMENT_2.ONE_ORDER.TITLE_LINE_2' | translate }}
     </h2>
-    <p class="mt-3 sm:mt-4 text-[14.5px] sm:text-[16px] leading-[1.5] text-[#23244E] max-w-[621px]">
+    <p class="mt-3 sm:mt-4 text-[14.5px] sm:text-[16px] leading-normal text-[#23244E] max-w-155.25">
       {{ 'SALES_MANAGEMENT_2.ONE_ORDER.SUBTITLE' | translate }}
     </p>
   </header>
 
   <div
-    class="mt-7 sm:mt-8 lg:mt-9 rounded-[24px] lg:rounded-[32px] bg-[#FDFDFD] shadow-[0_3px_15px_rgba(0,0,0,0.08)] px-5 sm:px-8 lg:px-11 pt-7 sm:pt-8 pb-6 sm:pb-7"
+    class="mt-7 sm:mt-8 lg:mt-9 rounded-3xl lg:rounded-4xl bg-[#FDFDFD] shadow-[0_3px_15px_rgba(0,0,0,0.08)] px-5 sm:px-8 lg:px-11 pt-7 sm:pt-8 pb-6 sm:pb-7"
   >
     <div>
       <h3 class="text-[16px] sm:text-[18px] font-bold leading-tight uppercase text-[#23244E]">
@@ -48,16 +48,16 @@
         <div
           [style.background]="pipelineBarGradient"
           aria-hidden="true"
-          class="pointer-events-none absolute left-[79px] right-[79px] top-1/2 -translate-y-1/2 h-[6px] rounded-full"
+          class="pointer-events-none absolute left-19.75 right-19.75 top-1/2 -translate-y-1/2 h-1.5 rounded-full"
         ></div>
 
         <ol #stageList class="relative z-10 flex items-stretch gap-4 sm:gap-6">
           @for (stage of stages; track stage.id) {
             <li
-              class="pipeline-stage-card shrink-0 w-[135px] h-[97px] rounded-[8px] bg-[#FDFDFD] shadow-[0_3px_15px_rgba(0,0,0,0.08)] p-4 flex flex-col justify-between"
+              class="pipeline-stage-card shrink-0 w-33.75 h-24.25 rounded-lg bg-[#FDFDFD] shadow-[0_3px_15px_rgba(0,0,0,0.08)] p-4 flex flex-col justify-between"
             >
               <span
-                class="w-[29px] h-[25px] rounded-[4px] bg-[#1C73E8] text-[12px] font-semibold leading-none text-[#FDFDFD] inline-flex items-center justify-center"
+                class="w-7.25 h-6.25 rounded-sm bg-[#1C73E8] text-[12px] font-semibold leading-none text-[#FDFDFD] inline-flex items-center justify-center"
               >
                 {{ stage.numberKey | translate }}
               </span>

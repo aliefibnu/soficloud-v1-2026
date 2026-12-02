@@ -113,6 +113,28 @@ describe('Navbar', () => {
     expect(selectedMobileOption.querySelector('svg[viewBox="0 0 16 16"]')).toBeNull();
   });
 
+  it('should render all 5 language flag SVGs at 20x14 proportions with a non-letterboxed British flag', () => {
+    component.isLangMenuOpen.set(true);
+    component.openMobileLangSheet();
+    fixture.detectChanges();
+
+    const desktopFlags = fixture.nativeElement.querySelectorAll('ul[role="listbox"] button svg') as NodeListOf<SVGElement>;
+    const mobileFlags = fixture.nativeElement.querySelectorAll('div[role="listbox"] button svg') as NodeListOf<SVGElement>;
+
+    expect(desktopFlags.length).toBe(5);
+    expect(mobileFlags.length).toBe(5);
+
+    for (const flag of [...desktopFlags, ...mobileFlags]) {
+      expect(flag.classList.contains('h-3.5')).toBe(true);
+      expect(flag.classList.contains('w-5')).toBe(true);
+    }
+
+    const desktopEnglishFlag = desktopFlags[1];
+    expect(desktopEnglishFlag.getAttribute('viewBox')).toBe('0 0 60 42');
+    expect(desktopEnglishFlag.classList.contains('overflow-hidden')).toBe(true);
+    expect(fixture.nativeElement.querySelectorAll('#nav-gb-clip').length).toBe(0);
+  });
+
   it('should toggle and close mobile menu', () => {
     component.toggleMobileMenu();
     expect(component.isMobileMenuOpen()).toBe(true);

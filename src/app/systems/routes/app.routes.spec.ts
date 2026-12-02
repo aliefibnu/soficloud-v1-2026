@@ -109,4 +109,22 @@ describe('app.routes', () => {
     )();
     expect(loadedComponent).toBeDefined();
   });
+
+  it('should include the procurement-management-3 route', () => {
+    const procurementManagementRoute = routes.find(
+      (r: Route) => r.path === 'procurement-management-3',
+    );
+    expect(procurementManagementRoute).toBeDefined();
+    expect(procurementManagementRoute?.loadComponent).toBeDefined();
+  });
+
+  it('should lazy load the ProcurementManagement3 component', async () => {
+    const procurementManagementRoute = routes.find(
+      (r: Route) => r.path === 'procurement-management-3',
+    );
+    const loadedComponent = await (
+      procurementManagementRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
 });

@@ -173,6 +173,7 @@
         id: 3,
         titleKey: 'FEATURES.CARDS.PROCUREMENT.TITLE',
         descKey: 'FEATURES.CARDS.PROCUREMENT.DESC',
+        route: '/procurement-management-3',
         topBg: 'linear-gradient(180deg, #DBE9E9 0%, #C9DEDE 100%)',
         domeBg: '#EDF4F4',
         layers: [

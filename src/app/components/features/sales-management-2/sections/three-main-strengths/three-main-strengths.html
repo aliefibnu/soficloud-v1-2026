@@ -4,7 +4,7 @@
   aria-labelledby="three-main-strengths-heading"
   class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 sm:pt-6 sm:pb-12 lg:pt-6 lg:pb-14 short:pt-3 short:pb-10 scroll-mt-14 sm:scroll-mt-16 lg:scroll-mt-14 focus:outline-none"
 >
-  <header class="text-center max-w-[920px] mx-auto">
+  <header class="text-center max-w-230 mx-auto">
     <h2
       id="three-main-strengths-heading"
       class="text-[26px] sm:text-[34px] lg:text-[40px] font-bold leading-[1.2] tracking-[-0.02em] text-[#23244E]"
@@ -12,20 +12,19 @@
       {{ 'SALES_MANAGEMENT_2.THREE_MAIN_STRENGTHS.TITLE' | translate }}
     </h2>
     <p
-      class="mt-3 sm:mt-4 text-[15px] sm:text-[17px] lg:text-[18px] leading-[1.6] text-[#505050] max-w-[780px] mx-auto"
+      class="mt-3 sm:mt-4 text-[15px] sm:text-[17px] lg:text-[18px] leading-[1.6] text-[#505050] max-w-195 mx-auto"
     >
       {{ 'SALES_MANAGEMENT_2.THREE_MAIN_STRENGTHS.SUBTITLE' | translate }}
     </p>
   </header>
 
   <div class="mt-8 sm:mt-9 lg:mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
-    <!-- Card 1: Smart Sales Costing & Estimation -->
     <article
-      class="flex flex-col rounded-[24px] lg:rounded-[28px] bg-[#FDFDFD] shadow-[0_14px_40px_rgba(35,36,78,0.08)] pt-6 sm:pt-7 pb-7 sm:pb-8 lg:min-h-[523px] overflow-hidden"
+      class="flex flex-col rounded-3xl lg:rounded-[28px] bg-[#FDFDFD] shadow-[0_14px_40px_rgba(35,36,78,0.08)] pt-6 sm:pt-7 pb-7 sm:pb-8 lg:min-h-130.75 overflow-hidden"
     >
       <div
         [style.background]="ribbonBackground"
-        class="inline-flex flex-col justify-center w-[88%] sm:w-[384px] max-w-[92%] rounded-r-[8px] px-6 py-2.5"
+        class="inline-flex flex-col justify-center w-[88%] sm:w-[384px] max-w-[92%] rounded-r-lg px-6 py-2.5"
       >
         <h3 class="text-[13px] sm:text-[14px] font-semibold leading-snug tracking-[0.02em] uppercase text-[#23244E]">
           {{ 'SALES_MANAGEMENT_2.THREE_MAIN_STRENGTHS.COSTING.RIBBON_TITLE' | translate }}
@@ -49,7 +48,7 @@
                 >
                   <div
                     [style.background]="stepIconBackground"
-                    class="shrink-0 w-[38px] h-[36px] rounded-[5px] flex items-center justify-center p-1.5"
+                    class="shrink-0 w-9.5 h-9 rounded-[5px] flex items-center justify-center p-1.5"
                     aria-hidden="true"
                   >
                     <img
@@ -61,7 +60,7 @@
                     />
                   </div>
                   <div class="min-w-0">
-                    <p class="text-[11.5px] xl:text-[12px] font-semibold leading-[1.25] text-[#23244E] truncate">
+                    <p class="text-[11.5px] xl:text-[12px] font-semibold leading-tight text-[#23244E] truncate">
                       {{ step.titleKey | translate }}
                     </p>
                     <p class="mt-0.5 text-[9.5px] xl:text-[10px] leading-[1.2] text-[#646A78] truncate">
@@ -107,13 +106,12 @@
       </div>
     </article>
 
-    <!-- Card 2: Sales-Driven Inventory & Production -->
     <article
-      class="flex flex-col rounded-[24px] lg:rounded-[28px] bg-[#FDFDFD] shadow-[0_14px_40px_rgba(35,36,78,0.08)] pt-6 sm:pt-7 pb-7 sm:pb-8 lg:min-h-[523px] overflow-hidden"
+      class="flex flex-col rounded-3xl lg:rounded-[28px] bg-[#FDFDFD] shadow-[0_14px_40px_rgba(35,36,78,0.08)] pt-6 sm:pt-7 pb-7 sm:pb-8 lg:min-h-130.75 overflow-hidden"
     >
       <div
         [style.background]="ribbonBackground"
-        class="inline-flex flex-col justify-center w-[90%] sm:w-[402px] max-w-[92%] rounded-r-[8px] px-6 py-2.5"
+        class="inline-flex flex-col justify-center w-[90%] sm:w-100.5 max-w-[92%] rounded-r-lg px-6 py-2.5"
       >
         <h3 class="text-[13px] sm:text-[14px] font-semibold leading-snug tracking-[0.02em] uppercase text-[#23244E]">
           {{ 'SALES_MANAGEMENT_2.THREE_MAIN_STRENGTHS.FULFILLMENT.RIBBON_TITLE' | translate }}
@@ -124,7 +122,7 @@
       </div>
 
       <div class="px-6 sm:px-7 pt-9 sm:pt-11 flex-1 flex flex-col justify-between gap-8">
-        <div class="text-center max-w-[490px] mx-auto">
+        <div class="text-center max-w-122.5 mx-auto">
           <h4
             class="text-[22px] sm:text-[24px] xl:text-[26px] font-bold leading-[1.26] tracking-[-0.015em] text-[#23244E]"
           >
@@ -139,17 +137,17 @@
           <div
             [style.background]="pipelineBarGradient"
             aria-hidden="true"
-            class="hidden sm:block absolute left-12 right-12 top-[52px] h-[6px] rounded-full pointer-events-none"
+            class="hidden sm:block absolute left-12 right-12 top-13 h-1.5 rounded-full pointer-events-none"
           ></div>
 
           <ol class="relative z-10 grid grid-cols-2 sm:grid-cols-5 gap-2.5 sm:gap-2">
             @for (stage of fulfillmentStages; track stage.id) {
               <li
-                class="fulfillment-stage-card flex flex-col rounded-[6px] bg-[#FDFDFD] p-2 pt-3.5 pb-3 shadow-[0_6px_18px_rgba(35,36,78,0.06)] last:col-span-2 sm:last:col-span-1 last:max-w-[165px] last:w-full last:justify-self-center sm:last:max-w-none"
+                class="fulfillment-stage-card flex flex-col rounded-md bg-[#FDFDFD] p-2 pt-3.5 pb-3 shadow-[0_6px_18px_rgba(35,36,78,0.06)] last:col-span-2 sm:last:col-span-1 last:max-w-41.25 last:w-full last:justify-self-center sm:last:max-w-none"
               >
                 <div
                   [style.background]="stepIconBackground"
-                  class="flex items-center justify-center h-[64px] xl:h-[70px] rounded-[8px] px-2"
+                  class="flex items-center justify-center h-16 xl:h-17.5 rounded-lg px-2"
                   aria-hidden="true"
                 >
                   <img
@@ -161,7 +159,7 @@
                   />
                 </div>
                 <div class="mt-2.5 -mx-0.5 flex-1 flex flex-col items-center justify-center text-center">
-                  <p class="text-[11px] xl:text-[11.5px] font-semibold leading-[1.25] text-[#23244E]">
+                  <p class="text-[11px] xl:text-[11.5px] font-semibold leading-tight text-[#23244E]">
                     {{ stage.titleKey | translate }}
                   </p>
                   <p class="mt-1 text-[9px] leading-[1.2] text-[#646A78]">
@@ -175,15 +173,14 @@
       </div>
     </article>
 
-    <!-- Card 3: Complete Order-to-Cash Visibility -->
     <article
-      class="lg:col-span-2 rounded-[24px] lg:rounded-[28px] bg-[#FDFDFD] shadow-[0_14px_40px_rgba(35,36,78,0.08)] pt-6 sm:pt-7 pb-7 sm:pb-8 overflow-hidden"
+      class="lg:col-span-2 rounded-3xl lg:rounded-[28px] bg-[#FDFDFD] shadow-[0_14px_40px_rgba(35,36,78,0.08)] pt-6 sm:pt-7 pb-7 sm:pb-8 overflow-hidden"
     >
       <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] gap-7 lg:gap-9 items-center">
         <div class="flex flex-col">
           <div
             [style.background]="ribbonBackground"
-            class="inline-flex flex-col justify-center w-[90%] sm:w-[418px] max-w-full rounded-r-[8px] px-6 py-2.5"
+            class="inline-flex flex-col justify-center w-[90%] sm:w-104.5 max-w-full rounded-r-lg px-6 py-2.5"
           >
             <h3 class="text-[13px] sm:text-[14px] font-semibold leading-snug tracking-[0.02em] uppercase text-[#23244E]">
               {{ 'SALES_MANAGEMENT_2.THREE_MAIN_STRENGTHS.VISIBILITY.RIBBON_TITLE' | translate }}
@@ -207,7 +204,7 @@
 
         <div class="px-6 sm:px-8 lg:pl-0 lg:pr-8">
           <div
-            class="rounded-[24px] bg-[#FDFDFD] shadow-[0_12px_36px_rgba(35,36,78,0.07)] overflow-hidden"
+            class="rounded-3xl bg-[#FDFDFD] shadow-[0_12px_36px_rgba(35,36,78,0.07)] overflow-hidden"
           >
             <div
               class="relative z-10 px-6 sm:px-7 py-5 bg-[#FDFDFD] shadow-[0_6px_18px_rgba(35,36,78,0.05)] flex items-center justify-between gap-4"
@@ -222,7 +219,7 @@
               </div>
               <span
                 [style.background]="statusPillGradient"
-                class="shrink-0 inline-flex items-center justify-center rounded-[6px] px-3.5 py-1.5 text-[11px] font-medium text-white shadow-[0_4px_12px_rgba(13,149,150,0.22)]"
+                class="shrink-0 inline-flex items-center justify-center rounded-md px-3.5 py-1.5 text-[11px] font-medium text-white shadow-[0_4px_12px_rgba(13,149,150,0.22)]"
               >
                 {{ 'SALES_MANAGEMENT_2.THREE_MAIN_STRENGTHS.VISIBILITY.BOARD_BADGE' | translate }}
               </span>
