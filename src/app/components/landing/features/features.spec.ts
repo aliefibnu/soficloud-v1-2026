@@ -16,9 +16,9 @@ describe('Features', () => {
       imports: [Features],
       providers: [
         provideRouter([
-          { path: 'financial-management-1', component: Features },
-          { path: 'sales-management-2', component: Features },
-          { path: 'procurement-management-3', component: Features },
+          { path: 'fitur/manajemen-keuangan', component: Features },
+          { path: 'fitur/manajemen-penjualan', component: Features },
+          { path: 'fitur/manajemen-pengadaan', component: Features },
         ]),
         provideTranslateService({
           fallbackLang: 'id',
@@ -88,14 +88,14 @@ describe('Features', () => {
     expect(firstBtn?.querySelector('.sr-only')?.textContent).toContain(
       'Manajemen Keuangan &\nAkuntansi',
     );
-    expect(firstBtn?.getAttribute('href')).toBe('/financial-management-1');
+    expect(firstBtn?.getAttribute('href')).toBe('/fitur/manajemen-keuangan');
     expect(firstBtn?.classList.contains('w-full')).toBe(true);
 
     const cardParagraphs = compiled.querySelectorAll('article p');
     expect(cardParagraphs.length).toBe(0);
   });
 
-  it('should link the first three feature cards to /financial-management-1, /sales-management-2, and /procurement-management-3 and keep #contact anchor behavior for remaining cards', async () => {
+  it('should link the first three feature cards to /fitur/manajemen-keuangan, /fitur/manajemen-penjualan, and /fitur/manajemen-pengadaan and keep #contact anchor behavior for remaining cards', async () => {
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
     const links = Array.from(compiled.querySelectorAll('article a')) as HTMLAnchorElement[];
@@ -105,22 +105,22 @@ describe('Features', () => {
       .spyOn(anchorService, 'navigateOrScrollToAnchor')
       .mockImplementation(() => {});
 
-    expect(links[0].getAttribute('href')).toBe('/financial-management-1');
+    expect(links[0].getAttribute('href')).toBe('/fitur/manajemen-keuangan');
     links[0].click();
     await fixture.whenStable();
-    expect(router.url).toBe('/financial-management-1');
+    expect(router.url).toBe('/fitur/manajemen-keuangan');
     expect(anchorSpy).not.toHaveBeenCalled();
 
-    expect(links[1].getAttribute('href')).toBe('/sales-management-2');
+    expect(links[1].getAttribute('href')).toBe('/fitur/manajemen-penjualan');
     links[1].click();
     await fixture.whenStable();
-    expect(router.url).toBe('/sales-management-2');
+    expect(router.url).toBe('/fitur/manajemen-penjualan');
     expect(anchorSpy).not.toHaveBeenCalled();
 
-    expect(links[2].getAttribute('href')).toBe('/procurement-management-3');
+    expect(links[2].getAttribute('href')).toBe('/fitur/manajemen-pengadaan');
     links[2].click();
     await fixture.whenStable();
-    expect(router.url).toBe('/procurement-management-3');
+    expect(router.url).toBe('/fitur/manajemen-pengadaan');
     expect(anchorSpy).not.toHaveBeenCalled();
 
     for (const link of links.slice(3)) {

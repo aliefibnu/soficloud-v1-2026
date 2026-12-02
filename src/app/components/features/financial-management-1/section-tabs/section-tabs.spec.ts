@@ -502,13 +502,13 @@ describe('FinancialManagement1 SectionTabs', () => {
     await TestBed.configureTestingModule({
       imports: [SectionTabs],
       providers: [
-        provideRouter([{ path: 'financial-management-1', component: SectionTabs }]),
+        provideRouter([{ path: 'fitur/manajemen-keuangan', component: SectionTabs }]),
         provideTranslateService({ fallbackLang: 'en', lang: 'en' }),
       ],
     }).compileComponents();
 
     const router = TestBed.inject(Router);
-    await router.navigateByUrl('/financial-management-1');
+    await router.navigateByUrl('/fitur/manajemen-keuangan');
 
     const routedFixture = TestBed.createComponent(SectionTabs);
     routedFixture.componentRef.setInput('tabs', FINANCIAL_TABS);
@@ -517,10 +517,10 @@ describe('FinancialManagement1 SectionTabs', () => {
 
     const links = routedFixture.debugElement.queryAll(By.css('nav ul li a'));
     expect(links[0].nativeElement.getAttribute('href')).toBe(
-      '/financial-management-1#financial-control',
+      '/fitur/manajemen-keuangan#financial-control',
     );
     expect(links[1].nativeElement.getAttribute('href')).toBe(
-      '/financial-management-1#capabilities',
+      '/fitur/manajemen-keuangan#capabilities',
     );
   });
 

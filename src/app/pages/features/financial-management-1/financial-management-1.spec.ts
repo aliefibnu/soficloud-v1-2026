@@ -15,7 +15,7 @@ describe('FinancialManagement1', () => {
     await TestBed.configureTestingModule({
       imports: [FinancialManagement1],
       providers: [
-        provideRouter([{ path: 'financial-management-1', component: FinancialManagement1 }]),
+        provideRouter([{ path: 'fitur/manajemen-keuangan', component: FinancialManagement1 }]),
         provideTranslateService({
           fallbackLang: 'id',
           lang: 'id',
@@ -24,7 +24,7 @@ describe('FinancialManagement1', () => {
     }).compileComponents();
 
     const router = TestBed.inject(Router);
-    await router.navigateByUrl('/financial-management-1');
+    await router.navigateByUrl('/fitur/manajemen-keuangan');
 
     fixture = TestBed.createComponent(FinancialManagement1);
     component = fixture.componentInstance;
@@ -99,13 +99,13 @@ describe('FinancialManagement1', () => {
     const tabLinks = fixture.debugElement.queryAll(By.css('app-section-tabs nav ul li a'));
     expect(tabLinks.length).toBe(5);
     expect(tabLinks[0].nativeElement.getAttribute('href')).toBe(
-      '/financial-management-1#financial-control',
+      '/fitur/manajemen-keuangan#financial-control',
     );
     expect(tabLinks[1].nativeElement.getAttribute('href')).toBe(
-      '/financial-management-1#capabilities',
+      '/fitur/manajemen-keuangan#capabilities',
     );
     expect(tabLinks[2].nativeElement.getAttribute('href')).toBe(
-      '/financial-management-1#expense-advance',
+      '/fitur/manajemen-keuangan#expense-advance',
     );
     expect(component.tabs.map((t) => t.id)).toEqual([
       'financial-control',

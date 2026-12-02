@@ -16,7 +16,7 @@ describe('ProcurementManagement3', () => {
       imports: [ProcurementManagement3],
       providers: [
         provideRouter([
-          { path: 'procurement-management-3', component: ProcurementManagement3 },
+          { path: 'fitur/manajemen-pengadaan', component: ProcurementManagement3 },
         ]),
         provideTranslateService({
           fallbackLang: 'id',
@@ -26,7 +26,7 @@ describe('ProcurementManagement3', () => {
     }).compileComponents();
 
     const router = TestBed.inject(Router);
-    await router.navigateByUrl('/procurement-management-3');
+    await router.navigateByUrl('/fitur/manajemen-pengadaan');
 
     fixture = TestBed.createComponent(ProcurementManagement3);
     component = fixture.componentInstance;
@@ -75,19 +75,19 @@ describe('ProcurementManagement3', () => {
     const tabLinks = fixture.debugElement.queryAll(By.css('app-section-tabs nav ul li a'));
     expect(tabLinks.length).toBe(5);
     expect(tabLinks[0].nativeElement.getAttribute('href')).toBe(
-      '/procurement-management-3#big-features',
+      '/fitur/manajemen-pengadaan#big-features',
     );
     expect(tabLinks[1].nativeElement.getAttribute('href')).toBe(
-      '/procurement-management-3#capabilities',
+      '/fitur/manajemen-pengadaan#capabilities',
     );
     expect(tabLinks[2].nativeElement.getAttribute('href')).toBe(
-      '/procurement-management-3#p2p-tracking',
+      '/fitur/manajemen-pengadaan#p2p-tracking',
     );
     expect(tabLinks[3].nativeElement.getAttribute('href')).toBe(
-      '/procurement-management-3#timeliness',
+      '/fitur/manajemen-pengadaan#timeliness',
     );
     expect(tabLinks[4].nativeElement.getAttribute('href')).toBe(
-      '/procurement-management-3#control-center',
+      '/fitur/manajemen-pengadaan#control-center',
     );
     expect(component.tabs.map((t) => t.id)).toEqual([
       'big-features',

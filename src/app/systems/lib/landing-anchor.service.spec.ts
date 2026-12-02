@@ -21,7 +21,7 @@ describe('LandingAnchorService', () => {
         LandingAnchorService,
         provideRouter([
           { path: '', component: DummyRouteComponent },
-          { path: 'business-realtime', component: DummyRouteComponent },
+          { path: 'pemantauan-realtime', component: DummyRouteComponent },
         ]),
       ],
     }).compileComponents();
@@ -203,7 +203,7 @@ describe('LandingAnchorService', () => {
   });
 
   it('should navigate to root fragment without prematurely mutating requiredOrder when called from another route', async () => {
-    await router.navigateByUrl('/business-realtime');
+    await router.navigateByUrl('/pemantauan-realtime');
     const navSpy = vi.spyOn(router, 'navigate').mockResolvedValue(true);
     const event = new MouseEvent('click');
     const preventSpy = vi.spyOn(event, 'preventDefault');
@@ -216,7 +216,7 @@ describe('LandingAnchorService', () => {
   });
 
   it('should consume explicit cross-route focus requests once and discard mismatched fragments', async () => {
-    await router.navigateByUrl('/business-realtime');
+    await router.navigateByUrl('/pemantauan-realtime');
     const navSpy = vi.spyOn(router, 'navigate').mockResolvedValue(true);
 
     service.navigateOrScrollToAnchor('features', new MouseEvent('click'), true, true);
@@ -257,7 +257,7 @@ describe('LandingAnchorService', () => {
     expect(pushStateSpy).not.toHaveBeenCalled();
     expect(service.requiredOrder()).toBe(0);
 
-    await router.navigateByUrl('/business-realtime');
+    await router.navigateByUrl('/pemantauan-realtime');
     const ctrlClickOffLanding = new MouseEvent('click', { ctrlKey: true });
     const preventOffLandingSpy = vi.spyOn(ctrlClickOffLanding, 'preventDefault');
 

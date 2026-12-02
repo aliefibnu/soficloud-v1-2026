@@ -60,7 +60,7 @@
         id: 1,
         titleKey: 'FEATURES.CARDS.FINANCIAL.TITLE',
         descKey: 'FEATURES.CARDS.FINANCIAL.DESC',
-        route: '/financial-management-1',
+        route: '/fitur/manajemen-keuangan',
         topBg: 'linear-gradient(180deg, #FFEFED 0%, #FBCBC5 100%)',
         domeBg: '#FFDFDC',
         layers: [
@@ -111,7 +111,7 @@
         id: 2,
         titleKey: 'FEATURES.CARDS.SALES.TITLE',
         descKey: 'FEATURES.CARDS.SALES.DESC',
-        route: '/sales-management-2',
+        route: '/fitur/manajemen-penjualan',
         topBg: 'linear-gradient(180deg, #EDF3FB 0%, #C3D7F7 100%)',
         domeBg: '#EBF2FD',
         layers: [
@@ -173,7 +173,7 @@
         id: 3,
         titleKey: 'FEATURES.CARDS.PROCUREMENT.TITLE',
         descKey: 'FEATURES.CARDS.PROCUREMENT.DESC',
-        route: '/procurement-management-3',
+        route: '/fitur/manajemen-pengadaan',
         topBg: 'linear-gradient(180deg, #DBE9E9 0%, #C9DEDE 100%)',
         domeBg: '#EDF4F4',
         layers: [

@@ -30,6 +30,6 @@ export class Hero {
   onAbout(): void {
     this.aboutClick.emit();
     this.contactClick.emit();
-    void this.router.navigate(['/recognize-sofi']);
+    void this.router.navigate(['/kenali-soficloud']);
   }
 }
