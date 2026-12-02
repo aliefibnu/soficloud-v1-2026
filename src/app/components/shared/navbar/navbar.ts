@@ -66,7 +66,7 @@ export class Navbar {
 
   private isScheduleDemoUrl(url: string): boolean {
     const path = url.split(/[?#]/)[0];
-    return path === '/schedule-demo';
+    return path === '/jadwalkan-demo';
   }
 
   private get initialPath(): string {
@@ -345,7 +345,7 @@ export class Navbar {
       void this.anchorService.scrollToAnchor('schedule-demo-form');
       this.anchorService.pushHashIfChanged('schedule-demo-form');
     } else {
-      this.router.navigate(['/schedule-demo']);
+      this.router.navigate(['/jadwalkan-demo']);
     }
   }
 

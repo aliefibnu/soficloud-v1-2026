@@ -6,52 +6,52 @@ export const routes: Routes = [
     loadComponent: () => import('../../pages/landing/landing').then((m) => m.Landing),
   },
   {
-    path: 'business-realtime',
+    path: 'pemantauan-realtime',
     loadComponent: () =>
       import('../../pages/business-control/business-realtime/business-realtime').then(
         (m) => m.BusinessRealtime,
       ),
   },
   {
-    path: 'connected-process',
+    path: 'proses-terhubung',
     loadComponent: () =>
       import('../../pages/business-control/connected-process/connected-process').then(
         (m) => m.ConnectedProcess,
       ),
   },
   {
-    path: 'smart-workflow',
+    path: 'alur-kerja-persetujuan',
     loadComponent: () =>
       import('../../pages/business-control/smart-workflow/smart-workflow').then(
         (m) => m.SmartWorkflow,
       ),
   },
   {
-    path: 'schedule-demo',
+    path: 'jadwalkan-demo',
     loadComponent: () =>
       import('../../pages/schedule-demo/schedule-demo').then((m) => m.ScheduleDemo),
   },
   {
-    path: 'recognize-sofi',
+    path: 'kenali-soficloud',
     loadComponent: () =>
       import('../../pages/recognize-sofi/recognize-sofi').then((m) => m.RecognizeSofi),
   },
   {
-    path: 'financial-management-1',
+    path: 'fitur/manajemen-keuangan',
     loadComponent: () =>
       import('../../pages/features/financial-management-1/financial-management-1').then(
         (m) => m.FinancialManagement1,
       ),
   },
   {
-    path: 'sales-management-2',
+    path: 'fitur/manajemen-penjualan',
     loadComponent: () =>
       import('../../pages/features/sales-management-2/sales-management-2').then(
         (m) => m.SalesManagement2,
       ),
   },
   {
-    path: 'procurement-management-3',
+    path: 'fitur/manajemen-pengadaan',
     loadComponent: () =>
       import('../../pages/features/procurement-management-3/procurement-management-3').then(
         (m) => m.ProcurementManagement3,

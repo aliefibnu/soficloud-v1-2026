@@ -15,7 +15,7 @@ describe('SalesManagement2', () => {
     await TestBed.configureTestingModule({
       imports: [SalesManagement2],
       providers: [
-        provideRouter([{ path: 'sales-management-2', component: SalesManagement2 }]),
+        provideRouter([{ path: 'fitur/manajemen-penjualan', component: SalesManagement2 }]),
         provideTranslateService({
           fallbackLang: 'id',
           lang: 'id',
@@ -24,7 +24,7 @@ describe('SalesManagement2', () => {
     }).compileComponents();
 
     const router = TestBed.inject(Router);
-    await router.navigateByUrl('/sales-management-2');
+    await router.navigateByUrl('/fitur/manajemen-penjualan');
 
     fixture = TestBed.createComponent(SalesManagement2);
     component = fixture.componentInstance;

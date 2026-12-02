@@ -389,39 +389,39 @@ describe('BusinessControl', () => {
       vi.useRealTimers();
     });
 
-    it('should link the real-time card CTA button to /business-realtime', () => {
+    it('should link the real-time card CTA button to /pemantauan-realtime', () => {
       fixture.detectChanges();
       const compiled = fixture.nativeElement as HTMLElement;
       const ctaLink = compiled.querySelector(
-        'a[routerlink="/business-realtime"], a[href="/business-realtime"]',
+        'a[routerlink="/pemantauan-realtime"], a[href="/pemantauan-realtime"]',
       );
       expect(ctaLink).toBeTruthy();
       expect(ctaLink?.getAttribute('routerlink') || ctaLink?.getAttribute('href')).toBe(
-        '/business-realtime',
+        '/pemantauan-realtime',
       );
     });
 
-    it('should link the connected-process card CTA button to /connected-process', () => {
+    it('should link the connected-process card CTA button to /proses-terhubung', () => {
       fixture.detectChanges();
       const compiled = fixture.nativeElement as HTMLElement;
       const ctaLink = compiled.querySelector(
-        'a[routerlink="/connected-process"], a[href="/connected-process"]',
+        'a[routerlink="/proses-terhubung"], a[href="/proses-terhubung"]',
       );
       expect(ctaLink).toBeTruthy();
       expect(ctaLink?.getAttribute('routerlink') || ctaLink?.getAttribute('href')).toBe(
-        '/connected-process',
+        '/proses-terhubung',
       );
     });
 
-    it('should link the smart-workflow card CTA button to /smart-workflow', () => {
+    it('should link the smart-workflow card CTA button to /alur-kerja-persetujuan', () => {
       fixture.detectChanges();
       const compiled = fixture.nativeElement as HTMLElement;
       const ctaLink = compiled.querySelector(
-        'a[routerlink="/smart-workflow"], a[href="/smart-workflow"]',
+        'a[routerlink="/alur-kerja-persetujuan"], a[href="/alur-kerja-persetujuan"]',
       );
       expect(ctaLink).toBeTruthy();
       expect(ctaLink?.getAttribute('routerlink') || ctaLink?.getAttribute('href')).toBe(
-        '/smart-workflow',
+        '/alur-kerja-persetujuan',
       );
     });
 

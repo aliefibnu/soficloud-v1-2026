@@ -33,8 +33,8 @@ describe('Navbar', () => {
         LandingAnchorService,
         provideRouter([
           { path: '', component: Navbar },
-          { path: 'business-realtime', component: Navbar },
-          { path: 'schedule-demo', component: Navbar },
+          { path: 'pemantauan-realtime', component: Navbar },
+          { path: 'jadwalkan-demo', component: Navbar },
         ]),
       ],
     }).compileComponents();
@@ -228,14 +228,14 @@ describe('Navbar', () => {
     expect(component.isMobileMenuOpen()).toBe(false);
   });
 
-  it('should navigate to /schedule-demo when onScheduleDemo is called from another page', () => {
+  it('should navigate to /jadwalkan-demo when onScheduleDemo is called from another page', () => {
     const navSpy = vi.spyOn(router, 'navigate').mockResolvedValue(true);
     component.onScheduleDemo();
-    expect(navSpy).toHaveBeenCalledWith(['/schedule-demo']);
+    expect(navSpy).toHaveBeenCalledWith(['/jadwalkan-demo']);
     navSpy.mockRestore();
   });
 
-  it('should scroll to schedule-demo-form anchor when onScheduleDemo is called while already on /schedule-demo', () => {
+  it('should scroll to schedule-demo-form anchor when onScheduleDemo is called while already on /jadwalkan-demo', () => {
     component.isScheduleDemoPage.set(true);
     const scrollSpy = vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
     const formEl = document.createElement('div');
@@ -265,7 +265,7 @@ describe('Navbar', () => {
     expect(component.isMobileMenuOpen()).toBe(false);
 
     component.onScheduleDemo();
-    expect(navSpy).toHaveBeenCalledWith(['/schedule-demo']);
+    expect(navSpy).toHaveBeenCalledWith(['/jadwalkan-demo']);
 
     navSpy.mockRestore();
   });
@@ -346,8 +346,8 @@ describe('Navbar', () => {
       expect(navAnchor.getAttribute('href')).toBe('#features');
     });
 
-    it('should disable highlight state completely when navigated to /business-realtime', async () => {
-      await router.navigateByUrl('/business-realtime');
+    it('should disable highlight state completely when navigated to /pemantauan-realtime', async () => {
+      await router.navigateByUrl('/pemantauan-realtime');
       fixture.detectChanges();
 
       expect(component.isLandingPage()).toBe(false);
@@ -388,7 +388,7 @@ describe('Navbar', () => {
     });
 
     it('should re-enable highlight state when navigating back to landing page', async () => {
-      await router.navigateByUrl('/business-realtime');
+      await router.navigateByUrl('/pemantauan-realtime');
       expect(component.isLandingPage()).toBe(false);
 
       await router.navigateByUrl('/');
@@ -402,7 +402,7 @@ describe('Navbar', () => {
       const revealSpy = vi.spyOn(anchorService, 'revealUpToAnchor');
       const scrollSpy = vi.spyOn(anchorService, 'scrollToAnchor').mockResolvedValue();
 
-      await router.navigateByUrl('/business-realtime');
+      await router.navigateByUrl('/pemantauan-realtime');
       expect(component.isLandingPage()).toBe(false);
 
       const navSpy = vi.spyOn(router, 'navigate').mockResolvedValue(true);
@@ -423,7 +423,7 @@ describe('Navbar', () => {
     it('should not leak requiredOrder when cross-route landing navigation is cancelled', async () => {
       const revealSpy = vi.spyOn(anchorService, 'revealUpToAnchor');
 
-      await router.navigateByUrl('/business-realtime');
+      await router.navigateByUrl('/pemantauan-realtime');
       expect(component.isLandingPage()).toBe(false);
 
       const navSpy = vi.spyOn(router, 'navigate').mockResolvedValue(false);

@@ -124,7 +124,7 @@ describe('Hero', () => {
     expect(emitted).toBe(true);
   });
 
-  it('should emit aboutClick and contactClick and navigate to /recognize-sofi when "Kenali Soficloud" button is clicked', () => {
+  it('should emit aboutClick and contactClick and navigate to /kenali-soficloud when "Kenali Soficloud" button is clicked', () => {
     const navigateSpy = vi.spyOn(router, 'navigate').mockResolvedValue(true);
     let aboutEmitted = false;
     let contactEmitted = false;
@@ -142,7 +142,7 @@ describe('Hero', () => {
 
     expect(aboutEmitted).toBe(true);
     expect(contactEmitted).toBe(true);
-    expect(navigateSpy).toHaveBeenCalledWith(['/recognize-sofi']);
+    expect(navigateSpy).toHaveBeenCalledWith(['/kenali-soficloud']);
   });
 
   it('should render the ambient background gradient layer without horizontal 1440px mask clipping and with bottom white fade transition', () => {

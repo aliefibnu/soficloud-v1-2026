@@ -2,9 +2,27 @@ import { routes } from './app.routes';
 import { Route } from '@angular/router';
 
 describe('app.routes', () => {
-  it('should include the connected-process route', () => {
+  it('should include the pemantauan-realtime route', () => {
+    const businessRealtimeRoute = routes.find(
+      (r: Route) => r.path === 'pemantauan-realtime',
+    );
+    expect(businessRealtimeRoute).toBeDefined();
+    expect(businessRealtimeRoute?.loadComponent).toBeDefined();
+  });
+
+  it('should lazy load the BusinessRealtime component', async () => {
+    const businessRealtimeRoute = routes.find(
+      (r: Route) => r.path === 'pemantauan-realtime',
+    );
+    const loadedComponent = await (
+      businessRealtimeRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
+
+  it('should include the proses-terhubung route', () => {
     const connectedProcessRoute = routes.find(
-      (r: Route) => r.path === 'connected-process',
+      (r: Route) => r.path === 'proses-terhubung',
     );
     expect(connectedProcessRoute).toBeDefined();
     expect(connectedProcessRoute?.loadComponent).toBeDefined();
@@ -12,7 +30,7 @@ describe('app.routes', () => {
 
   it('should lazy load the ConnectedProcess component', async () => {
     const connectedProcessRoute = routes.find(
-      (r: Route) => r.path === 'connected-process',
+      (r: Route) => r.path === 'proses-terhubung',
     );
     const loadedComponent = await (
       connectedProcessRoute?.loadComponent as () => Promise<unknown>
@@ -20,9 +38,9 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
-  it('should include the schedule-demo route', () => {
+  it('should include the jadwalkan-demo route', () => {
     const scheduleDemoRoute = routes.find(
-      (r: Route) => r.path === 'schedule-demo',
+      (r: Route) => r.path === 'jadwalkan-demo',
     );
     expect(scheduleDemoRoute).toBeDefined();
     expect(scheduleDemoRoute?.loadComponent).toBeDefined();
@@ -30,7 +48,7 @@ describe('app.routes', () => {
 
   it('should lazy load the ScheduleDemo component', async () => {
     const scheduleDemoRoute = routes.find(
-      (r: Route) => r.path === 'schedule-demo',
+      (r: Route) => r.path === 'jadwalkan-demo',
     );
     const loadedComponent = await (
       scheduleDemoRoute?.loadComponent as () => Promise<unknown>
@@ -38,9 +56,9 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
-  it('should include the smart-workflow route', () => {
+  it('should include the alur-kerja-persetujuan route', () => {
     const smartWorkflowRoute = routes.find(
-      (r: Route) => r.path === 'smart-workflow',
+      (r: Route) => r.path === 'alur-kerja-persetujuan',
     );
     expect(smartWorkflowRoute).toBeDefined();
     expect(smartWorkflowRoute?.loadComponent).toBeDefined();
@@ -48,7 +66,7 @@ describe('app.routes', () => {
 
   it('should lazy load the SmartWorkflow component', async () => {
     const smartWorkflowRoute = routes.find(
-      (r: Route) => r.path === 'smart-workflow',
+      (r: Route) => r.path === 'alur-kerja-persetujuan',
     );
     const loadedComponent = await (
       smartWorkflowRoute?.loadComponent as () => Promise<unknown>
@@ -56,9 +74,9 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
-  it('should include the recognize-sofi route', () => {
+  it('should include the kenali-soficloud route', () => {
     const recognizeSofiRoute = routes.find(
-      (r: Route) => r.path === 'recognize-sofi',
+      (r: Route) => r.path === 'kenali-soficloud',
     );
     expect(recognizeSofiRoute).toBeDefined();
     expect(recognizeSofiRoute?.loadComponent).toBeDefined();
@@ -66,7 +84,7 @@ describe('app.routes', () => {
 
   it('should lazy load the RecognizeSofi component', async () => {
     const recognizeSofiRoute = routes.find(
-      (r: Route) => r.path === 'recognize-sofi',
+      (r: Route) => r.path === 'kenali-soficloud',
     );
     const loadedComponent = await (
       recognizeSofiRoute?.loadComponent as () => Promise<unknown>
@@ -74,9 +92,9 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
-  it('should include the financial-management-1 route', () => {
+  it('should include the fitur/manajemen-keuangan route', () => {
     const financialManagementRoute = routes.find(
-      (r: Route) => r.path === 'financial-management-1',
+      (r: Route) => r.path === 'fitur/manajemen-keuangan',
     );
     expect(financialManagementRoute).toBeDefined();
     expect(financialManagementRoute?.loadComponent).toBeDefined();
@@ -84,7 +102,7 @@ describe('app.routes', () => {
 
   it('should lazy load the FinancialManagement1 component', async () => {
     const financialManagementRoute = routes.find(
-      (r: Route) => r.path === 'financial-management-1',
+      (r: Route) => r.path === 'fitur/manajemen-keuangan',
     );
     const loadedComponent = await (
       financialManagementRoute?.loadComponent as () => Promise<unknown>
@@ -92,9 +110,9 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
-  it('should include the sales-management-2 route', () => {
+  it('should include the fitur/manajemen-penjualan route', () => {
     const salesManagementRoute = routes.find(
-      (r: Route) => r.path === 'sales-management-2',
+      (r: Route) => r.path === 'fitur/manajemen-penjualan',
     );
     expect(salesManagementRoute).toBeDefined();
     expect(salesManagementRoute?.loadComponent).toBeDefined();
@@ -102,7 +120,7 @@ describe('app.routes', () => {
 
   it('should lazy load the SalesManagement2 component', async () => {
     const salesManagementRoute = routes.find(
-      (r: Route) => r.path === 'sales-management-2',
+      (r: Route) => r.path === 'fitur/manajemen-penjualan',
     );
     const loadedComponent = await (
       salesManagementRoute?.loadComponent as () => Promise<unknown>
@@ -110,9 +128,9 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
-  it('should include the procurement-management-3 route', () => {
+  it('should include the fitur/manajemen-pengadaan route', () => {
     const procurementManagementRoute = routes.find(
-      (r: Route) => r.path === 'procurement-management-3',
+      (r: Route) => r.path === 'fitur/manajemen-pengadaan',
     );
     expect(procurementManagementRoute).toBeDefined();
     expect(procurementManagementRoute?.loadComponent).toBeDefined();
@@ -120,7 +138,7 @@ describe('app.routes', () => {
 
   it('should lazy load the ProcurementManagement3 component', async () => {
     const procurementManagementRoute = routes.find(
-      (r: Route) => r.path === 'procurement-management-3',
+      (r: Route) => r.path === 'fitur/manajemen-pengadaan',
     );
     const loadedComponent = await (
       procurementManagementRoute?.loadComponent as () => Promise<unknown>

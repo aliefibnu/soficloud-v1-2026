@@ -495,13 +495,13 @@ describe('ProcurementManagement3 SectionTabs', () => {
     await TestBed.configureTestingModule({
       imports: [SectionTabs],
       providers: [
-        provideRouter([{ path: 'procurement-management-3', component: SectionTabs }]),
+        provideRouter([{ path: 'fitur/manajemen-pengadaan', component: SectionTabs }]),
         provideTranslateService({ fallbackLang: 'en', lang: 'en' }),
       ],
     }).compileComponents();
 
     const router = TestBed.inject(Router);
-    await router.navigateByUrl('/procurement-management-3');
+    await router.navigateByUrl('/fitur/manajemen-pengadaan');
 
     const routedFixture = TestBed.createComponent(SectionTabs);
     routedFixture.componentRef.setInput('tabs', PROCUREMENT_TABS);
@@ -510,10 +510,10 @@ describe('ProcurementManagement3 SectionTabs', () => {
 
     const links = routedFixture.debugElement.queryAll(By.css('nav ul li a'));
     expect(links[0].nativeElement.getAttribute('href')).toBe(
-      '/procurement-management-3#big-features',
+      '/fitur/manajemen-pengadaan#big-features',
     );
     expect(links[1].nativeElement.getAttribute('href')).toBe(
-      '/procurement-management-3#capabilities',
+      '/fitur/manajemen-pengadaan#capabilities',
     );
   });
 
