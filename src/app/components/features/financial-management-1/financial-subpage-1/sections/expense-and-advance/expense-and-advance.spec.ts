@@ -400,40 +400,69 @@ describe('ExpenseAndAdvance', () => {
     });
   });
 
-  it('should render claim-request.svg on card 01 and the 4-layer features/7 composite artwork on cards 02-06 in both panels', () => {
+  it('should render the 6 dedicated features/1 step SVG illustrations with intrinsic dimensions and width tokens in both panels', () => {
     const panels = fixture.debugElement.queryAll(By.css('[role="tabpanel"]'));
     expect(panels.length).toBe(2);
 
-    const expectedLayerSrcs = [
-      '/images/landing/features/7/Group 10258.svg',
-      '/images/landing/features/7/Group 9458.svg',
-      '/images/landing/features/7/Group 9419.svg',
-      '/images/landing/features/7/Group 9420.svg',
+    const expectedArtworks = [
+      {
+        src: '/images/landing/features/1/claim-request.svg',
+        width: '224',
+        height: '128',
+        widthCqi: '59.89cqi',
+      },
+      {
+        src: '/images/landing/features/1/notification.svg',
+        width: '209',
+        height: '165',
+        widthCqi: '55.88cqi',
+      },
+      {
+        src: '/images/landing/features/1/layered-approval.svg',
+        width: '233',
+        height: '174',
+        widthCqi: '62.30cqi',
+      },
+      {
+        src: '/images/landing/features/1/monitoring.svg',
+        width: '265',
+        height: '160',
+        widthCqi: '70.86cqi',
+      },
+      {
+        src: '/images/landing/features/1/payment-1.svg',
+        width: '176',
+        height: '143',
+        widthCqi: '47.06cqi',
+      },
+      {
+        src: '/images/landing/features/1/account-payable-1.svg',
+        width: '227',
+        height: '142',
+        widthCqi: '60.70cqi',
+      },
     ];
 
     panels.forEach((panel) => {
       const cards = panel.queryAll(By.css('article.expense-step-card'));
       expect(cards.length).toBe(6);
 
-      const card1Images = cards[0].queryAll(By.css('img'));
-      expect(card1Images.length).toBe(1);
-      const claimImg = card1Images[0].nativeElement as HTMLImageElement;
-      expect(claimImg.getAttribute('src')).toBe('/images/landing/features/1/claim-request.svg');
-      expect(claimImg.getAttribute('width')).toBe('226');
-      expect(claimImg.getAttribute('height')).toBe('194');
-      expect(claimImg.getAttribute('alt')).toBe('');
-      expect(claimImg.getAttribute('aria-hidden')).toBe('true');
+      cards.forEach((card, index) => {
+        const imgs = card.queryAll(By.css('img'));
+        expect(imgs.length).toBe(1);
 
-      for (let i = 1; i < cards.length; i++) {
-        const imgs = cards[i].queryAll(By.css('img'));
-        expect(imgs.length).toBe(4);
-        imgs.forEach((imgDe, layerIndex) => {
-          const img = imgDe.nativeElement as HTMLImageElement;
-          expect(img.getAttribute('src')).toBe(expectedLayerSrcs[layerIndex]);
-          expect(img.getAttribute('alt')).toBe('');
-          expect(img.getAttribute('aria-hidden')).toBe('true');
-        });
-      }
+        const img = imgs[0].nativeElement as HTMLImageElement;
+        const expected = expectedArtworks[index];
+
+        expect(img.getAttribute('src')).toBe(expected.src);
+        expect(img.getAttribute('width')).toBe(expected.width);
+        expect(img.getAttribute('height')).toBe(expected.height);
+        expect(img.style.getPropertyValue('--step-art-w')).toBe(expected.widthCqi);
+        expect(img.getAttribute('alt')).toBe('');
+        expect(img.getAttribute('aria-hidden')).toBe('true');
+        expect(img.getAttribute('draggable')).toBe('false');
+        expect(img.getAttribute('loading')).toBe('lazy');
+      });
     });
   });
 });

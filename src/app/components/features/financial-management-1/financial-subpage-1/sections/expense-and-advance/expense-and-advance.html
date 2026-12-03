@@ -106,33 +106,17 @@
                       </div>
 
                       <div class="expense-step-artwork" aria-hidden="true">
-                        @if (step.illustration === 'claim-request') {
-                          <img
-                            [ngSrc]="claimRequestImage.src"
-                            [width]="claimRequestImage.width"
-                            [height]="claimRequestImage.height"
-                            alt=""
-                            aria-hidden="true"
-                            draggable="false"
-                            loading="lazy"
-                            class="expense-claim-art select-none pointer-events-none"
-                          />
-                        } @else {
-                          <div class="expense-workflow-stage">
-                            @for (layer of workflowBoardLayers; track layer.id) {
-                              <img
-                                [ngSrc]="layer.src"
-                                [width]="layer.width"
-                                [height]="layer.height"
-                                alt=""
-                                aria-hidden="true"
-                                draggable="false"
-                                loading="lazy"
-                                [class]="'expense-workflow-layer select-none pointer-events-none ' + layer.className"
-                              />
-                            }
-                          </div>
-                        }
+                        <img
+                          [ngSrc]="step.imageSrc"
+                          [width]="step.imageWidth"
+                          [height]="step.imageHeight"
+                          [style.--step-art-w]="step.illustrationWidthCqi"
+                          alt=""
+                          aria-hidden="true"
+                          draggable="false"
+                          loading="lazy"
+                          class="expense-step-art select-none pointer-events-none"
+                        />
                       </div>
 
                       <div class="expense-step-copy relative z-10">

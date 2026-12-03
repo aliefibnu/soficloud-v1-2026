@@ -14,13 +14,12 @@ export interface ExpenseAdvanceTab {
   readonly steps: readonly ExpenseAdvanceStep[];
 }
 
-/** Decorative SVG layer inside the composite workflow illustration. */
-export interface ExpenseIllustrationLayer {
-  readonly id: string;
+/** Single SVG illustration metadata for a workflow step card. */
+export interface StepIllustrationAsset {
   readonly src: string;
   readonly width: number;
   readonly height: number;
-  readonly className: string;
+  readonly widthCqi: string;
 }
 
 /** Workflow step card rendered in sequential 01-06 DOM order with desktop snake placement. */
@@ -29,44 +28,104 @@ export interface ExpenseAdvanceStep {
   readonly number: string;
   readonly titleKey: string;
   readonly subtitleKey: string;
-  readonly illustration: 'claim-request' | 'workflow-board';
+  readonly imageSrc: string;
+  readonly imageWidth: number;
+  readonly imageHeight: number;
+  readonly illustrationWidthCqi: string;
   readonly desktopGridClass: string;
 }
 
-export const CLAIM_REQUEST_IMAGE = {
-  src: '/images/landing/features/1/claim-request.svg',
-  width: 226,
-  height: 194,
-} as const;
+/** Supported workflow step identifiers in sequential 01-06 order. */
+export type ExpenseAdvanceStepId =
+  | 'claim-request'
+  | 'notification'
+  | 'layered-approval'
+  | 'monitoring'
+  | 'payment'
+  | 'account-payable';
 
-export const WORKFLOW_BOARD_LAYERS: readonly ExpenseIllustrationLayer[] = [
+interface StepTemplateConfig {
+  readonly id: ExpenseAdvanceStepId;
+  readonly number: string;
+  readonly translationSegment: string;
+  readonly desktopGridClass: string;
+}
+
+export const STEP_ILLUSTRATIONS: Readonly<Record<ExpenseAdvanceStepId, StepIllustrationAsset>> = {
+  'claim-request': {
+    src: '/images/landing/features/1/claim-request.svg',
+    width: 224,
+    height: 128,
+    widthCqi: '59.89cqi',
+  },
+  notification: {
+    src: '/images/landing/features/1/notification.svg',
+    width: 209,
+    height: 165,
+    widthCqi: '55.88cqi',
+  },
+  'layered-approval': {
+    src: '/images/landing/features/1/layered-approval.svg',
+    width: 233,
+    height: 174,
+    widthCqi: '62.30cqi',
+  },
+  monitoring: {
+    src: '/images/landing/features/1/monitoring.svg',
+    width: 265,
+    height: 160,
+    widthCqi: '70.86cqi',
+  },
+  payment: {
+    src: '/images/landing/features/1/payment-1.svg',
+    width: 176,
+    height: 143,
+    widthCqi: '47.06cqi',
+  },
+  'account-payable': {
+    src: '/images/landing/features/1/account-payable-1.svg',
+    width: 227,
+    height: 142,
+    widthCqi: '60.70cqi',
+  },
+};
+
+const STEP_TEMPLATE_CONFIGS: readonly StepTemplateConfig[] = [
   {
-    id: 'board',
-    src: '/images/landing/features/7/Group 10258.svg',
-    width: 608,
-    height: 464,
-    className: 'expense-workflow-layer-board',
+    id: 'claim-request',
+    number: '01',
+    translationSegment: 'CLAIM_REQUEST',
+    desktopGridClass: 'lg:col-start-1 lg:row-start-1',
   },
   {
-    id: 'check-badge',
-    src: '/images/landing/features/7/Group 9458.svg',
-    width: 152,
-    height: 152,
-    className: 'expense-workflow-layer-check',
+    id: 'notification',
+    number: '02',
+    translationSegment: 'NOTIFICATION',
+    desktopGridClass: 'lg:col-start-2 lg:row-start-1',
   },
   {
-    id: 'pencil',
-    src: '/images/landing/features/7/Group 9419.svg',
-    width: 320,
-    height: 270,
-    className: 'expense-workflow-layer-pencil',
+    id: 'layered-approval',
+    number: '03',
+    translationSegment: 'LAYERED_APPROVAL',
+    desktopGridClass: 'lg:col-start-3 lg:row-start-1',
   },
   {
-    id: 'slip',
-    src: '/images/landing/features/7/Group 9420.svg',
-    width: 165,
-    height: 153,
-    className: 'expense-workflow-layer-slip',
+    id: 'monitoring',
+    number: '04',
+    translationSegment: 'MONITORING',
+    desktopGridClass: 'lg:col-start-3 lg:row-start-2',
+  },
+  {
+    id: 'payment',
+    number: '05',
+    translationSegment: 'PAYMENT',
+    desktopGridClass: 'lg:col-start-2 lg:row-start-2',
+  },
+  {
+    id: 'account-payable',
+    number: '06',
+    translationSegment: 'ACCOUNT_PAYABLE',
+    desktopGridClass: 'lg:col-start-1 lg:row-start-2',
   },
 ];
 
@@ -74,56 +133,20 @@ function buildWorkflowSteps(
   sectionKey: 'REIMBURSEMENT' | 'CASH_ADVANCE',
 ): readonly ExpenseAdvanceStep[] {
   const prefix = `FINANCIAL_MANAGEMENT_1.EXPENSE_AND_ADVANCE.${sectionKey}.STEPS`;
-  return [
-    {
-      id: 'claim-request',
-      number: '01',
-      titleKey: `${prefix}.CLAIM_REQUEST.TITLE`,
-      subtitleKey: `${prefix}.CLAIM_REQUEST.SUBTITLE`,
-      illustration: 'claim-request',
-      desktopGridClass: 'lg:col-start-1 lg:row-start-1',
-    },
-    {
-      id: 'notification',
-      number: '02',
-      titleKey: `${prefix}.NOTIFICATION.TITLE`,
-      subtitleKey: `${prefix}.NOTIFICATION.SUBTITLE`,
-      illustration: 'workflow-board',
-      desktopGridClass: 'lg:col-start-2 lg:row-start-1',
-    },
-    {
-      id: 'layered-approval',
-      number: '03',
-      titleKey: `${prefix}.LAYERED_APPROVAL.TITLE`,
-      subtitleKey: `${prefix}.LAYERED_APPROVAL.SUBTITLE`,
-      illustration: 'workflow-board',
-      desktopGridClass: 'lg:col-start-3 lg:row-start-1',
-    },
-    {
-      id: 'monitoring',
-      number: '04',
-      titleKey: `${prefix}.MONITORING.TITLE`,
-      subtitleKey: `${prefix}.MONITORING.SUBTITLE`,
-      illustration: 'workflow-board',
-      desktopGridClass: 'lg:col-start-3 lg:row-start-2',
-    },
-    {
-      id: 'payment',
-      number: '05',
-      titleKey: `${prefix}.PAYMENT.TITLE`,
-      subtitleKey: `${prefix}.PAYMENT.SUBTITLE`,
-      illustration: 'workflow-board',
-      desktopGridClass: 'lg:col-start-2 lg:row-start-2',
-    },
-    {
-      id: 'account-payable',
-      number: '06',
-      titleKey: `${prefix}.ACCOUNT_PAYABLE.TITLE`,
-      subtitleKey: `${prefix}.ACCOUNT_PAYABLE.SUBTITLE`,
-      illustration: 'workflow-board',
-      desktopGridClass: 'lg:col-start-1 lg:row-start-2',
-    },
-  ];
+  return STEP_TEMPLATE_CONFIGS.map((step) => {
+    const illustration = STEP_ILLUSTRATIONS[step.id];
+    return {
+      id: step.id,
+      number: step.number,
+      titleKey: `${prefix}.${step.translationSegment}.TITLE`,
+      subtitleKey: `${prefix}.${step.translationSegment}.SUBTITLE`,
+      imageSrc: illustration.src,
+      imageWidth: illustration.width,
+      imageHeight: illustration.height,
+      illustrationWidthCqi: illustration.widthCqi,
+      desktopGridClass: step.desktopGridClass,
+    };
+  });
 }
 
 @Component({
@@ -136,9 +159,6 @@ function buildWorkflowSteps(
   },
 })
 export class ExpenseAndAdvance {
-  readonly claimRequestImage = CLAIM_REQUEST_IMAGE;
-  readonly workflowBoardLayers = WORKFLOW_BOARD_LAYERS;
-
   readonly activeTabId = signal<ExpenseAdvanceTabId>('reimbursement');
 
   readonly tabs: readonly ExpenseAdvanceTab[] = [

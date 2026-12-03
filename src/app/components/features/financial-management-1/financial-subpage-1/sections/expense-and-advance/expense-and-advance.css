@@ -121,59 +121,14 @@
   pointer-events: none;
 }
 
-.expense-claim-art {
+.expense-step-art {
   display: block;
   position: absolute;
-  inset-block-start: -13.9cqi;
-  inset-inline-end: -10.2cqi;
-  inline-size: 60.2cqi;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  inline-size: var(--step-art-w, 48cqi);
   block-size: auto;
   max-inline-size: none;
-}
-
-.expense-workflow-stage {
-  position: absolute;
-  inset-block-start: -6cqi;
-  inset-inline-end: -15cqi;
-  inline-size: 68cqi;
-  aspect-ratio: 396 / 215;
-  transform: rotate(-2.5deg);
-  transform-origin: center;
-}
-
-.expense-workflow-layer {
-  display: block;
-  position: absolute;
-  block-size: auto;
-  max-inline-size: none;
-}
-
-.expense-workflow-layer-board {
-  z-index: 10;
-  inset-inline-start: 17%;
-  inset-block-end: -8%;
-  inline-size: 68%;
-}
-
-.expense-workflow-layer-check {
-  z-index: 20;
-  inset-inline-start: 10%;
-  inset-block-start: 14%;
-  inline-size: 17%;
-}
-
-.expense-workflow-layer-pencil {
-  z-index: 25;
-  inset-inline-start: 62%;
-  inset-block-start: 7%;
-  inline-size: 36%;
-}
-
-.expense-workflow-layer-slip {
-  z-index: 20;
-  inset-inline-start: 71%;
-  inset-block-end: -11%;
-  inline-size: 18%;
 }
 
 @media (prefers-reduced-motion: reduce) {
