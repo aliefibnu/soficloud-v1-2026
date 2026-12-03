@@ -24,28 +24,28 @@ const ID_TRANSLATIONS = {
         FLOW_TITLE: 'Dari expense claim hingga payment',
         STEPS: {
           CLAIM_REQUEST: {
-            TITLE: 'Claim Request',
-            SUBTITLE: 'Purpose & attachment',
+            TITLE: 'Pengajuan Klaim',
+            SUBTITLE: 'Tujuan & lampiran',
           },
           NOTIFICATION: {
-            TITLE: 'Notification',
+            TITLE: 'Notifikasi',
             SUBTITLE: 'Email / WhatsApp',
           },
           LAYERED_APPROVAL: {
-            TITLE: 'Layered Approval',
-            SUBTITLE: 'Authorization matrix',
+            TITLE: 'Approval Berjenjang',
+            SUBTITLE: 'Matriks otorisasi',
           },
           MONITORING: {
             TITLE: 'Monitoring',
-            SUBTITLE: 'Status & audit trail',
+            SUBTITLE: 'Status & jejak audit',
           },
           PAYMENT: {
-            TITLE: 'Payment',
-            SUBTITLE: 'Authorized settlement',
+            TITLE: 'Pembayaran',
+            SUBTITLE: 'Penyelesaian terotorisasi',
           },
           ACCOUNT_PAYABLE: {
-            TITLE: 'Account Payable',
-            SUBTITLE: 'Outstanding & aging',
+            TITLE: 'Utang Usaha',
+            SUBTITLE: 'Belum lunas & aging',
           },
         },
       },
@@ -53,28 +53,28 @@ const ID_TRANSLATIONS = {
         FLOW_TITLE: 'Dari cash request hingga settlement',
         STEPS: {
           ADVANCE_REQUEST: {
-            TITLE: 'Advance Request',
-            SUBTITLE: 'Purpose, amount, project',
+            TITLE: 'Pengajuan Uang Muka',
+            SUBTITLE: 'Tujuan, nominal, proyek',
           },
           LAYERED_APPROVAL: {
-            TITLE: 'Layered Approval',
-            SUBTITLE: 'Approval limit',
+            TITLE: 'Approval Berjenjang',
+            SUBTITLE: 'Batas persetujuan',
           },
           CASH_REALIZATION: {
-            TITLE: 'Cash Realization',
-            SUBTITLE: 'Payment to employee',
+            TITLE: 'Realisasi Kas',
+            SUBTITLE: 'Pencairan ke karyawan',
           },
           USAGE_RECORDING: {
-            TITLE: 'Usage Recording',
-            SUBTITLE: 'Expense & attachment',
+            TITLE: 'Pencatatan Pemakaian',
+            SUBTITLE: 'Biaya & lampiran',
           },
           SETTLEMENT: {
-            TITLE: 'Settlement',
-            SUBTITLE: 'Return / additional claim',
+            TITLE: 'Penyelesaian',
+            SUBTITLE: 'Pengembalian / klaim tambahan',
           },
           ACCOUNTING: {
-            TITLE: 'Accounting',
-            SUBTITLE: 'Cost centre / project / GL',
+            TITLE: 'Akuntansi',
+            SUBTITLE: 'Cost centre / proyek / GL',
           },
         },
       },
@@ -340,7 +340,7 @@ describe('ExpenseAndAdvance', () => {
     expect(component.activeTabId()).toBe('cash-advance');
   });
 
-  it('should render all 6 workflow cards in logical 01-06 DOM order with tab-specific desktop grid placement and copy', () => {
+  it('should render all 6 workflow cards in logical 01-06 DOM order with tab-specific desktop grid placement and localized copy in id and en', async () => {
     const panels = fixture.debugElement.queryAll(By.css('[role="tabpanel"]'));
     expect(panels.length).toBe(2);
 
@@ -356,7 +356,23 @@ describe('ExpenseAndAdvance', () => {
           ['lg:col-start-2', 'lg:row-start-2'],
           ['lg:col-start-1', 'lg:row-start-2'],
         ],
-        titles: [
+        idTitles: [
+          'Pengajuan Klaim',
+          'Notifikasi',
+          'Approval Berjenjang',
+          'Monitoring',
+          'Pembayaran',
+          'Utang Usaha',
+        ],
+        idSubtitles: [
+          'Tujuan & lampiran',
+          'Email / WhatsApp',
+          'Matriks otorisasi',
+          'Status & jejak audit',
+          'Penyelesaian terotorisasi',
+          'Belum lunas & aging',
+        ],
+        enTitles: [
           'Claim Request',
           'Notification',
           'Layered Approval',
@@ -364,7 +380,7 @@ describe('ExpenseAndAdvance', () => {
           'Payment',
           'Account Payable',
         ],
-        subtitles: [
+        enSubtitles: [
           'Purpose & attachment',
           'Email / WhatsApp',
           'Authorization matrix',
@@ -383,7 +399,23 @@ describe('ExpenseAndAdvance', () => {
           ['lg:col-start-2', 'lg:row-start-2'],
           ['lg:col-start-3', 'lg:row-start-2'],
         ],
-        titles: [
+        idTitles: [
+          'Pengajuan Uang Muka',
+          'Approval Berjenjang',
+          'Realisasi Kas',
+          'Pencatatan Pemakaian',
+          'Penyelesaian',
+          'Akuntansi',
+        ],
+        idSubtitles: [
+          'Tujuan, nominal, proyek',
+          'Batas persetujuan',
+          'Pencairan ke karyawan',
+          'Biaya & lampiran',
+          'Pengembalian / klaim tambahan',
+          'Cost centre / proyek / GL',
+        ],
+        enTitles: [
           'Advance Request',
           'Layered Approval',
           'Cash Realization',
@@ -391,7 +423,7 @@ describe('ExpenseAndAdvance', () => {
           'Settlement',
           'Accounting',
         ],
-        subtitles: [
+        enSubtitles: [
           'Purpose, amount, project',
           'Approval limit',
           'Payment to employee',
@@ -422,8 +454,25 @@ describe('ExpenseAndAdvance', () => {
         const subtitleText = item.query(By.css('h4 + p')).nativeElement.textContent.trim();
 
         expect(badgeText).toBe(expectedNumbers[index]);
-        expect(titleText).toBe(expected.titles[index]);
-        expect(subtitleText).toBe(expected.subtitles[index]);
+        expect(titleText).toBe(expected.idTitles[index]);
+        expect(subtitleText).toBe(expected.idSubtitles[index]);
+      });
+    });
+
+    translateService.use('en');
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    panels.forEach((panel, panelIndex) => {
+      const expected = panelExpectations[panelIndex];
+      const items = panel.queryAll(By.css('ol[role="list"] > li'));
+
+      items.forEach((item, index) => {
+        const titleText = item.query(By.css('h4')).nativeElement.textContent.trim();
+        const subtitleText = item.query(By.css('h4 + p')).nativeElement.textContent.trim();
+
+        expect(titleText).toBe(expected.enTitles[index]);
+        expect(subtitleText).toBe(expected.enSubtitles[index]);
       });
     });
   });

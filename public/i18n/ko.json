@@ -1367,28 +1367,28 @@
         "FLOW_TITLE": "비용 청구부터 지급 처리까지",
         "STEPS": {
           "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
+            "TITLE": "비용 청구",
+            "SUBTITLE": "목적 및 증빙 첨부"
           },
           "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+            "TITLE": "알림",
+            "SUBTITLE": "이메일 / WhatsApp"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "다단계 승인",
+            "SUBTITLE": "권한 매트릭스"
           },
           "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+            "TITLE": "모니터링",
+            "SUBTITLE": "상태 및 감사 추적"
           },
           "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+            "TITLE": "지급",
+            "SUBTITLE": "승인된 지급 처리"
           },
           "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+            "TITLE": "매입채무",
+            "SUBTITLE": "미결 내역 및 연령 분석"
           }
         }
       },
@@ -1396,28 +1396,28 @@
         "FLOW_TITLE": "가지급금 신청부터 정산 완료까지",
         "STEPS": {
           "ADVANCE_REQUEST": {
-            "TITLE": "Advance Request",
-            "SUBTITLE": "Purpose, amount, project"
+            "TITLE": "가지급금 신청",
+            "SUBTITLE": "목적, 금액, 프로젝트"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Approval limit"
+            "TITLE": "다단계 승인",
+            "SUBTITLE": "승인 한도"
           },
           "CASH_REALIZATION": {
-            "TITLE": "Cash Realization",
-            "SUBTITLE": "Payment to employee"
+            "TITLE": "현금 지급",
+            "SUBTITLE": "임직원 지급"
           },
           "USAGE_RECORDING": {
-            "TITLE": "Usage Recording",
-            "SUBTITLE": "Expense & attachment"
+            "TITLE": "사용 내역 기록",
+            "SUBTITLE": "비용 및 증빙 첨부"
           },
           "SETTLEMENT": {
-            "TITLE": "Settlement",
-            "SUBTITLE": "Return / additional claim"
+            "TITLE": "정산",
+            "SUBTITLE": "반납 / 추가 청구"
           },
           "ACCOUNTING": {
-            "TITLE": "Accounting",
-            "SUBTITLE": "Cost centre / project / GL"
+            "TITLE": "회계 처리",
+            "SUBTITLE": "코스트센터 / 프로젝트 / 총계정원장"
           }
         }
       }

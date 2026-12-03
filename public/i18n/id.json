@@ -1367,28 +1367,28 @@
         "FLOW_TITLE": "Dari expense claim hingga payment",
         "STEPS": {
           "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
+            "TITLE": "Pengajuan Klaim",
+            "SUBTITLE": "Tujuan & lampiran"
           },
           "NOTIFICATION": {
-            "TITLE": "Notification",
+            "TITLE": "Notifikasi",
             "SUBTITLE": "Email / WhatsApp"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "Approval Berjenjang",
+            "SUBTITLE": "Matriks otorisasi"
           },
           "MONITORING": {
             "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+            "SUBTITLE": "Status & jejak audit"
           },
           "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+            "TITLE": "Pembayaran",
+            "SUBTITLE": "Penyelesaian terotorisasi"
           },
           "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+            "TITLE": "Utang Usaha",
+            "SUBTITLE": "Belum lunas & aging"
           }
         }
       },
@@ -1396,28 +1396,28 @@
         "FLOW_TITLE": "Dari cash request hingga settlement",
         "STEPS": {
           "ADVANCE_REQUEST": {
-            "TITLE": "Advance Request",
-            "SUBTITLE": "Purpose, amount, project"
+            "TITLE": "Pengajuan Uang Muka",
+            "SUBTITLE": "Tujuan, nominal, proyek"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Approval limit"
+            "TITLE": "Approval Berjenjang",
+            "SUBTITLE": "Batas persetujuan"
           },
           "CASH_REALIZATION": {
-            "TITLE": "Cash Realization",
-            "SUBTITLE": "Payment to employee"
+            "TITLE": "Realisasi Kas",
+            "SUBTITLE": "Pencairan ke karyawan"
           },
           "USAGE_RECORDING": {
-            "TITLE": "Usage Recording",
-            "SUBTITLE": "Expense & attachment"
+            "TITLE": "Pencatatan Pemakaian",
+            "SUBTITLE": "Biaya & lampiran"
           },
           "SETTLEMENT": {
-            "TITLE": "Settlement",
-            "SUBTITLE": "Return / additional claim"
+            "TITLE": "Penyelesaian",
+            "SUBTITLE": "Pengembalian / klaim tambahan"
           },
           "ACCOUNTING": {
-            "TITLE": "Accounting",
-            "SUBTITLE": "Cost centre / project / GL"
+            "TITLE": "Akuntansi",
+            "SUBTITLE": "Cost centre / proyek / GL"
           }
         }
       }

@@ -1367,28 +1367,28 @@
         "FLOW_TITLE": "从费用申请到付款结算",
         "STEPS": {
           "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
+            "TITLE": "费用申请",
+            "SUBTITLE": "用途与附件"
           },
           "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+            "TITLE": "消息通知",
+            "SUBTITLE": "邮件 / WhatsApp"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "分级审批",
+            "SUBTITLE": "授权矩阵"
           },
           "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+            "TITLE": "流程监控",
+            "SUBTITLE": "状态与审计追踪"
           },
           "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+            "TITLE": "付款结算",
+            "SUBTITLE": "授权付款"
           },
           "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+            "TITLE": "应付账款",
+            "SUBTITLE": "未清款项与账龄"
           }
         }
       },
@@ -1396,28 +1396,28 @@
         "FLOW_TITLE": "从备用金申请到核销结算",
         "STEPS": {
           "ADVANCE_REQUEST": {
-            "TITLE": "Advance Request",
-            "SUBTITLE": "Purpose, amount, project"
+            "TITLE": "备用金申请",
+            "SUBTITLE": "用途、金额、项目"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Approval limit"
+            "TITLE": "分级审批",
+            "SUBTITLE": "审批额度"
           },
           "CASH_REALIZATION": {
-            "TITLE": "Cash Realization",
-            "SUBTITLE": "Payment to employee"
+            "TITLE": "现金发放",
+            "SUBTITLE": "向员工付款"
           },
           "USAGE_RECORDING": {
-            "TITLE": "Usage Recording",
-            "SUBTITLE": "Expense & attachment"
+            "TITLE": "使用记录",
+            "SUBTITLE": "费用与附件"
           },
           "SETTLEMENT": {
-            "TITLE": "Settlement",
-            "SUBTITLE": "Return / additional claim"
+            "TITLE": "核销结算",
+            "SUBTITLE": "退回 / 补领申请"
           },
           "ACCOUNTING": {
-            "TITLE": "Accounting",
-            "SUBTITLE": "Cost centre / project / GL"
+            "TITLE": "会计入账",
+            "SUBTITLE": "成本中心 / 项目 / 总账"
           }
         }
       }

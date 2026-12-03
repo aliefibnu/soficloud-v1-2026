@@ -1367,28 +1367,28 @@
         "FLOW_TITLE": "経費申請から支払処理まで",
         "STEPS": {
           "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
+            "TITLE": "経費申請",
+            "SUBTITLE": "目的・添付資料"
           },
           "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+            "TITLE": "通知",
+            "SUBTITLE": "メール / WhatsApp"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "多段階承認",
+            "SUBTITLE": "承認権限マトリクス"
           },
           "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+            "TITLE": "モニタリング",
+            "SUBTITLE": "ステータス・監査証跡"
           },
           "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+            "TITLE": "支払",
+            "SUBTITLE": "承認済み決済"
           },
           "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+            "TITLE": "買掛金",
+            "SUBTITLE": "未払残高・年齢調べ"
           }
         }
       },
@@ -1396,28 +1396,28 @@
         "FLOW_TITLE": "仮払申請から精算完了まで",
         "STEPS": {
           "ADVANCE_REQUEST": {
-            "TITLE": "Advance Request",
-            "SUBTITLE": "Purpose, amount, project"
+            "TITLE": "仮払申請",
+            "SUBTITLE": "目的・金額・プロジェクト"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Approval limit"
+            "TITLE": "多段階承認",
+            "SUBTITLE": "承認上限"
           },
           "CASH_REALIZATION": {
-            "TITLE": "Cash Realization",
-            "SUBTITLE": "Payment to employee"
+            "TITLE": "資金交付",
+            "SUBTITLE": "従業員への支払"
           },
           "USAGE_RECORDING": {
-            "TITLE": "Usage Recording",
-            "SUBTITLE": "Expense & attachment"
+            "TITLE": "使用記録",
+            "SUBTITLE": "経費・添付資料"
           },
           "SETTLEMENT": {
-            "TITLE": "Settlement",
-            "SUBTITLE": "Return / additional claim"
+            "TITLE": "精算",
+            "SUBTITLE": "返金 / 追加請求"
           },
           "ACCOUNTING": {
-            "TITLE": "Accounting",
-            "SUBTITLE": "Cost centre / project / GL"
+            "TITLE": "会計処理",
+            "SUBTITLE": "コストセンター / プロジェクト / GL"
           }
         }
       }
