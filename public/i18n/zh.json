@@ -68,7 +68,7 @@
       "INSIGHT": {
         "TAB": "财务与成本洞察",
         "TITLE": "财务与成本深度洞察，赋能明智决策。",
-        "DESC": "营收、毛利、现金流、应收应付、库存价值、预算对比实际、成本与利润均在统一步调的财务视图中清晰呈现。"
+        "DESC": "营收、毛利、现金流、应收应付、库存价值、预算对比实际、成本与利润均在统一的财务视图中清晰呈现。"
       }
     },
     "MONTHS": {
@@ -472,7 +472,7 @@
     },
     "VISIBILITY_FUNCTION": {
       "TITLE": "跨职能全局洞察",
-      "SUBTITLE": "从客户订单到财务状况，管理层可纵览各业务环节的关键指标。以下展示展示了团队如何发现机遇、规避瓶颈并跟进进行中的各项任务。",
+      "SUBTITLE": "从客户订单到财务状况，管理层可纵览各业务环节的关键指标。以下视图展示了团队如何发现机遇、规避瓶颈并跟进进行中的各项任务。",
       "TABS": {
         "SALES_PERFORMANCE": "销售业绩",
         "PROCUREMENT_CONTROL": "采购控制",
@@ -589,7 +589,7 @@
         }
       },
       "ORDER_PIPELINE": {
-        "TITLE": "从下单到验收\n全程跟踪单笔订单",
+        "TITLE": "从下单到收款\n全程跟踪单笔订单",
         "DESCRIPTION": "Order Pipeline展示客户订单、产品、原材料可用性、采购与验收、生产制造、交付发货直到发票和收款之间的关联。团队可以清晰查看各环节进展及需关注的瓶颈点。",
         "DECISION_TEXT": "按流程阶段定位订单瓶颈，而非仅关注最终订单状态",
         "MOCKUP": {
@@ -771,7 +771,7 @@
             "DESC": "确认应收账款"
           },
           "STEP_5": {
-            "TITLE": "收款收据 (Receipt)",
+            "TITLE": "收款单 (Receipt)",
             "DESC": "收到结算款项"
           }
         },
@@ -803,16 +803,16 @@
             "DESC": "零部件与工序标准"
           },
           "STEP_2": {
-            "TITLE": "生产计划 (Production Planning)",
-            "DESC": "排期与资源分配"
+            "TITLE": "生产计划 / MRP",
+            "DESC": "核查物料需求"
           },
           "STEP_3": {
-            "TITLE": "制造工单 (Manufacturing Order)",
-            "DESC": "下达生产工单"
+            "TITLE": "采购寻源 (Procurement)",
+            "DESC": "补足物料缺口"
           },
           "STEP_4": {
-            "TITLE": "制造工艺跟踪 (Process Tracking)",
-            "DESC": "现场工时与物料消耗"
+            "TITLE": "制造工单 (Manufacturing Order)",
+            "DESC": "执行生产制造"
           },
           "STEP_5": {
             "TITLE": "标准成本与差异分析",
@@ -831,7 +831,7 @@
           },
           "P2P": {
             "TAGS": "Procurement pipeline · Goods receipt · A/P aging · Cash out",
-            "DISCLAIMER": "货物入库记录库存变动与暂估应付；最终费用分摊与税务确认为供应商发票过账时处理。"
+            "DISCLAIMER": "货物入库记录库存变动与暂估应付；科目分摊与最终费用确认在供应商发票过账时处理。"
           },
           "P2PR": {
             "TAGS": "Production plan · Work in Process · Material issuance · Standard cost",
