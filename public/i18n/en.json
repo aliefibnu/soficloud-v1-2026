@@ -1220,14 +1220,6 @@
       "BADGE_LABEL": "Financial Management & Accounting",
       "ILLUSTRATION_ALT": "Illustration of SOFICloud financial report clipboard, magnifying glass, and calculator"
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "Financial management sections",
-      "FINANCIAL_CONTROL": "FINANCIAL CONTROL",
-      "TEN_CAPABILITIES": "10 CAPABILITIES",
-      "EXPENSE_ADVANCE": "EXPENSE & ADVANCE",
-      "REPORTING": "REPORTING",
-      "INTEGRATION": "INTEGRATION"
-    },
     "FINANCIAL_CONTROL": {
       "TITLE": "Control Your Business From One Place",
       "SUBTITLE": "Choose the area you want to inspect. Every process connects to the same data and can be traced at any time",
@@ -1403,29 +1395,29 @@
       "CASH_ADVANCE": {
         "FLOW_TITLE": "From cash request to settlement",
         "STEPS": {
-          "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
-          },
-          "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+          "ADVANCE_REQUEST": {
+            "TITLE": "Advance Request",
+            "SUBTITLE": "Purpose, amount, project"
           },
           "LAYERED_APPROVAL": {
             "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "SUBTITLE": "Approval limit"
           },
-          "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+          "CASH_REALIZATION": {
+            "TITLE": "Cash Realization",
+            "SUBTITLE": "Payment to employee"
           },
-          "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+          "USAGE_RECORDING": {
+            "TITLE": "Usage Recording",
+            "SUBTITLE": "Expense & attachment"
           },
-          "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+          "SETTLEMENT": {
+            "TITLE": "Settlement",
+            "SUBTITLE": "Return / additional claim"
+          },
+          "ACCOUNTING": {
+            "TITLE": "Accounting",
+            "SUBTITLE": "Cost centre / project / GL"
           }
         }
       }
@@ -1533,6 +1525,12 @@
     "SUBFOOTER": {
       "TITLE": "See how your company's finance workflows\ncan run on SOFICloud.",
       "DESCRIPTION": "From operational transactions, approvals, and cash control,\nto financial statements and management analysis."
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Integrated Business System with Clear Visibility\nand Accurate Accounting",
+      "DESCRIPTION": "SOFICloud unifies business transaction workflows, dashboard visibility, and accounting entries in one system\nso every activity stays transparent, controlled, and delivers accurate accounting impact.",
+      "CTA_LEARN_MORE": "Learn More",
+      "CTA_SR_CONTEXT": "expense, dashboard, and accounting integration workflows"
     }
   },
   "SALES_MANAGEMENT_2": {
@@ -1742,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "Sales management sections",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "One Sales Workflow from Demand\nto Delivery and Billing",
+      "DESCRIPTION": "SOFICloud connects the order-to-cash pipeline, four management perspectives on a single Sales Order,\nand fulfillment-to-billing execution in one integrated workflow.",
+      "CTA_LEARN_MORE": "Learn More",
+      "CTA_SR_CONTEXT": "order-to-cash pipeline, sales order perspectives, and delivery execution"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {

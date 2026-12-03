@@ -113,7 +113,7 @@
         "ALERT_1_TIME": "10分前",
         "ALERT_2_TITLE": "生産計画が80.4%の目標に達しました",
         "ALERT_2_TIME": "1時間前",
-        "ALERT_3_TITLE": "21億ルピアの期日請求書が確認待ちです",
+        "ALERT_3_TITLE": "21億ルピアの期日到来請求書が確認待ちです",
         "ALERT_3_TIME": "3時間前"
       },
       "PROFILE": {
@@ -455,7 +455,7 @@
   },
   "PRICE": {
     "HEADING": "ここから始める\nあなたのニーズを実現",
-    "STARTING_FROM": "料金プラン",
+    "STARTING_FROM": "開始価格",
     "AMOUNT": "Rp 2.500.000",
     "PERIOD": "/月",
     "BUTTON": "料金詳細を見る"
@@ -589,7 +589,7 @@
         }
       },
       "ORDER_PIPELINE": {
-        "TITLE": "受注から検収まで\n1つの注文を追跡",
+        "TITLE": "受注から入金まで\n1つの注文を追跡",
         "DESCRIPTION": "Order Pipelineは顧客注文、製品、原材料の在庫状況、購買と受入、製造、納品、請求書および入金までのつながりを可視化します。チームは進行した工程と注意が必要な箇所を一目で把握できます。",
         "DECISION_TEXT": "最終的な注文ステータスだけでなく、工程の位置からボトルネックを特定",
         "MOCKUP": {
@@ -803,16 +803,16 @@
             "DESC": "部品構成・工程ルート基準"
           },
           "STEP_2": {
-            "TITLE": "生産計画 (Production Planning)",
-            "DESC": "スケジュール・資源配分"
+            "TITLE": "生産計画 / MRP",
+            "DESC": "資材所要量の確認"
           },
           "STEP_3": {
-            "TITLE": "製造指示 (Manufacturing Order)",
-            "DESC": "製造指図書の発行"
+            "TITLE": "購買・調達 (Procurement)",
+            "DESC": "不足資材の補充"
           },
           "STEP_4": {
-            "TITLE": "製造工程実績 (Process Tracking)",
-            "DESC": "実績工数・材料投入記録"
+            "TITLE": "製造指図 (Manufacturing Order)",
+            "DESC": "製造の実行"
           },
           "STEP_5": {
             "TITLE": "標準原価・差異分析",
@@ -831,7 +831,7 @@
           },
           "P2P": {
             "TAGS": "Procurement pipeline · Goods receipt · A/P aging · Cash out",
-            "DISCLAIMER": "入庫伝票は在庫移動および未払計上を記録します。最終的な費用化および税務認識は仕入先請求書の計上時に行われます。"
+            "DISCLAIMER": "入庫伝票は在庫移動および未請求の未払計上を記録します。勘定配賦および最終的な費用認識は仕入先請求書の計上時に行われます。"
           },
           "P2PR": {
             "TAGS": "Production plan · Work in Process · Material issuance · Standard cost",
@@ -1220,14 +1220,6 @@
       "BADGE_LABEL": "財務管理・会計",
       "ILLUSTRATION_ALT": "SOFICloudの財務レポートクリップボード、虫眼鏡、電卓のイラスト"
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "財務管理セクション",
-      "FINANCIAL_CONTROL": "財務管理",
-      "TEN_CAPABILITIES": "10の機能",
-      "EXPENSE_ADVANCE": "経費・仮払金",
-      "REPORTING": "レポート",
-      "INTEGRATION": "システム連携"
-    },
     "FINANCIAL_CONTROL": {
       "TITLE": "一つの画面からビジネスを統制",
       "SUBTITLE": "確認したい領域を選択してください。すべてのプロセスが同一データで連携し、いつでも追跡できます",
@@ -1375,57 +1367,57 @@
         "FLOW_TITLE": "経費申請から支払処理まで",
         "STEPS": {
           "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
+            "TITLE": "経費申請",
+            "SUBTITLE": "目的・添付資料"
           },
           "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+            "TITLE": "通知",
+            "SUBTITLE": "メール / WhatsApp"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "多段階承認",
+            "SUBTITLE": "承認権限マトリクス"
           },
           "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+            "TITLE": "モニタリング",
+            "SUBTITLE": "ステータス・監査証跡"
           },
           "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+            "TITLE": "支払",
+            "SUBTITLE": "承認済み決済"
           },
           "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+            "TITLE": "買掛金",
+            "SUBTITLE": "未払残高・債務の経過期間"
           }
         }
       },
       "CASH_ADVANCE": {
         "FLOW_TITLE": "仮払申請から精算完了まで",
         "STEPS": {
-          "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
-          },
-          "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+          "ADVANCE_REQUEST": {
+            "TITLE": "仮払申請",
+            "SUBTITLE": "目的・金額・プロジェクト"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "多段階承認",
+            "SUBTITLE": "承認上限"
           },
-          "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+          "CASH_REALIZATION": {
+            "TITLE": "資金交付",
+            "SUBTITLE": "従業員への支払"
           },
-          "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+          "USAGE_RECORDING": {
+            "TITLE": "使用記録",
+            "SUBTITLE": "経費・添付資料"
           },
-          "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+          "SETTLEMENT": {
+            "TITLE": "精算",
+            "SUBTITLE": "返金 / 追加請求"
+          },
+          "ACCOUNTING": {
+            "TITLE": "会計処理",
+            "SUBTITLE": "コストセンター / プロジェクト / GL"
           }
         }
       }
@@ -1441,7 +1433,7 @@
         },
         "RECEIVABLE_PAYABLE": {
           "TITLE": "売掛金・買掛金",
-          "DESCRIPTION": "売掛・買掛年齢調べ（AR/AP Aging）、得意先・仕入先明細表、支払期日分析。"
+          "DESCRIPTION": "売掛・買掛の経過期間（AR/AP Aging）、得意先・仕入先明細表、支払期日分析。"
         },
         "ACCOUNTING_REPORTS": {
           "TITLE": "会計レポート",
@@ -1533,6 +1525,12 @@
     "SUBFOOTER": {
       "TITLE": "貴社の財務業務フローがSOFICloudで\nどのように運用できるかご覧ください。",
       "DESCRIPTION": "日々の業務取引、承認、資金管理から、\n財務諸表および経営分析まで一貫して対応します。"
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "明確な可視性と正確な会計を連携する\n統合ビジネスシステム",
+      "DESCRIPTION": "SOFICloudは業務取引プロセス、ダッシュボードの可視化、会計記帳をひとつのシステムに統合し、\nあらゆる業務活動を明確かつ統制された状態で記録して正確な会計インパクトを実現します。",
+      "CTA_LEARN_MORE": "詳細を見る",
+      "CTA_SR_CONTEXT": "経費・仮払、ダッシュボード、会計連携フロー"
     }
   },
   "SALES_MANAGEMENT_2": {
@@ -1742,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "販売管理セクション",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "需要から出荷・請求までをつなぐ\n統合販売ワークフロー",
+      "DESCRIPTION": "SOFICloudはOrder-to-Cashパイプライン、1つの受注における4つの経営視点、\nそして充足から出荷・請求までの実行プロセスをひとつの連携フローで結びます。",
+      "CTA_LEARN_MORE": "詳細を見る",
+      "CTA_SR_CONTEXT": "Order-to-Cashパイプライン、受注の4つの視点、出荷実行フロー"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {
@@ -2011,7 +2007,7 @@
       "TITLE": "取引の発生日と実際に記録された\n日時を正確に把握",
       "SUBTITLE": "Document Date は業務発生日、Create Date は SOFICloud 上で取引が作成された日時を示します。両者の差分から、在庫・原価・会計締め日に影響する事務遅延を経営層が把握できます。",
       "TABLE_ARIA_LABEL": "Document Date、Create Date、Entry Gap の比較表",
-      "CARDS_ARIA_LABEL": "タイムリー性監視の3つの主な効果",
+      "CARDS_ARIA_LABEL": "適時性モニタリングの3つの主な効果",
       "COLUMNS": {
         "DOCUMENT": "DOCUMENT",
         "DOCUMENT_DATE": "DOCUMENT DATE",
@@ -2044,7 +2040,7 @@
         },
         "CARD_2": {
           "TITLE": "売掛・買掛管理",
-          "DESCRIPTION": "AR/AP年齢調べ、取引先明細、支払期日分析を網羅。"
+          "DESCRIPTION": "AR/AP経過期間分析、取引先明細、支払期日分析を網羅。"
         },
         "CARD_3": {
           "TITLE": "会計レポート",

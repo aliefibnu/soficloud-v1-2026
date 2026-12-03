@@ -110,6 +110,24 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
+  it('should include the fitur/manajemen-keuangan/lanjutan route', () => {
+    const financialSubpageRoute = routes.find(
+      (r: Route) => r.path === 'fitur/manajemen-keuangan/lanjutan',
+    );
+    expect(financialSubpageRoute).toBeDefined();
+    expect(financialSubpageRoute?.loadComponent).toBeDefined();
+  });
+
+  it('should lazy load the FinancialSubpage1 component', async () => {
+    const financialSubpageRoute = routes.find(
+      (r: Route) => r.path === 'fitur/manajemen-keuangan/lanjutan',
+    );
+    const loadedComponent = await (
+      financialSubpageRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
+
   it('should include the fitur/manajemen-penjualan route', () => {
     const salesManagementRoute = routes.find(
       (r: Route) => r.path === 'fitur/manajemen-penjualan',
@@ -124,6 +142,24 @@ describe('app.routes', () => {
     );
     const loadedComponent = await (
       salesManagementRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
+
+  it('should include the fitur/manajemen-penjualan/lanjutan route', () => {
+    const salesSubpageRoute = routes.find(
+      (r: Route) => r.path === 'fitur/manajemen-penjualan/lanjutan',
+    );
+    expect(salesSubpageRoute).toBeDefined();
+    expect(salesSubpageRoute?.loadComponent).toBeDefined();
+  });
+
+  it('should lazy load the SalesSubpage2 component', async () => {
+    const salesSubpageRoute = routes.find(
+      (r: Route) => r.path === 'fitur/manajemen-penjualan/lanjutan',
+    );
+    const loadedComponent = await (
+      salesSubpageRoute?.loadComponent as () => Promise<unknown>
     )();
     expect(loadedComponent).toBeDefined();
   });

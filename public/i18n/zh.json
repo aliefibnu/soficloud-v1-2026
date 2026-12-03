@@ -68,7 +68,7 @@
       "INSIGHT": {
         "TAB": "财务与成本洞察",
         "TITLE": "财务与成本深度洞察，赋能明智决策。",
-        "DESC": "营收、毛利、现金流、应收应付、库存价值、预算对比实际、成本与利润均在统一步调的财务视图中清晰呈现。"
+        "DESC": "营收、毛利、现金流、应收应付、库存价值、预算对比实际、成本与利润均在统一的财务视图中清晰呈现。"
       }
     },
     "MONTHS": {
@@ -472,7 +472,7 @@
     },
     "VISIBILITY_FUNCTION": {
       "TITLE": "跨职能全局洞察",
-      "SUBTITLE": "从客户订单到财务状况，管理层可纵览各业务环节的关键指标。以下展示展示了团队如何发现机遇、规避瓶颈并跟进进行中的各项任务。",
+      "SUBTITLE": "从客户订单到财务状况，管理层可纵览各业务环节的关键指标。以下视图展示了团队如何发现机遇、规避瓶颈并跟进进行中的各项任务。",
       "TABS": {
         "SALES_PERFORMANCE": "销售业绩",
         "PROCUREMENT_CONTROL": "采购控制",
@@ -589,7 +589,7 @@
         }
       },
       "ORDER_PIPELINE": {
-        "TITLE": "从下单到验收\n全程跟踪单笔订单",
+        "TITLE": "从下单到收款\n全程跟踪单笔订单",
         "DESCRIPTION": "Order Pipeline展示客户订单、产品、原材料可用性、采购与验收、生产制造、交付发货直到发票和收款之间的关联。团队可以清晰查看各环节进展及需关注的瓶颈点。",
         "DECISION_TEXT": "按流程阶段定位订单瓶颈，而非仅关注最终订单状态",
         "MOCKUP": {
@@ -771,7 +771,7 @@
             "DESC": "确认应收账款"
           },
           "STEP_5": {
-            "TITLE": "收款收据 (Receipt)",
+            "TITLE": "收款单 (Receipt)",
             "DESC": "收到结算款项"
           }
         },
@@ -803,16 +803,16 @@
             "DESC": "零部件与工序标准"
           },
           "STEP_2": {
-            "TITLE": "生产计划 (Production Planning)",
-            "DESC": "排期与资源分配"
+            "TITLE": "生产计划 / MRP",
+            "DESC": "核查物料需求"
           },
           "STEP_3": {
-            "TITLE": "制造工单 (Manufacturing Order)",
-            "DESC": "下达生产工单"
+            "TITLE": "采购寻源 (Procurement)",
+            "DESC": "补足物料缺口"
           },
           "STEP_4": {
-            "TITLE": "制造工艺跟踪 (Process Tracking)",
-            "DESC": "现场工时与物料消耗"
+            "TITLE": "制造工单 (Manufacturing Order)",
+            "DESC": "执行生产制造"
           },
           "STEP_5": {
             "TITLE": "标准成本与差异分析",
@@ -831,7 +831,7 @@
           },
           "P2P": {
             "TAGS": "Procurement pipeline · Goods receipt · A/P aging · Cash out",
-            "DISCLAIMER": "货物入库记录库存变动与暂估应付；最终费用分摊与税务确认为供应商发票过账时处理。"
+            "DISCLAIMER": "货物入库记录库存变动与暂估应付；科目分摊与最终费用确认在供应商发票过账时处理。"
           },
           "P2PR": {
             "TAGS": "Production plan · Work in Process · Material issuance · Standard cost",
@@ -1220,14 +1220,6 @@
       "BADGE_LABEL": "财务管理与会计",
       "ILLUSTRATION_ALT": "SOFICloud 财务报表写字板、放大镜与计算器插图"
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "财务管理板块",
-      "FINANCIAL_CONTROL": "财务管控",
-      "TEN_CAPABILITIES": "10项核心能力",
-      "EXPENSE_ADVANCE": "报销与预付款",
-      "REPORTING": "财务报表",
-      "INTEGRATION": "系统集成"
-    },
     "FINANCIAL_CONTROL": {
       "TITLE": "在一个平台全面掌控业务",
       "SUBTITLE": "选择您想查看的领域。每个流程都连接到同一套数据，随时可追溯",
@@ -1375,57 +1367,57 @@
         "FLOW_TITLE": "从费用申请到付款结算",
         "STEPS": {
           "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
+            "TITLE": "费用申请",
+            "SUBTITLE": "用途与附件"
           },
           "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+            "TITLE": "消息通知",
+            "SUBTITLE": "邮件 / WhatsApp"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "分级审批",
+            "SUBTITLE": "授权矩阵"
           },
           "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+            "TITLE": "流程监控",
+            "SUBTITLE": "状态与审计追踪"
           },
           "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+            "TITLE": "付款结算",
+            "SUBTITLE": "授权付款"
           },
           "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+            "TITLE": "应付账款",
+            "SUBTITLE": "未清款项与账龄"
           }
         }
       },
       "CASH_ADVANCE": {
         "FLOW_TITLE": "从备用金申请到核销结算",
         "STEPS": {
-          "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
-          },
-          "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+          "ADVANCE_REQUEST": {
+            "TITLE": "备用金申请",
+            "SUBTITLE": "用途、金额、项目"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "分级审批",
+            "SUBTITLE": "审批额度"
           },
-          "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+          "CASH_REALIZATION": {
+            "TITLE": "现金发放",
+            "SUBTITLE": "向员工付款"
           },
-          "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+          "USAGE_RECORDING": {
+            "TITLE": "使用记录",
+            "SUBTITLE": "费用与附件"
           },
-          "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+          "SETTLEMENT": {
+            "TITLE": "核销结算",
+            "SUBTITLE": "退回 / 补领申请"
+          },
+          "ACCOUNTING": {
+            "TITLE": "会计入账",
+            "SUBTITLE": "成本中心 / 项目 / 总账"
           }
         }
       }
@@ -1533,6 +1525,12 @@
     "SUBFOOTER": {
       "TITLE": "了解贵司的财务业务流程如何\n在 SOFICloud 上高效运行。",
       "DESCRIPTION": "从日常业务单据、审批流程、资金控制，\n直达财务报表与管理分析。"
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "兼具清晰可视性与精准核算的\n一体化业务系统",
+      "DESCRIPTION": "SOFICloud 将业务交易流程、仪表板视图与会计记账整合于同一系统，\n确保每项业务活动清晰可查、合规受控，并形成精准的财务核算结果。",
+      "CTA_LEARN_MORE": "了解更多",
+      "CTA_SR_CONTEXT": "报销与预支、仪表板及财务集成流程"
     }
   },
   "SALES_MANAGEMENT_2": {
@@ -1742,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "销售管理章节",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "贯通需求、交付与开票的\n一体化销售业务流程",
+      "DESCRIPTION": "SOFICloud 将 Order-to-Cash 全流程、同一张销售订单的四大管理视角，\n以及从缺口补足到发运开票的执行环节整合于同一协同体系中。",
+      "CTA_LEARN_MORE": "了解更多",
+      "CTA_SR_CONTEXT": "Order-to-Cash 全流程、销售订单多维视角与交付执行"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {

@@ -1220,14 +1220,6 @@
       "BADGE_LABEL": "Financial Management & Accounting",
       "ILLUSTRATION_ALT": "Ilustrasi papan klip laporan keuangan, kaca pembesar, dan kalkulator SOFICloud"
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "Bagian manajemen keuangan",
-      "FINANCIAL_CONTROL": "KONTROL KEUANGAN",
-      "TEN_CAPABILITIES": "10 KAPABILITAS",
-      "EXPENSE_ADVANCE": "BIAYA & UANG MUKA",
-      "REPORTING": "PELAPORAN",
-      "INTEGRATION": "INTEGRASI"
-    },
     "FINANCIAL_CONTROL": {
       "TITLE": "Kendalikan Bisnis Dari Satu Tempat",
       "SUBTITLE": "Pilih area yang ingin dilihat. Setiap proses terhubung ke data yang sama dan dapat ditelusuri kapan saja",
@@ -1375,57 +1367,57 @@
         "FLOW_TITLE": "Dari expense claim hingga payment",
         "STEPS": {
           "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
+            "TITLE": "Pengajuan Klaim",
+            "SUBTITLE": "Tujuan & lampiran"
           },
           "NOTIFICATION": {
-            "TITLE": "Notification",
+            "TITLE": "Notifikasi",
             "SUBTITLE": "Email / WhatsApp"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "Approval Berjenjang",
+            "SUBTITLE": "Matriks otorisasi"
           },
           "MONITORING": {
             "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+            "SUBTITLE": "Status & jejak audit"
           },
           "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+            "TITLE": "Pembayaran",
+            "SUBTITLE": "Penyelesaian terotorisasi"
           },
           "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+            "TITLE": "Utang Usaha",
+            "SUBTITLE": "Belum lunas & aging"
           }
         }
       },
       "CASH_ADVANCE": {
         "FLOW_TITLE": "Dari cash request hingga settlement",
         "STEPS": {
-          "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
-          },
-          "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+          "ADVANCE_REQUEST": {
+            "TITLE": "Pengajuan Uang Muka",
+            "SUBTITLE": "Tujuan, nominal, proyek"
           },
           "LAYERED_APPROVAL": {
-            "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "TITLE": "Approval Berjenjang",
+            "SUBTITLE": "Batas persetujuan"
           },
-          "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+          "CASH_REALIZATION": {
+            "TITLE": "Realisasi Kas",
+            "SUBTITLE": "Pencairan ke karyawan"
           },
-          "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+          "USAGE_RECORDING": {
+            "TITLE": "Pencatatan Pemakaian",
+            "SUBTITLE": "Biaya & lampiran"
           },
-          "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+          "SETTLEMENT": {
+            "TITLE": "Penyelesaian",
+            "SUBTITLE": "Pengembalian / klaim tambahan"
+          },
+          "ACCOUNTING": {
+            "TITLE": "Akuntansi",
+            "SUBTITLE": "Cost centre / proyek / GL"
           }
         }
       }
@@ -1533,6 +1525,12 @@
     "SUBFOOTER": {
       "TITLE": "Lihat bagaimana alur finance perusahaan\nAnda dapat dijalankan di SOFICloud.",
       "DESCRIPTION": "Mulai dari transaksi operasional, approval, cash control,\nsampai laporan keuangan dan analisa manajemen."
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Sistem Bisnis Terintegrasi dengan Visibilitas\ndan Accounting yang Akurat",
+      "DESCRIPTION": "SOFICloud mengintegrasikan proses transaksi bisnis, tampilan dashboard, dan pencatatan akuntansi dalam satu sistem\nuntuk memastikan setiap aktivitas tercatat dengan jelas, terkontrol, dan memberikan dampak accounting yang akurat.",
+      "CTA_LEARN_MORE": "Pelajari Selengkapnya",
+      "CTA_SR_CONTEXT": "alur expense, dashboard, dan integrasi akuntansi"
     }
   },
   "SALES_MANAGEMENT_2": {
@@ -1742,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "Bagian manajemen penjualan",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Satu Alur Penjualan dari Permintaan\nhingga Pengiriman dan Penagihan",
+      "DESCRIPTION": "SOFICloud menghubungkan order-to-cash pipeline, empat perspektif manajemen dalam satu Sales Order,\nserta eksekusi pemenuhan hingga pengiriman dan penagihan dalam satu alur terintegrasi.",
+      "CTA_LEARN_MORE": "Pelajari Selengkapnya",
+      "CTA_SR_CONTEXT": "alur order-to-cash, perspektif sales order, dan eksekusi pengiriman"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {
