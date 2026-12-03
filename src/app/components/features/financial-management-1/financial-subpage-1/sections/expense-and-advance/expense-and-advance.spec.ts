@@ -52,29 +52,29 @@ const ID_TRANSLATIONS = {
       CASH_ADVANCE: {
         FLOW_TITLE: 'Dari cash request hingga settlement',
         STEPS: {
-          CLAIM_REQUEST: {
-            TITLE: 'Claim Request',
-            SUBTITLE: 'Purpose & attachment',
-          },
-          NOTIFICATION: {
-            TITLE: 'Notification',
-            SUBTITLE: 'Email / WhatsApp',
+          ADVANCE_REQUEST: {
+            TITLE: 'Advance Request',
+            SUBTITLE: 'Purpose, amount, project',
           },
           LAYERED_APPROVAL: {
             TITLE: 'Layered Approval',
-            SUBTITLE: 'Authorization matrix',
+            SUBTITLE: 'Approval limit',
           },
-          MONITORING: {
-            TITLE: 'Monitoring',
-            SUBTITLE: 'Status & audit trail',
+          CASH_REALIZATION: {
+            TITLE: 'Cash Realization',
+            SUBTITLE: 'Payment to employee',
           },
-          PAYMENT: {
-            TITLE: 'Payment',
-            SUBTITLE: 'Authorized settlement',
+          USAGE_RECORDING: {
+            TITLE: 'Usage Recording',
+            SUBTITLE: 'Expense & attachment',
           },
-          ACCOUNT_PAYABLE: {
-            TITLE: 'Account Payable',
-            SUBTITLE: 'Outstanding & aging',
+          SETTLEMENT: {
+            TITLE: 'Settlement',
+            SUBTITLE: 'Return / additional claim',
+          },
+          ACCOUNTING: {
+            TITLE: 'Accounting',
+            SUBTITLE: 'Cost centre / project / GL',
           },
         },
       },
@@ -131,29 +131,29 @@ const EN_TRANSLATIONS = {
       CASH_ADVANCE: {
         FLOW_TITLE: 'From cash request to settlement',
         STEPS: {
-          CLAIM_REQUEST: {
-            TITLE: 'Claim Request',
-            SUBTITLE: 'Purpose & attachment',
-          },
-          NOTIFICATION: {
-            TITLE: 'Notification',
-            SUBTITLE: 'Email / WhatsApp',
+          ADVANCE_REQUEST: {
+            TITLE: 'Advance Request',
+            SUBTITLE: 'Purpose, amount, project',
           },
           LAYERED_APPROVAL: {
             TITLE: 'Layered Approval',
-            SUBTITLE: 'Authorization matrix',
+            SUBTITLE: 'Approval limit',
           },
-          MONITORING: {
-            TITLE: 'Monitoring',
-            SUBTITLE: 'Status & audit trail',
+          CASH_REALIZATION: {
+            TITLE: 'Cash Realization',
+            SUBTITLE: 'Payment to employee',
           },
-          PAYMENT: {
-            TITLE: 'Payment',
-            SUBTITLE: 'Authorized settlement',
+          USAGE_RECORDING: {
+            TITLE: 'Usage Recording',
+            SUBTITLE: 'Expense & attachment',
           },
-          ACCOUNT_PAYABLE: {
-            TITLE: 'Account Payable',
-            SUBTITLE: 'Outstanding & aging',
+          SETTLEMENT: {
+            TITLE: 'Settlement',
+            SUBTITLE: 'Return / additional claim',
+          },
+          ACCOUNTING: {
+            TITLE: 'Accounting',
+            SUBTITLE: 'Cost centre / project / GL',
           },
         },
       },
@@ -340,52 +340,80 @@ describe('ExpenseAndAdvance', () => {
     expect(component.activeTabId()).toBe('cash-advance');
   });
 
-  it('should render all 6 workflow cards in logical 01-06 DOM order with desktop snake placement classes in both panels', () => {
+  it('should render all 6 workflow cards in logical 01-06 DOM order with tab-specific desktop grid placement and copy', () => {
     const panels = fixture.debugElement.queryAll(By.css('[role="tabpanel"]'));
     expect(panels.length).toBe(2);
 
-    const expectedDesktopGridClasses = [
-      ['lg:col-start-1', 'lg:row-start-1'],
-      ['lg:col-start-2', 'lg:row-start-1'],
-      ['lg:col-start-3', 'lg:row-start-1'],
-      ['lg:col-start-3', 'lg:row-start-2'],
-      ['lg:col-start-2', 'lg:row-start-2'],
-      ['lg:col-start-1', 'lg:row-start-2'],
-    ];
-
     const expectedNumbers = ['01', '02', '03', '04', '05', '06'];
-    const expectedTitles = [
-      'Claim Request',
-      'Notification',
-      'Layered Approval',
-      'Monitoring',
-      'Payment',
-      'Account Payable',
-    ];
-    const expectedSubtitles = [
-      'Purpose & attachment',
-      'Email / WhatsApp',
-      'Authorization matrix',
-      'Status & audit trail',
-      'Authorized settlement',
-      'Outstanding & aging',
+    const panelExpectations = [
+      {
+        headingId: 'expense-advance-flow-heading-reimbursement',
+        desktopGridClasses: [
+          ['lg:col-start-1', 'lg:row-start-1'],
+          ['lg:col-start-2', 'lg:row-start-1'],
+          ['lg:col-start-3', 'lg:row-start-1'],
+          ['lg:col-start-3', 'lg:row-start-2'],
+          ['lg:col-start-2', 'lg:row-start-2'],
+          ['lg:col-start-1', 'lg:row-start-2'],
+        ],
+        titles: [
+          'Claim Request',
+          'Notification',
+          'Layered Approval',
+          'Monitoring',
+          'Payment',
+          'Account Payable',
+        ],
+        subtitles: [
+          'Purpose & attachment',
+          'Email / WhatsApp',
+          'Authorization matrix',
+          'Status & audit trail',
+          'Authorized settlement',
+          'Outstanding & aging',
+        ],
+      },
+      {
+        headingId: 'expense-advance-flow-heading-cash-advance',
+        desktopGridClasses: [
+          ['lg:col-start-1', 'lg:row-start-1'],
+          ['lg:col-start-2', 'lg:row-start-1'],
+          ['lg:col-start-3', 'lg:row-start-1'],
+          ['lg:col-start-1', 'lg:row-start-2'],
+          ['lg:col-start-2', 'lg:row-start-2'],
+          ['lg:col-start-3', 'lg:row-start-2'],
+        ],
+        titles: [
+          'Advance Request',
+          'Layered Approval',
+          'Cash Realization',
+          'Usage Recording',
+          'Settlement',
+          'Accounting',
+        ],
+        subtitles: [
+          'Purpose, amount, project',
+          'Approval limit',
+          'Payment to employee',
+          'Expense & attachment',
+          'Return / additional claim',
+          'Cost centre / project / GL',
+        ],
+      },
     ];
 
     panels.forEach((panel, panelIndex) => {
-      const expectedHeadingId =
-        panelIndex === 0
-          ? 'expense-advance-flow-heading-reimbursement'
-          : 'expense-advance-flow-heading-cash-advance';
+      const expected = panelExpectations[panelIndex];
       const list = panel.query(By.css('ol[role="list"]'));
       expect(list).toBeTruthy();
-      expect(list.nativeElement.getAttribute('aria-labelledby')).toBe(expectedHeadingId);
+      expect(list.nativeElement.getAttribute('aria-labelledby')).toBe(expected.headingId);
 
       const items = panel.queryAll(By.css('ol[role="list"] > li'));
       expect(items.length).toBe(6);
 
       items.forEach((item, index) => {
         const el = item.nativeElement as HTMLElement;
-        for (const cls of expectedDesktopGridClasses[index]) {
+        for (const cls of expected.desktopGridClasses[index]) {
           expect(el.classList.contains(cls)).toBe(true);
         }
 
@@ -394,59 +422,100 @@ describe('ExpenseAndAdvance', () => {
         const subtitleText = item.query(By.css('h4 + p')).nativeElement.textContent.trim();
 
         expect(badgeText).toBe(expectedNumbers[index]);
-        expect(titleText).toBe(expectedTitles[index]);
-        expect(subtitleText).toBe(expectedSubtitles[index]);
+        expect(titleText).toBe(expected.titles[index]);
+        expect(subtitleText).toBe(expected.subtitles[index]);
       });
     });
   });
 
-  it('should render the 6 dedicated features/1 step SVG illustrations with intrinsic dimensions and width tokens in both panels', () => {
+  it('should render tab-specific features/1 step SVG illustrations with intrinsic dimensions and width tokens', () => {
     const panels = fixture.debugElement.queryAll(By.css('[role="tabpanel"]'));
     expect(panels.length).toBe(2);
 
-    const expectedArtworks = [
-      {
-        src: '/images/landing/features/1/claim-request.svg',
-        width: '224',
-        height: '128',
-        widthCqi: '59.89cqi',
-      },
-      {
-        src: '/images/landing/features/1/notification.svg',
-        width: '209',
-        height: '165',
-        widthCqi: '55.88cqi',
-      },
-      {
-        src: '/images/landing/features/1/layered-approval.svg',
-        width: '233',
-        height: '174',
-        widthCqi: '62.30cqi',
-      },
-      {
-        src: '/images/landing/features/1/monitoring.svg',
-        width: '265',
-        height: '160',
-        widthCqi: '70.86cqi',
-      },
-      {
-        src: '/images/landing/features/1/payment-1.svg',
-        width: '176',
-        height: '143',
-        widthCqi: '47.06cqi',
-      },
-      {
-        src: '/images/landing/features/1/account-payable-1.svg',
-        width: '227',
-        height: '142',
-        widthCqi: '60.70cqi',
-      },
+    const expectedArtworksByPanel = [
+      [
+        {
+          src: '/images/landing/features/1/claim-request.svg',
+          width: '224',
+          height: '128',
+          widthCqi: '59.89cqi',
+        },
+        {
+          src: '/images/landing/features/1/notification.svg',
+          width: '209',
+          height: '165',
+          widthCqi: '55.88cqi',
+        },
+        {
+          src: '/images/landing/features/1/layered-approval.svg',
+          width: '233',
+          height: '174',
+          widthCqi: '62.30cqi',
+        },
+        {
+          src: '/images/landing/features/1/monitoring.svg',
+          width: '265',
+          height: '160',
+          widthCqi: '70.86cqi',
+        },
+        {
+          src: '/images/landing/features/1/payment-1.svg',
+          width: '176',
+          height: '143',
+          widthCqi: '47.06cqi',
+        },
+        {
+          src: '/images/landing/features/1/account-payable-1.svg',
+          width: '227',
+          height: '142',
+          widthCqi: '60.70cqi',
+        },
+      ],
+      [
+        {
+          src: '/images/landing/features/1/advance-request.svg',
+          width: '242',
+          height: '173',
+          widthCqi: '64.71cqi',
+        },
+        {
+          src: '/images/landing/features/1/layered-approval-1.svg',
+          width: '211',
+          height: '166',
+          widthCqi: '56.42cqi',
+        },
+        {
+          src: '/images/landing/features/1/cash-realization.svg',
+          width: '259',
+          height: '160',
+          widthCqi: '69.25cqi',
+        },
+        {
+          src: '/images/landing/features/1/usage-recording.svg',
+          width: '233',
+          height: '189',
+          widthCqi: '62.30cqi',
+        },
+        {
+          src: '/images/landing/features/1/settlement-1.svg',
+          width: '228',
+          height: '192',
+          widthCqi: '60.96cqi',
+        },
+        {
+          src: '/images/landing/features/1/accounting.svg',
+          width: '207',
+          height: '161',
+          widthCqi: '55.35cqi',
+        },
+      ],
     ];
 
-    panels.forEach((panel) => {
+    panels.forEach((panel, panelIndex) => {
       const cards = panel.queryAll(By.css('article.expense-step-card'));
       expect(cards.length).toBe(6);
 
+      const expectedArtworks = expectedArtworksByPanel[panelIndex];
       cards.forEach((card, index) => {
         const imgs = card.queryAll(By.css('img'));
         expect(imgs.length).toBe(1);

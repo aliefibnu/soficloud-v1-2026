@@ -22,7 +22,7 @@ export interface StepIllustrationAsset {
   readonly widthCqi: string;
 }
 
-/** Workflow step card rendered in sequential 01-06 DOM order with desktop snake placement. */
+/** Workflow step card rendered in sequential 01-06 DOM order with desktop grid placement. */
 export interface ExpenseAdvanceStep {
   readonly id: string;
   readonly number: string;
@@ -35,23 +35,30 @@ export interface ExpenseAdvanceStep {
   readonly desktopGridClass: string;
 }
 
-/** Supported workflow step identifiers in sequential 01-06 order. */
-export type ExpenseAdvanceStepId =
+/** Unique artwork keys across both Reimbursement and Cash Advance workflow steps. */
+export type StepIllustrationKey =
   | 'claim-request'
   | 'notification'
   | 'layered-approval'
   | 'monitoring'
   | 'payment'
-  | 'account-payable';
+  | 'account-payable'
+  | 'advance-request'
+  | 'cash-advance-layered-approval'
+  | 'cash-realization'
+  | 'usage-recording'
+  | 'settlement'
+  | 'accounting';
 
 interface StepTemplateConfig {
-  readonly id: ExpenseAdvanceStepId;
+  readonly id: string;
   readonly number: string;
   readonly translationSegment: string;
+  readonly illustrationKey: StepIllustrationKey;
   readonly desktopGridClass: string;
 }
 
-export const STEP_ILLUSTRATIONS: Readonly<Record<ExpenseAdvanceStepId, StepIllustrationAsset>> = {
+export const STEP_ILLUSTRATIONS: Readonly<Record<StepIllustrationKey, StepIllustrationAsset>> = {
   'claim-request': {
     src: '/images/landing/features/1/claim-request.svg',
     width: 224,
@@ -88,53 +95,141 @@ export const STEP_ILLUSTRATIONS: Readonly<Record<ExpenseAdvanceStepId, StepIllus
     height: 142,
     widthCqi: '60.70cqi',
   },
+  'advance-request': {
+    src: '/images/landing/features/1/advance-request.svg',
+    width: 242,
+    height: 173,
+    widthCqi: '64.71cqi',
+  },
+  'cash-advance-layered-approval': {
+    src: '/images/landing/features/1/layered-approval-1.svg',
+    width: 211,
+    height: 166,
+    widthCqi: '56.42cqi',
+  },
+  'cash-realization': {
+    src: '/images/landing/features/1/cash-realization.svg',
+    width: 259,
+    height: 160,
+    widthCqi: '69.25cqi',
+  },
+  'usage-recording': {
+    src: '/images/landing/features/1/usage-recording.svg',
+    width: 233,
+    height: 189,
+    widthCqi: '62.30cqi',
+  },
+  settlement: {
+    src: '/images/landing/features/1/settlement-1.svg',
+    width: 228,
+    height: 192,
+    widthCqi: '60.96cqi',
+  },
+  accounting: {
+    src: '/images/landing/features/1/accounting.svg',
+    width: 207,
+    height: 161,
+    widthCqi: '55.35cqi',
+  },
 };
 
-const STEP_TEMPLATE_CONFIGS: readonly StepTemplateConfig[] = [
+const REIMBURSEMENT_STEP_CONFIGS: readonly StepTemplateConfig[] = [
   {
     id: 'claim-request',
     number: '01',
     translationSegment: 'CLAIM_REQUEST',
+    illustrationKey: 'claim-request',
     desktopGridClass: 'lg:col-start-1 lg:row-start-1',
   },
   {
     id: 'notification',
     number: '02',
     translationSegment: 'NOTIFICATION',
+    illustrationKey: 'notification',
     desktopGridClass: 'lg:col-start-2 lg:row-start-1',
   },
   {
     id: 'layered-approval',
     number: '03',
     translationSegment: 'LAYERED_APPROVAL',
+    illustrationKey: 'layered-approval',
     desktopGridClass: 'lg:col-start-3 lg:row-start-1',
   },
   {
     id: 'monitoring',
     number: '04',
     translationSegment: 'MONITORING',
+    illustrationKey: 'monitoring',
     desktopGridClass: 'lg:col-start-3 lg:row-start-2',
   },
   {
     id: 'payment',
     number: '05',
     translationSegment: 'PAYMENT',
+    illustrationKey: 'payment',
     desktopGridClass: 'lg:col-start-2 lg:row-start-2',
   },
   {
     id: 'account-payable',
     number: '06',
     translationSegment: 'ACCOUNT_PAYABLE',
+    illustrationKey: 'account-payable',
     desktopGridClass: 'lg:col-start-1 lg:row-start-2',
+  },
+];
+
+const CASH_ADVANCE_STEP_CONFIGS: readonly StepTemplateConfig[] = [
+  {
+    id: 'advance-request',
+    number: '01',
+    translationSegment: 'ADVANCE_REQUEST',
+    illustrationKey: 'advance-request',
+    desktopGridClass: 'lg:col-start-1 lg:row-start-1',
+  },
+  {
+    id: 'layered-approval',
+    number: '02',
+    translationSegment: 'LAYERED_APPROVAL',
+    illustrationKey: 'cash-advance-layered-approval',
+    desktopGridClass: 'lg:col-start-2 lg:row-start-1',
+  },
+  {
+    id: 'cash-realization',
+    number: '03',
+    translationSegment: 'CASH_REALIZATION',
+    illustrationKey: 'cash-realization',
+    desktopGridClass: 'lg:col-start-3 lg:row-start-1',
+  },
+  {
+    id: 'usage-recording',
+    number: '04',
+    translationSegment: 'USAGE_RECORDING',
+    illustrationKey: 'usage-recording',
+    desktopGridClass: 'lg:col-start-1 lg:row-start-2',
+  },
+  {
+    id: 'settlement',
+    number: '05',
+    translationSegment: 'SETTLEMENT',
+    illustrationKey: 'settlement',
+    desktopGridClass: 'lg:col-start-2 lg:row-start-2',
+  },
+  {
+    id: 'accounting',
+    number: '06',
+    translationSegment: 'ACCOUNTING',
+    illustrationKey: 'accounting',
+    desktopGridClass: 'lg:col-start-3 lg:row-start-2',
   },
 ];
 
 function buildWorkflowSteps(
   sectionKey: 'REIMBURSEMENT' | 'CASH_ADVANCE',
+  configs: readonly StepTemplateConfig[],
 ): readonly ExpenseAdvanceStep[] {
   const prefix = `FINANCIAL_MANAGEMENT_1.EXPENSE_AND_ADVANCE.${sectionKey}.STEPS`;
-  return STEP_TEMPLATE_CONFIGS.map((step) => {
-    const illustration = STEP_ILLUSTRATIONS[step.id];
+  return configs.map((step) => {
+    const illustration = STEP_ILLUSTRATIONS[step.illustrationKey];
     return {
       id: step.id,
       number: step.number,
@@ -167,14 +262,14 @@ export class ExpenseAndAdvance {
       titleKey: 'FINANCIAL_MANAGEMENT_1.EXPENSE_AND_ADVANCE.TABS.REIMBURSEMENT.TITLE',
       subtitleKey: 'FINANCIAL_MANAGEMENT_1.EXPENSE_AND_ADVANCE.TABS.REIMBURSEMENT.SUBTITLE',
       flowTitleKey: 'FINANCIAL_MANAGEMENT_1.EXPENSE_AND_ADVANCE.REIMBURSEMENT.FLOW_TITLE',
-      steps: buildWorkflowSteps('REIMBURSEMENT'),
+      steps: buildWorkflowSteps('REIMBURSEMENT', REIMBURSEMENT_STEP_CONFIGS),
     },
     {
       id: 'cash-advance',
       titleKey: 'FINANCIAL_MANAGEMENT_1.EXPENSE_AND_ADVANCE.TABS.CASH_ADVANCE.TITLE',
       subtitleKey: 'FINANCIAL_MANAGEMENT_1.EXPENSE_AND_ADVANCE.TABS.CASH_ADVANCE.SUBTITLE',
       flowTitleKey: 'FINANCIAL_MANAGEMENT_1.EXPENSE_AND_ADVANCE.CASH_ADVANCE.FLOW_TITLE',
-      steps: buildWorkflowSteps('CASH_ADVANCE'),
+      steps: buildWorkflowSteps('CASH_ADVANCE', CASH_ADVANCE_STEP_CONFIGS),
     },
   ];
 

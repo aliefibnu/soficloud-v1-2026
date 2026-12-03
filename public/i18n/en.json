@@ -1395,29 +1395,29 @@
       "CASH_ADVANCE": {
         "FLOW_TITLE": "From cash request to settlement",
         "STEPS": {
-          "CLAIM_REQUEST": {
-            "TITLE": "Claim Request",
-            "SUBTITLE": "Purpose & attachment"
-          },
-          "NOTIFICATION": {
-            "TITLE": "Notification",
-            "SUBTITLE": "Email / WhatsApp"
+          "ADVANCE_REQUEST": {
+            "TITLE": "Advance Request",
+            "SUBTITLE": "Purpose, amount, project"
           },
           "LAYERED_APPROVAL": {
             "TITLE": "Layered Approval",
-            "SUBTITLE": "Authorization matrix"
+            "SUBTITLE": "Approval limit"
           },
-          "MONITORING": {
-            "TITLE": "Monitoring",
-            "SUBTITLE": "Status & audit trail"
+          "CASH_REALIZATION": {
+            "TITLE": "Cash Realization",
+            "SUBTITLE": "Payment to employee"
           },
-          "PAYMENT": {
-            "TITLE": "Payment",
-            "SUBTITLE": "Authorized settlement"
+          "USAGE_RECORDING": {
+            "TITLE": "Usage Recording",
+            "SUBTITLE": "Expense & attachment"
           },
-          "ACCOUNT_PAYABLE": {
-            "TITLE": "Account Payable",
-            "SUBTITLE": "Outstanding & aging"
+          "SETTLEMENT": {
+            "TITLE": "Settlement",
+            "SUBTITLE": "Return / additional claim"
+          },
+          "ACCOUNTING": {
+            "TITLE": "Accounting",
+            "SUBTITLE": "Cost centre / project / GL"
           }
         }
       }
