@@ -1220,14 +1220,6 @@
       "BADGE_LABEL": "Financial Management & Accounting",
       "ILLUSTRATION_ALT": "Ilustrasi papan klip laporan keuangan, kaca pembesar, dan kalkulator SOFICloud"
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "Bagian manajemen keuangan",
-      "FINANCIAL_CONTROL": "KONTROL KEUANGAN",
-      "TEN_CAPABILITIES": "10 KAPABILITAS",
-      "EXPENSE_ADVANCE": "BIAYA & UANG MUKA",
-      "REPORTING": "PELAPORAN",
-      "INTEGRATION": "INTEGRASI"
-    },
     "FINANCIAL_CONTROL": {
       "TITLE": "Kendalikan Bisnis Dari Satu Tempat",
       "SUBTITLE": "Pilih area yang ingin dilihat. Setiap proses terhubung ke data yang sama dan dapat ditelusuri kapan saja",
@@ -1533,6 +1525,12 @@
     "SUBFOOTER": {
       "TITLE": "Lihat bagaimana alur finance perusahaan\nAnda dapat dijalankan di SOFICloud.",
       "DESCRIPTION": "Mulai dari transaksi operasional, approval, cash control,\nsampai laporan keuangan dan analisa manajemen."
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Sistem Bisnis Terintegrasi dengan Visibilitas\ndan Accounting yang Akurat",
+      "DESCRIPTION": "SOFICloud mengintegrasikan proses transaksi bisnis, tampilan dashboard, dan pencatatan akuntansi dalam satu sistem\nuntuk memastikan setiap aktivitas tercatat dengan jelas, terkontrol, dan memberikan dampak accounting yang akurat.",
+      "CTA_LEARN_MORE": "Pelajari Selengkapnya",
+      "CTA_SR_CONTEXT": "alur expense, dashboard, dan integrasi akuntansi"
     }
   },
   "SALES_MANAGEMENT_2": {

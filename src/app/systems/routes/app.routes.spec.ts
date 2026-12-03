@@ -110,6 +110,24 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
+  it('should include the fitur/manajemen-keuangan/lanjutan route', () => {
+    const financialSubpageRoute = routes.find(
+      (r: Route) => r.path === 'fitur/manajemen-keuangan/lanjutan',
+    );
+    expect(financialSubpageRoute).toBeDefined();
+    expect(financialSubpageRoute?.loadComponent).toBeDefined();
+  });
+
+  it('should lazy load the FinancialSubpage1 component', async () => {
+    const financialSubpageRoute = routes.find(
+      (r: Route) => r.path === 'fitur/manajemen-keuangan/lanjutan',
+    );
+    const loadedComponent = await (
+      financialSubpageRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
+
   it('should include the fitur/manajemen-penjualan route', () => {
     const salesManagementRoute = routes.find(
       (r: Route) => r.path === 'fitur/manajemen-penjualan',

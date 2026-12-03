@@ -1220,14 +1220,6 @@
       "BADGE_LABEL": "財務管理・会計",
       "ILLUSTRATION_ALT": "SOFICloudの財務レポートクリップボード、虫眼鏡、電卓のイラスト"
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "財務管理セクション",
-      "FINANCIAL_CONTROL": "財務管理",
-      "TEN_CAPABILITIES": "10の機能",
-      "EXPENSE_ADVANCE": "経費・仮払金",
-      "REPORTING": "レポート",
-      "INTEGRATION": "システム連携"
-    },
     "FINANCIAL_CONTROL": {
       "TITLE": "一つの画面からビジネスを統制",
       "SUBTITLE": "確認したい領域を選択してください。すべてのプロセスが同一データで連携し、いつでも追跡できます",
@@ -1533,6 +1525,12 @@
     "SUBFOOTER": {
       "TITLE": "貴社の財務業務フローがSOFICloudで\nどのように運用できるかご覧ください。",
       "DESCRIPTION": "日々の業務取引、承認、資金管理から、\n財務諸表および経営分析まで一貫して対応します。"
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "明確な可視性と正確な会計を連携する\n統合ビジネスシステム",
+      "DESCRIPTION": "SOFICloudは業務取引プロセス、ダッシュボードの可視化、会計記帳をひとつのシステムに統合し、\nあらゆる業務活動を明確かつ統制された状態で記録して正確な会計インパクトを実現します。",
+      "CTA_LEARN_MORE": "詳細を見る",
+      "CTA_SR_CONTEXT": "経費・仮払、ダッシュボード、会計連携フロー"
     }
   },
   "SALES_MANAGEMENT_2": {

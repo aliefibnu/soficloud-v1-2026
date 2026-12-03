@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
-import { ErpWindowChrome } from '../../../../business-control/business-realtime/visibility-sections/erp-window-chrome/erp-window-chrome';
+import { ErpWindowChrome } from '../../../../../business-control/business-realtime/visibility-sections/erp-window-chrome/erp-window-chrome';
 import {
   BalanceSheetCategory,
   FINANCE_BALANCE_SHEET_CATEGORIES,
   FinanceBalanceSheetCards,
-} from '../../../../business-control/business-realtime/visibility-sections/financial-visibility/finance-balance-sheet-cards/finance-balance-sheet-cards';
+} from '../../../../../business-control/business-realtime/visibility-sections/financial-visibility/finance-balance-sheet-cards/finance-balance-sheet-cards';
 
 /** Informational report category card shown beside the live dashboard preview. */
 export interface RealDashboardCategoryCard {

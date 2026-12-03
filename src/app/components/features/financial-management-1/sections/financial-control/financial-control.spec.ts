@@ -439,7 +439,7 @@ describe('FinancialManagement1 FinancialControl', () => {
 
   it('should preserve full readable heading typography without short-viewport font shrinking while keeping compact spacing and Payment Priority header strip', () => {
     const section = fixture.debugElement.query(By.css('section#financial-control'));
-    expect(section.nativeElement.classList.contains('short:pt-3')).toBe(true);
+    expect(section.nativeElement.classList.contains('short:pt-20')).toBe(true);
     expect(section.nativeElement.classList.contains('short:pb-10')).toBe(true);
 
     const h2 = fixture.debugElement.query(By.css('h2#financial-control-heading'));

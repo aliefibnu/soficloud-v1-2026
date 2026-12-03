@@ -44,6 +44,13 @@ export const routes: Routes = [
       ),
   },
   {
+    path: 'fitur/manajemen-keuangan/lanjutan',
+    loadComponent: () =>
+      import('../../pages/features/financial-management-1/financial-subpage-1/financial-subpage-1').then(
+        (m) => m.FinancialSubpage1,
+      ),
+  },
+  {
     path: 'fitur/manajemen-penjualan',
     loadComponent: () =>
       import('../../pages/features/sales-management-2/sales-management-2').then(

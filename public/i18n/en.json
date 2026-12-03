@@ -1220,14 +1220,6 @@
       "BADGE_LABEL": "Financial Management & Accounting",
       "ILLUSTRATION_ALT": "Illustration of SOFICloud financial report clipboard, magnifying glass, and calculator"
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "Financial management sections",
-      "FINANCIAL_CONTROL": "FINANCIAL CONTROL",
-      "TEN_CAPABILITIES": "10 CAPABILITIES",
-      "EXPENSE_ADVANCE": "EXPENSE & ADVANCE",
-      "REPORTING": "REPORTING",
-      "INTEGRATION": "INTEGRATION"
-    },
     "FINANCIAL_CONTROL": {
       "TITLE": "Control Your Business From One Place",
       "SUBTITLE": "Choose the area you want to inspect. Every process connects to the same data and can be traced at any time",
@@ -1533,6 +1525,12 @@
     "SUBFOOTER": {
       "TITLE": "See how your company's finance workflows\ncan run on SOFICloud.",
       "DESCRIPTION": "From operational transactions, approvals, and cash control,\nto financial statements and management analysis."
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Integrated Business System with Clear Visibility\nand Accurate Accounting",
+      "DESCRIPTION": "SOFICloud unifies business transaction workflows, dashboard visibility, and accounting entries in one system\nso every activity stays transparent, controlled, and delivers accurate accounting impact.",
+      "CTA_LEARN_MORE": "Learn More",
+      "CTA_SR_CONTEXT": "expense, dashboard, and accounting integration workflows"
     }
   },
   "SALES_MANAGEMENT_2": {
