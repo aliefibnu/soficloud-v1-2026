@@ -15,7 +15,10 @@ describe('SalesManagement2', () => {
     await TestBed.configureTestingModule({
       imports: [SalesManagement2],
       providers: [
-        provideRouter([{ path: 'fitur/manajemen-penjualan', component: SalesManagement2 }]),
+        provideRouter([
+          { path: 'fitur/manajemen-penjualan', component: SalesManagement2 },
+          { path: 'fitur/manajemen-penjualan/lanjutan', component: SalesManagement2 },
+        ]),
         provideTranslateService({
           fallbackLang: 'id',
           lang: 'id',
@@ -40,21 +43,29 @@ describe('SalesManagement2', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render all sales-management-2 components in the specified order', () => {
+  it('should render app-hero, app-three-main-strengths, app-functional-depth, and app-subfooter in order without app-section-tabs', () => {
     const expectedSelectors = [
       'app-hero',
-      'app-section-tabs',
       'app-three-main-strengths',
-      'app-one-order',
       'app-functional-depth',
-      'app-one-sales-order',
-      'app-from-shortcomings',
       'app-subfooter',
     ];
+
+    expect(fixture.debugElement.query(By.css('app-section-tabs'))).toBeNull();
 
     for (const selector of expectedSelectors) {
       expect(fixture.debugElement.query(By.css(selector))).toBeTruthy();
     }
+
+    expect(fixture.debugElement.query(By.css('#three-main-strengths'))).toBeTruthy();
+    expect(fixture.debugElement.query(By.css('#functional-depth'))).toBeTruthy();
+    expect(fixture.debugElement.query(By.css('#subfooter'))).toBeTruthy();
+
+    const subfooterCta = fixture.debugElement.query(By.css('a[data-testid="subfooter-cta"]'));
+    expect(subfooterCta).toBeTruthy();
+    expect(subfooterCta.nativeElement.getAttribute('href')).toBe(
+      '/fitur/manajemen-penjualan/lanjutan',
+    );
 
     const children = Array.from(
       (fixture.nativeElement as HTMLElement).querySelector('div')?.children ?? [],
@@ -66,5 +77,29 @@ describe('SalesManagement2', () => {
     scrollToSpy.mockClear();
     component.ngOnInit();
     expect(scrollToSpy).toHaveBeenCalledWith(0, 0);
+  });
+
+  it('should apply calibrated scroll-margin-top classes across both sections', () => {
+    const expectedScrollMargins: ReadonlyArray<{
+      selector: string;
+      classes: readonly string[];
+    }> = [
+      {
+        selector: 'section#three-main-strengths',
+        classes: ['scroll-mt-14', 'sm:scroll-mt-16', 'lg:scroll-mt-14'],
+      },
+      {
+        selector: 'section#functional-depth',
+        classes: ['scroll-mt-12', 'sm:scroll-mt-14', 'lg:scroll-mt-12'],
+      },
+    ];
+
+    for (const { selector, classes } of expectedScrollMargins) {
+      const sectionEl = fixture.debugElement.query(By.css(selector))?.nativeElement as HTMLElement;
+      expect(sectionEl).toBeTruthy();
+      for (const cls of classes) {
+        expect(sectionEl.classList.contains(cls)).toBe(true);
+      }
+    }
   });
 });

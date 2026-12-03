@@ -1740,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "销售管理章节",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "贯通需求、交付与开票的\n一体化销售业务流程",
+      "DESCRIPTION": "SOFICloud 将 Order-to-Cash 全流程、同一张销售订单的四大管理视角，\n以及从缺口补足到发运开票的执行环节整合于同一协同体系中。",
+      "CTA_LEARN_MORE": "了解更多",
+      "CTA_SR_CONTEXT": "Order-to-Cash 全流程、销售订单多维视角与交付执行"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {

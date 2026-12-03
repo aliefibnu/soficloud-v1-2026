@@ -58,6 +58,13 @@ export const routes: Routes = [
       ),
   },
   {
+    path: 'fitur/manajemen-penjualan/lanjutan',
+    loadComponent: () =>
+      import('../../pages/features/sales-management-2/sales-subpage-2/sales-subpage-2').then(
+        (m) => m.SalesSubpage2,
+      ),
+  },
+  {
     path: 'fitur/manajemen-pengadaan',
     loadComponent: () =>
       import('../../pages/features/procurement-management-3/procurement-management-3').then(

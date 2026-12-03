@@ -29,6 +29,9 @@ const SWIPE_THRESHOLD_PX = 40;
   selector: 'app-one-order',
   styleUrl: './one-order.css',
   templateUrl: './one-order.html',
+  host: {
+    class: 'block w-full',
+  },
 })
 export class OneOrder {
   private readonly platformId = inject(PLATFORM_ID);

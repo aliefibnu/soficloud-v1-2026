@@ -85,12 +85,18 @@ describe('OneSalesOrder', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render heading, sales order header bar, and 4 management perspective cards', () => {
-    const heading = fixture.debugElement.query(By.css('#one-sales-order-heading'));
+  it('should render centered #FDFDFD heading and subtitle, sales order header bar, and 4 management perspective cards', () => {
+    const header = fixture.debugElement.query(By.css('header')).nativeElement as HTMLElement;
+    const heading = fixture.debugElement.query(By.css('#one-sales-order-heading'))
+      .nativeElement as HTMLElement;
+    const subtitle = fixture.debugElement.query(By.css('header p')).nativeElement as HTMLElement;
     const cards = fixture.debugElement.queryAll(By.css('.perspective-card'));
     const nativeEl = fixture.nativeElement as HTMLElement;
 
-    expect(heading.nativeElement.textContent.replace(/\s+/g, ' ').trim()).toBe(
+    expect(header.classList.contains('text-center')).toBe(true);
+    expect(heading.classList.contains('text-[#FDFDFD]')).toBe(true);
+    expect(subtitle.classList.contains('text-[#FDFDFD]')).toBe(true);
+    expect(heading.textContent?.replace(/\s+/g, ' ').trim()).toBe(
       'Satu Sales Order Empat Perspektif Management',
     );
     expect(nativeEl.textContent).toContain('SO-2609-0182');

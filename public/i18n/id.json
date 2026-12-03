@@ -1740,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "Bagian manajemen penjualan",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Satu Alur Penjualan dari Permintaan\nhingga Pengiriman dan Penagihan",
+      "DESCRIPTION": "SOFICloud menghubungkan order-to-cash pipeline, empat perspektif manajemen dalam satu Sales Order,\nserta eksekusi pemenuhan hingga pengiriman dan penagihan dalam satu alur terintegrasi.",
+      "CTA_LEARN_MORE": "Pelajari Selengkapnya",
+      "CTA_SR_CONTEXT": "alur order-to-cash, perspektif sales order, dan eksekusi pengiriman"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {

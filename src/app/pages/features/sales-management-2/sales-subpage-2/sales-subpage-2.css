@@ -1,0 +1,8 @@
+.sales-gradient-band {
+  background-image: linear-gradient(
+    180deg var(--in-oklab),
+    #3874db -0.13%,
+    #9cbbf0 72.09%,
+    rgba(195, 215, 247, 0) 100%
+  );
+}

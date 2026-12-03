@@ -61,11 +61,17 @@ describe('OneOrder', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render the section heading, pipeline header, and all 13 stage cards', () => {
-    const heading = fixture.debugElement.query(By.css('#one-order-heading'));
+  it('should render the centered #FDFDFD section heading, subtitle, pipeline header, and all 13 stage cards', () => {
+    const header = fixture.debugElement.query(By.css('header')).nativeElement as HTMLElement;
+    const heading = fixture.debugElement.query(By.css('#one-order-heading'))
+      .nativeElement as HTMLElement;
+    const subtitle = fixture.debugElement.query(By.css('header p')).nativeElement as HTMLElement;
     const cards = fixture.debugElement.queryAll(By.css('.pipeline-stage-card'));
 
-    expect(heading.nativeElement.textContent).toContain('One order becomes the central hub');
+    expect(header.classList.contains('text-center')).toBe(true);
+    expect(heading.classList.contains('text-[#FDFDFD]')).toBe(true);
+    expect(subtitle.classList.contains('text-[#FDFDFD]')).toBe(true);
+    expect(heading.textContent).toContain('One order becomes the central hub');
     expect(cards.length).toBe(13);
     expect(cards[0].nativeElement.textContent).toContain('01');
     expect(cards[0].nativeElement.textContent).toContain('Customer Inquiry');

@@ -1740,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "販売管理セクション",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "需要から出荷・請求までをつなぐ\n統合販売ワークフロー",
+      "DESCRIPTION": "SOFICloudはOrder-to-Cashパイプライン、1つの受注における4つの経営視点、\nそして充足から出荷・請求までの実行プロセスをひとつの連携フローで結びます。",
+      "CTA_LEARN_MORE": "詳細を見る",
+      "CTA_SR_CONTEXT": "Order-to-Cashパイプライン、受注の4つの視点、出荷実行フロー"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {

@@ -1740,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "Sales management sections",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "One Sales Workflow from Demand\nto Delivery and Billing",
+      "DESCRIPTION": "SOFICloud connects the order-to-cash pipeline, four management perspectives on a single Sales Order,\nand fulfillment-to-billing execution in one integrated workflow.",
+      "CTA_LEARN_MORE": "Learn More",
+      "CTA_SR_CONTEXT": "order-to-cash pipeline, sales order perspectives, and delivery execution"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {

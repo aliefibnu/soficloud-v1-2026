@@ -1740,13 +1740,11 @@
         }
       }
     },
-    "TABS": {
-      "NAV_ARIA_LABEL": "영업 관리 섹션",
-      "THREE_MAIN_STRENGTHS": "COST · FULFILL · TRACE",
-      "ONE_ORDER": "ORDER TO CASH",
-      "FUNCTIONAL_DEPTH": "10 KEY FEATURES",
-      "ONE_SALES_ORDER": "ORDER 360°",
-      "FROM_SHORTCOMINGS": "EXECUTION"
+    "MAIN_SUBFOOTER": {
+      "TITLE": "수요에서 출하 및 청구까지 연결하는\n통합 영업 워크플로우",
+      "DESCRIPTION": "SOFICloud는 Order-to-Cash 파이프라인, 하나의 Sales Order에 담긴 네 가지 경영 관점,\n그리고 이행부터 출하·청구까지의 실행 과정을 하나의 통합 흐름으로 연결합니다.",
+      "CTA_LEARN_MORE": "자세히 알아보기",
+      "CTA_SR_CONTEXT": "Order-to-Cash 파이프라인, 수주 관점 및 출하 실행 워크플로우"
     }
   },
   "PROCUREMENT_MANAGEMENT_3": {
