@@ -27,14 +27,6 @@
   border-radius: 6px;
   background-color: #fdfdfd;
   box-shadow: 0 6px 20px rgba(35, 36, 78, 0.06);
-  transition:
-    transform 180ms ease,
-    box-shadow 180ms ease;
-}
-
-.flow-step-card:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 10px 24px rgba(35, 36, 78, 0.09);
 }
 
 .flow-step-indent-start {
@@ -60,17 +52,6 @@
 
 .flow-connector-left-down {
   right: calc(68% + 2px);
-}
-
-.fulfillment-stage-card {
-  transition:
-    transform 180ms ease,
-    box-shadow 180ms ease;
-}
-
-.fulfillment-stage-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(35, 36, 78, 0.1);
 }
 
 @container (max-width: 265px) {
@@ -111,17 +92,5 @@
 
   .flow-connector-svg {
     display: none;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .flow-step-card,
-  .fulfillment-stage-card {
-    transition: none;
-  }
-
-  .flow-step-card:hover,
-  .fulfillment-stage-card:hover {
-    transform: none;
   }
 }
