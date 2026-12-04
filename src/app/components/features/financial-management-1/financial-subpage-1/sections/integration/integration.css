@@ -72,14 +72,6 @@
     #eff5fe 55%,
     #dfebfc 100%
   );
-  transition:
-    transform 220ms ease-out,
-    box-shadow 220ms ease-out;
-}
-
-.integration-step-unit:hover .integration-step-tile {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(35, 58, 122, 0.1);
 }
 
 .integration-step-icon {
@@ -210,15 +202,5 @@
 
   .integration-step-tile {
     border: 1px solid CanvasText;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .integration-step-tile {
-    transition: none;
-  }
-
-  .integration-step-unit:hover .integration-step-tile {
-    transform: none;
   }
 }
