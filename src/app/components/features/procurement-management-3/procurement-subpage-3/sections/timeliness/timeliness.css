@@ -95,6 +95,17 @@
 }
 
 @media (forced-colors: active) {
+  .timeliness-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 1.5rem;
+    background-color: Canvas;
+    border: 1px solid CanvasText;
+    pointer-events: none;
+  }
+
   .timeliness-table-board,
   .timeliness-card,
   .timeliness-gap-pill {

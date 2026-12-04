@@ -2047,6 +2047,10 @@
           "DESCRIPTION": "General Ledger, Trial Balance, Journal Listing, dan Account Movement."
         }
       }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "Lihat bagaimana pembelian perusahaan dikendalikan dari demand hingga payment.",
+      "DESCRIPTION": "Diskusikan alur MRP, sourcing supplier, approval, receiving, invoice, dan Procure-to-Pay Tracking bersama tim SOFICloud."
     }
   }
 }

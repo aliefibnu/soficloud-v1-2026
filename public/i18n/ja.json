@@ -2047,6 +2047,10 @@
           "DESCRIPTION": "総勘定元帳、試算表、仕訳一覧、勘定推移表に対応。"
         }
       }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "需要から支払いまで、企業の購買がどのように管理されているかをご覧ください。",
+      "DESCRIPTION": "MRP、サプライヤーソーシング、承認、入荷、請求書、Procure-to-Pay Trackingの流れをSOFICloudチームとご相談ください。"
     }
   }
 }

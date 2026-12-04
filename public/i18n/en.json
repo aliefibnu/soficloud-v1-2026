@@ -2047,6 +2047,10 @@
           "DESCRIPTION": "General Ledger, Trial Balance, Journal Listing, and Account Movement."
         }
       }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "See how company purchasing is controlled from demand through payment.",
+      "DESCRIPTION": "Discuss MRP workflows, supplier sourcing, approvals, receiving, invoicing, and Procure-to-Pay Tracking with the SOFICloud team."
     }
   }
 }

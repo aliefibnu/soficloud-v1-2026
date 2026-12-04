@@ -2047,6 +2047,10 @@
           "DESCRIPTION": "提供总账、试算平衡表、日记账清单及科目明细变动。"
         }
       }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "了解企业采购如何从需求到付款实现有效管控。",
+      "DESCRIPTION": "与 SOFICloud 团队讨论 MRP、供应商寻源、审批、收货、发票和 Procure-to-Pay Tracking 流程。"
     }
   }
 }

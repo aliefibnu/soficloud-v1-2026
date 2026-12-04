@@ -2047,6 +2047,10 @@
           "DESCRIPTION": "총계정원장, 시산표, 분개장 및 계정 변동 내역을 지원합니다."
         }
       }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "수요부터 결제까지 기업 구매가 어떻게 관리되는지 확인해 보세요.",
+      "DESCRIPTION": "MRP, 공급업체 소싱, 승인, 입고, 송장, Procure-to-Pay Tracking 흐름을 SOFICloud 팀과 논의해 보세요."
     }
   }
 }

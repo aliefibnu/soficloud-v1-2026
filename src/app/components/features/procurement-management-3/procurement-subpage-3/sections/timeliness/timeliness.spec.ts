@@ -281,7 +281,7 @@ describe('ProcurementManagement3 Timeliness', () => {
     expect(section.classList.contains('lg:py-12')).toBe(true);
     expect(section.classList.contains('short:py-8')).toBe(true);
     expect(section.classList.contains('short:scroll-mt-10')).toBe(true);
-    expect(header.classList.contains('max-w-5xl')).toBe(true);
+    expect(header.classList.contains('max-w-full')).toBe(true);
     expect(h2.className).not.toContain('short:text-');
     expect(subtitle.classList.contains('max-w-230')).toBe(true);
     expect(subtitle.classList.contains('short:mt-2')).toBe(true);
