@@ -71,4 +71,11 @@ export const routes: Routes = [
         (m) => m.ProcurementManagement3,
       ),
   },
+  {
+    path: 'fitur/manajemen-pengadaan/lanjutan',
+    loadComponent: () =>
+      import('../../pages/features/procurement-management-3/procurement-subpage-3/procurement-subpage-3').then(
+        (m) => m.ProcurementSubpage3,
+      ),
+  },
 ];
