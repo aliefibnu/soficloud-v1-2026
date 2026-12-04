@@ -283,7 +283,7 @@ describe('ProcurementManagement3 Timeliness', () => {
     expect(section.classList.contains('short:scroll-mt-10')).toBe(true);
     expect(header.classList.contains('max-w-5xl')).toBe(true);
     expect(h2.className).not.toContain('short:text-');
-    expect(subtitle.classList.contains('max-w-[920px]')).toBe(true);
+    expect(subtitle.classList.contains('max-w-230')).toBe(true);
     expect(subtitle.classList.contains('short:mt-2')).toBe(true);
     expect(grid.classList.contains('short:mt-5')).toBe(true);
     expect(headerCell.classList.contains('short:py-3.5')).toBe(true);

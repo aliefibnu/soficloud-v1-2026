@@ -1,7 +1,7 @@
 import { isPlatformBrowser } from '@angular/common';
 import { Component, inject, OnInit, PLATFORM_ID } from '@angular/core';
-import { P2pTracking } from '../../../../components/features/procurement-management-3/sections/p2p-tracking/p2p-tracking';
-import { Timeliness } from '../../../../components/features/procurement-management-3/sections/timeliness/timeliness';
+import { P2pTracking } from '../../../../components/features/procurement-management-3/procurement-subpage-3/sections/p2p-tracking/p2p-tracking';
+import { Timeliness } from '../../../../components/features/procurement-management-3/procurement-subpage-3/sections/timeliness/timeliness';
 
 @Component({
   imports: [P2pTracking, Timeliness],
