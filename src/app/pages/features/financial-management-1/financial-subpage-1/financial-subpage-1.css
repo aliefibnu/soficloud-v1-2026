@@ -1,9 +1,19 @@
 .financial-gradient-band {
-  background-color: #3874db;
+  isolation: isolate;
+}
+
+.financial-gradient-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background-image: linear-gradient(
     180deg var(--in-oklab),
     #3874db -0.13%,
-    #9cbbf0 65.48%,
-    #c3d7f7 105.66%
+    #9cbbf0 72.09%,
+    rgba(195, 215, 247, 0) 105.66%
   );
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 94%);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent 94%);
 }
