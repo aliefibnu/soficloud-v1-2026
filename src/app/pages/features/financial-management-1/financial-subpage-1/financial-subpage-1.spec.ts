@@ -68,12 +68,10 @@ describe('FinancialSubpage1', () => {
     const bandChildren = Array.from(
       (gradientBand.nativeElement as HTMLElement).children,
     ).map((el) => el.tagName.toLowerCase());
-    expect(bandChildren).toEqual(['app-expense-and-advance', 'app-real-dashboard', 'svg']);
+    expect(bandChildren).toEqual(['app-expense-and-advance', 'app-real-dashboard']);
 
     const bottomWave = gradientBand.query(By.css('svg[data-bottom-wave]'));
-    expect(bottomWave).toBeTruthy();
-    expect(bottomWave.nativeElement.getAttribute('aria-hidden')).toBe('true');
-    expect(bottomWave.query(By.css('path'))?.nativeElement.getAttribute('fill')).toBe('#ffffff');
+    expect(bottomWave).toBeNull();
     expect(
       fixture.debugElement
         .query(By.css('app-integration section#integration'))
