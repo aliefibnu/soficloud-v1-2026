@@ -1,3 +1,7 @@
+.inventory-accuracy-badge {
+  background: linear-gradient(90deg, #0d9596 0%, #10bfc1 100%);
+}
+
 .inventory-health-header {
   background-color: #ffffff;
   box-shadow: 0 10px 22px -12px rgba(35, 36, 78, 0.14);
