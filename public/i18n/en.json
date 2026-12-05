@@ -856,21 +856,12 @@
       "COLUMN_2": {
         "TITLE": "COA Mapping & Posting",
         "SUBTITLE": "Transactions remain fully auditable back to source documents. Adjustments follow formal correction protocols with change trails and authorization.",
-        "ITEMS": [
-          "Journal",
-          "Trial Balance",
-          "General Ledger"
-        ]
+        "ITEMS": ["Journal", "Trial Balance", "General Ledger"]
       },
       "COLUMN_3": {
         "TITLE": "Financial Statements",
         "SUBTITLE": "Positive financial performance through revenue growth and operational cost efficiency.",
-        "ITEMS": [
-          "Profit & Loss",
-          "Balance Sheet",
-          "Cash Flow",
-          "Subledger AP / AR"
-        ]
+        "ITEMS": ["Profit & Loss", "Balance Sheet", "Cash Flow", "Subledger AP / AR"]
       },
       "DISCLAIMER_LABEL": "Important:",
       "DISCLAIMER_TEXT": "This workflow illustrates process and data relationships. Journal types, posting triggers, revenue/expense recognition milestones, and report formats are configured according to company accounting policies and implementation requirements."
@@ -883,34 +874,19 @@
           "TITLE": "OPERATIONAL",
           "SUBTITLE": "In Motion",
           "DESCRIPTION": "Open orders, outstanding procurement, goods receipts, inventory positions, material readiness, production progress, and project statuses.",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "FINANCIAL",
           "SUBTITLE": "Recorded",
           "DESCRIPTION": "Accounts receivable, payable, cash & bank, General Ledger, Trial Balance, Profit & Loss, Balance Sheet, and cash flow statements.",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "MANAGEMENT",
           "SUBTITLE": "Actionable Decisions",
           "DESCRIPTION": "Dashboards and analytics help interpret sales trends, manufacturing costs, budget vs. actual project performance, and transactions requiring management action.",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -2039,10 +2015,10 @@
           "DESCRIPTION": "Detects late entries in goods receipts and supplier documents."
         },
         "CARD_2": {
-        "DESCRIPTION": "Distinguishes operational delays from administrative delays."
+          "DESCRIPTION": "Distinguishes operational delays from administrative delays."
         },
         "CARD_3": {
-        "DESCRIPTION": "Provides objective data to evaluate process discipline and team workload."
+          "DESCRIPTION": "Provides objective data to evaluate process discipline and team workload."
         }
       }
     },
@@ -2100,6 +2076,42 @@
           "COLUMN_VALUE": "C04",
           "SHELF_BIN": "Shelf / Bin",
           "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "TRACEABLE RECEIVING, PICKING & DELIVERY",
+        "RIBBON_TAG": "MOVE",
+        "HEADING": "Receiving, put-away, picking, and shipment move through one connected flow",
+        "DESCRIPTION": "Item barcodes, serial numbers, and storage locations help keep goods, quantities, and locations accurate.",
+        "FLOW_LABEL": "Warehouse goods movement flow",
+        "STAGES": {
+          "RECEIVING": "Receiving",
+          "RECEIVING_DETAIL": "Inbound",
+          "SCAN": "Scan",
+          "SCAN_DETAIL": "Identify",
+          "PUT_AWAY": "Put-away",
+          "PUT_AWAY_DETAIL": "Store",
+          "PICKING": "Picking",
+          "PICKING_DETAIL": "Prepare",
+          "SHIPMENT": "Shipment",
+          "SHIPMENT_DETAIL": "Outbound"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "TRACEABLE RECEIVING, PICKING & DELIVERY",
+        "RIBBON_TAG": "MOVE",
+        "HEADING": "Receiving, put-away, picking, and shipment move through one connected flow",
+        "DESCRIPTION": "Item barcodes, serial numbers, and storage locations help keep goods, quantities, and locations accurate.",
+        "BOARD_EYEBROW": "INVENTORY HEALTH",
+        "PERIOD": "September 2026",
+        "ACCURACY": "98.6% ACCURACY",
+        "METRICS": {
+          "BELOW_MINIMUM": "Below minimum stock",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "Slow-moving item",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "Open adjustment",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
         }
       }
     }

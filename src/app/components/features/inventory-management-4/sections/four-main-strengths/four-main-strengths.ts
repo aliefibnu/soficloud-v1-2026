@@ -13,6 +13,19 @@ interface WarehouseLocation {
   readonly valueKey: string;
 }
 
+interface WarehouseStage {
+  readonly id: string;
+  readonly titleKey: string;
+  readonly detailKey: string;
+}
+
+interface HealthMetric {
+  readonly id: string;
+  readonly labelKey: string;
+  readonly valueKey: string;
+  readonly progress: number;
+}
+
 @Component({
   imports: [TranslatePipe],
   selector: 'app-inventory-management-4-four-main-strengths',
@@ -36,5 +49,29 @@ export class InventoryManagement4FourMainStrengths {
     { id: 'level', titleKey: 'LEVEL', valueKey: 'LEVEL_VALUE' },
     { id: 'column', titleKey: 'COLUMN', valueKey: 'COLUMN_VALUE' },
     { id: 'shelf-bin', titleKey: 'SHELF_BIN', valueKey: 'SHELF_BIN_VALUE' },
+  ];
+
+  protected readonly warehouseStages: readonly WarehouseStage[] = [
+    { id: 'receiving', titleKey: 'RECEIVING', detailKey: 'RECEIVING_DETAIL' },
+    { id: 'scan', titleKey: 'SCAN', detailKey: 'SCAN_DETAIL' },
+    { id: 'put-away', titleKey: 'PUT_AWAY', detailKey: 'PUT_AWAY_DETAIL' },
+    { id: 'picking', titleKey: 'PICKING', detailKey: 'PICKING_DETAIL' },
+    { id: 'shipment', titleKey: 'SHIPMENT', detailKey: 'SHIPMENT_DETAIL' },
+  ];
+
+  protected readonly healthMetrics: readonly HealthMetric[] = [
+    {
+      id: 'below-minimum',
+      labelKey: 'BELOW_MINIMUM',
+      valueKey: 'BELOW_MINIMUM_VALUE',
+      progress: 68,
+    },
+    { id: 'slow-moving', labelKey: 'SLOW_MOVING', valueKey: 'SLOW_MOVING_VALUE', progress: 52 },
+    {
+      id: 'open-adjustment',
+      labelKey: 'OPEN_ADJUSTMENT',
+      valueKey: 'OPEN_ADJUSTMENT_VALUE',
+      progress: 18,
+    },
   ];
 }

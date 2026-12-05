@@ -55,6 +55,42 @@ describe('InventoryManagement4FourMainStrengths', () => {
               SHELF_BIN_VALUE: 'S02',
             },
           },
+          MOVEMENT: {
+            RIBBON_TITLE: 'TRACEABLE RECEIVING, PICKING & DELIVERY',
+            RIBBON_TAG: 'MOVE',
+            HEADING: 'Receiving, put-away, picking, and shipment move through one connected flow',
+            DESCRIPTION: 'Barcodes and storage locations help keep stock accurate.',
+            FLOW_LABEL: 'Warehouse goods movement flow',
+            STAGES: {
+              RECEIVING: 'Receiving',
+              RECEIVING_DETAIL: 'Inbound',
+              SCAN: 'Scan',
+              SCAN_DETAIL: 'Identify',
+              PUT_AWAY: 'Put-away',
+              PUT_AWAY_DETAIL: 'Store',
+              PICKING: 'Picking',
+              PICKING_DETAIL: 'Prepare',
+              SHIPMENT: 'Shipment',
+              SHIPMENT_DETAIL: 'Outbound',
+            },
+          },
+          HEALTH: {
+            RIBBON_TITLE: 'TRACEABLE RECEIVING, PICKING & DELIVERY',
+            RIBBON_TAG: 'MOVE',
+            HEADING: 'Receiving, put-away, picking, and shipment move through one connected flow',
+            DESCRIPTION: 'Barcodes and storage locations help keep stock accurate.',
+            BOARD_EYEBROW: 'INVENTORY HEALTH',
+            PERIOD: 'September 2026',
+            ACCURACY: '98.6% ACCURACY',
+            METRICS: {
+              BELOW_MINIMUM: 'Below minimum stock',
+              BELOW_MINIMUM_VALUE: 'Rp100 Jt',
+              SLOW_MOVING: 'Slow-moving item',
+              SLOW_MOVING_VALUE: 'Rp96 Jt',
+              OPEN_ADJUSTMENT: 'Open adjustment',
+              OPEN_ADJUSTMENT_VALUE: '100%',
+            },
+          },
         },
       },
     });
@@ -68,11 +104,11 @@ describe('InventoryManagement4FourMainStrengths', () => {
   it('renders the section heading and the two reference cards', () => {
     const compiled = fixture.nativeElement as HTMLElement;
 
-    expect(compiled.querySelector('section#four-main-strengths')?.getAttribute('aria-labelledby')).toBe(
-      'four-main-strengths-heading',
-    );
+    expect(
+      compiled.querySelector('section#four-main-strengths')?.getAttribute('aria-labelledby'),
+    ).toBe('four-main-strengths-heading');
     expect(compiled.querySelector('h2')?.textContent).toContain('Four core strengths');
-    expect(compiled.querySelectorAll('article')).toHaveLength(2);
+    expect(compiled.querySelectorAll('article')).toHaveLength(4);
     expect(compiled.textContent).toContain('REAL-TIME INVENTORY VISIBILITY & CONTROL');
     expect(compiled.textContent).toContain('INTELLIGENT WAREHOUSE LOCATION MANAGEMENT');
   });
@@ -86,9 +122,23 @@ describe('InventoryManagement4FourMainStrengths', () => {
     expect(compiled.textContent).toContain('12 PCS');
     expect(compiled.textContent).toContain('28 PCS');
 
-    const steps = compiled.querySelectorAll('.location-step');
+    const steps = compiled.querySelectorAll('.strength-card:nth-of-type(2) .location-step');
     expect(steps).toHaveLength(5);
     expect(steps[0].textContent).toContain('Batam Main');
     expect(steps[4].textContent).toContain('S02');
+  });
+
+  it('renders the goods movement flow and inventory health summary', () => {
+    const compiled = fixture.nativeElement as HTMLElement;
+
+    expect(compiled.querySelectorAll('.location-step')).toHaveLength(10);
+    expect(compiled.textContent).toContain('Receiving');
+    expect(compiled.textContent).toContain('Shipment');
+    expect(compiled.textContent).toContain('September 2026');
+    expect(compiled.textContent).toContain('98.6% ACCURACY');
+    expect(compiled.querySelectorAll('.health-row')).toHaveLength(3);
+    expect(compiled.querySelectorAll('progress')).toHaveLength(3);
+    expect(compiled.textContent).toContain('Rp100 Jt');
+    expect(compiled.textContent).toContain('Rp96 Jt');
   });
 });

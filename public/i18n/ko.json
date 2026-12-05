@@ -865,12 +865,7 @@
       "COLUMN_3": {
         "TITLE": "재무 성과",
         "SUBTITLE": "매출 성장과 비용 효율화를 통한 건전한 재무 성과.",
-        "ITEMS": [
-          "손익계산서 (P&L)",
-          "재무상태표 (B/S)",
-          "현금흐름표",
-          "보조원장 (AP / AR)"
-        ]
+        "ITEMS": ["손익계산서 (P&L)", "재무상태표 (B/S)", "현금흐름표", "보조원장 (AP / AR)"]
       },
       "DISCLAIMER_LABEL": "중요 안내:",
       "DISCLAIMER_TEXT": "이 흐름은 비즈니스 프로세스와 데이터의 연계 구조를 나타냅니다. 분개 유형, 전기 시점, 수익/비용 인식 기준 및 보고서 양식은 기업의 회계 정책 및 도입 환경에 따라 맞춤 설정됩니다."
@@ -883,34 +878,19 @@
           "TITLE": "운영 부서",
           "SUBTITLE": "진행 중인 업무",
           "DESCRIPTION": "미결 주문, 미납 발주, 입고 현황, 재고 수량, 자재 준비율, 생산 진행률 및 프로젝트 상태를 신속히 파악.",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "재무 및 회계 부서",
           "SUBTITLE": "전기 완료된 내역",
           "DESCRIPTION": "매출채권, 매입채무, 현금 및 예금, 총계정원장, 시산표, 손익계산서, 재무상태표 및 현금흐름표 집계.",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "경영진",
           "SUBTITLE": "의사결정 필요 항목",
           "DESCRIPTION": "대시보드와 정밀 분석으로 매출 추이, 제조 원가, 프로젝트 예산 대비 실적, 집중 관리가 필요한 거래를 파악.",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -2039,10 +2019,10 @@
           "DESCRIPTION": "입고 검수 및 공급업체 문서의 지연 입력을 감지합니다."
         },
         "CARD_2": {
-        "DESCRIPTION": "운영 지연과 행정 지연을 구분합니다."
+          "DESCRIPTION": "운영 지연과 행정 지연을 구분합니다."
         },
         "CARD_3": {
-        "DESCRIPTION": "프로세스 준수와 팀 업무량을 평가할 객관적인 데이터를 제공합니다."
+          "DESCRIPTION": "프로세스 준수와 팀 업무량을 평가할 객관적인 데이터를 제공합니다."
         }
       }
     },
@@ -2100,6 +2080,42 @@
           "COLUMN_VALUE": "C04",
           "SHELF_BIN": "선반 / 빈",
           "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "추적 가능한 입고, 피킹 및 배송",
+        "RIBBON_TAG": "이동",
+        "HEADING": "입고, 적치, 피킹 및 배송을 하나의 흐름으로 관리합니다",
+        "DESCRIPTION": "품목 바코드, 일련번호 및 보관 위치로 상품, 수량, 위치의 정확성을 유지합니다.",
+        "FLOW_LABEL": "창고 상품 이동 흐름",
+        "STAGES": {
+          "RECEIVING": "입고",
+          "RECEIVING_DETAIL": "입고처리",
+          "SCAN": "스캔",
+          "SCAN_DETAIL": "식별",
+          "PUT_AWAY": "적치",
+          "PUT_AWAY_DETAIL": "보관",
+          "PICKING": "피킹",
+          "PICKING_DETAIL": "준비",
+          "SHIPMENT": "배송",
+          "SHIPMENT_DETAIL": "출고"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "추적 가능한 입고, 피킹 및 배송",
+        "RIBBON_TAG": "이동",
+        "HEADING": "입고, 적치, 피킹 및 배송을 하나의 흐름으로 관리합니다",
+        "DESCRIPTION": "품목 바코드, 일련번호 및 보관 위치로 상품, 수량, 위치의 정확성을 유지합니다.",
+        "BOARD_EYEBROW": "재고 건전성",
+        "PERIOD": "2026년 9월",
+        "ACCURACY": "정확도 98.6%",
+        "METRICS": {
+          "BELOW_MINIMUM": "최소 재고 미달",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "저회전 품목",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "미결 조정",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
         }
       }
     }

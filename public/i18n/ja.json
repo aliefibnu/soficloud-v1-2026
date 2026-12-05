@@ -883,34 +883,19 @@
           "TITLE": "オペレーション部門",
           "SUBTITLE": "進行中の現場状況",
           "DESCRIPTION": "受注残、未納発注、入庫検収、在庫水準、資材準備、生産進捗、プロジェクト進捗を即座に確認。",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "財務・経理部門",
           "SUBTITLE": "計上済みの確定データ",
           "DESCRIPTION": "売掛金、買掛金、資金残高、総勘定元帳、試算表、損益計算書、貸借対照表、資金繰り表を正確に集計。",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "経営・マネジメント層",
           "SUBTITLE": "迅速な意思決定のための指標",
           "DESCRIPTION": "ダッシュボードと多角分析により、売上推移、製造原価、予算実績差異、迅速な判断が必要な案件を特定。",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -2039,10 +2024,10 @@
           "DESCRIPTION": "入荷検収やサプライヤー書類の遅延入力を検知します。"
         },
         "CARD_2": {
-        "DESCRIPTION": "業務上の遅延と事務処理上の遅延を区別します。"
+          "DESCRIPTION": "業務上の遅延と事務処理上の遅延を区別します。"
         },
         "CARD_3": {
-        "DESCRIPTION": "業務プロセスの規律とチームの業務量を評価する客観的なデータを提供します。"
+          "DESCRIPTION": "業務プロセスの規律とチームの業務量を評価する客観的なデータを提供します。"
         }
       }
     },
@@ -2100,6 +2085,42 @@
           "COLUMN_VALUE": "C04",
           "SHELF_BIN": "棚 / ビン",
           "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "追跡可能な入庫・ピッキング・出荷",
+        "RIBBON_TAG": "移動",
+        "HEADING": "入庫、格納、ピッキング、出荷を一連の流れで管理",
+        "DESCRIPTION": "商品バーコード、シリアル番号、保管場所により、商品、数量、場所の正確性を保ちます。",
+        "FLOW_LABEL": "倉庫内の商品移動フロー",
+        "STAGES": {
+          "RECEIVING": "入庫",
+          "RECEIVING_DETAIL": "受入",
+          "SCAN": "スキャン",
+          "SCAN_DETAIL": "識別",
+          "PUT_AWAY": "格納",
+          "PUT_AWAY_DETAIL": "保管",
+          "PICKING": "ピッキング",
+          "PICKING_DETAIL": "準備",
+          "SHIPMENT": "出荷",
+          "SHIPMENT_DETAIL": "搬出"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "追跡可能な入庫・ピッキング・出荷",
+        "RIBBON_TAG": "移動",
+        "HEADING": "入庫、格納、ピッキング、出荷を一連の流れで管理",
+        "DESCRIPTION": "商品バーコード、シリアル番号、保管場所により、商品、数量、場所の正確性を保ちます。",
+        "BOARD_EYEBROW": "在庫健全性",
+        "PERIOD": "2026年9月",
+        "ACCURACY": "精度 98.6%",
+        "METRICS": {
+          "BELOW_MINIMUM": "最低在庫未満",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "滞留在庫",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "未処理の調整",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
         }
       }
     }

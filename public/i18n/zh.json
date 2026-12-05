@@ -856,11 +856,7 @@
       "COLUMN_2": {
         "TITLE": "凭证过账与科目映射",
         "SUBTITLE": "所有交易皆可完整追溯至原始单据。冲销或调整均遵循合规流程，具备变更留痕与授权审批。",
-        "ITEMS": [
-          "日记账 (Journal)",
-          "科目余额表 (Trial Balance)",
-          "总分类账 (General Ledger)"
-        ]
+        "ITEMS": ["日记账 (Journal)", "科目余额表 (Trial Balance)", "总分类账 (General Ledger)"]
       },
       "COLUMN_3": {
         "TITLE": "财务成果",
@@ -883,34 +879,19 @@
           "TITLE": "运营部门",
           "SUBTITLE": "进行中的业务",
           "DESCRIPTION": "未结订单、未交采购、到货验收、实时库存、物料到位、生产进度及项目状态一览。",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "财务部门",
           "SUBTITLE": "已记账的核算",
           "DESCRIPTION": "应收账款、应付账款、资金银行、总账、试算表、损益表、资产负债表及现金流汇总。",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "管理层",
           "SUBTITLE": "需决策的事项",
           "DESCRIPTION": "仪表板与深度分析助力洞察销售趋势、制造工本、项目预实对比及需重点关注的异动单据。",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -2039,10 +2020,10 @@
           "DESCRIPTION": "自动识别收货入库及供应商单据的延迟录入。"
         },
         "CARD_2": {
-        "DESCRIPTION": "区分运营延误与行政延误。"
+          "DESCRIPTION": "区分运营延误与行政延误。"
         },
         "CARD_3": {
-        "DESCRIPTION": "为评估流程纪律和团队工作量提供客观数据。"
+          "DESCRIPTION": "为评估流程纪律和团队工作量提供客观数据。"
         }
       }
     },
@@ -2100,6 +2081,42 @@
           "COLUMN_VALUE": "C04",
           "SHELF_BIN": "货架 / 储位",
           "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "可追溯的收货、拣货与配送",
+        "RIBBON_TAG": "移动",
+        "HEADING": "收货、上架、拣货和发货在同一流程中完成",
+        "DESCRIPTION": "商品条码、序列号和库位有助于确保商品、数量和位置准确。",
+        "FLOW_LABEL": "仓库商品移动流程",
+        "STAGES": {
+          "RECEIVING": "收货",
+          "RECEIVING_DETAIL": "入库",
+          "SCAN": "扫描",
+          "SCAN_DETAIL": "识别",
+          "PUT_AWAY": "上架",
+          "PUT_AWAY_DETAIL": "存储",
+          "PICKING": "拣货",
+          "PICKING_DETAIL": "备货",
+          "SHIPMENT": "发货",
+          "SHIPMENT_DETAIL": "出库"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "可追溯的收货、拣货与配送",
+        "RIBBON_TAG": "移动",
+        "HEADING": "收货、上架、拣货和发货在同一流程中完成",
+        "DESCRIPTION": "商品条码、序列号和库位有助于确保商品、数量和位置准确。",
+        "BOARD_EYEBROW": "库存健康度",
+        "PERIOD": "2026年9月",
+        "ACCURACY": "准确率 98.6%",
+        "METRICS": {
+          "BELOW_MINIMUM": "低于最低库存",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "滞销商品",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "待处理调整",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
         }
       }
     }

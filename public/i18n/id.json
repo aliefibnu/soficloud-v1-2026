@@ -856,21 +856,12 @@
       "COLUMN_2": {
         "TITLE": "Posting & Pemetaan COA",
         "SUBTITLE": "Transaksi dapat ditelusuri kembali ke dokumen asal. Koreksi dilakukan melalui proses yang sesuai, dengan jejak perubahan dan otorisasi.",
-        "ITEMS": [
-          "Jurnal",
-          "Trial Balance",
-          "General Ledger"
-        ]
+        "ITEMS": ["Jurnal", "Trial Balance", "General Ledger"]
       },
       "COLUMN_3": {
         "TITLE": "Hasil Keuangan",
         "SUBTITLE": "Kinerja keuangan positif melalui pertumbuhan pendapatan dan efisiensi biaya.",
-        "ITEMS": [
-          "Laba Rugi",
-          "Neraca",
-          "Arus Kas",
-          "Subledger AP / AR"
-        ]
+        "ITEMS": ["Laba Rugi", "Neraca", "Arus Kas", "Subledger AP / AR"]
       },
       "DISCLAIMER_LABEL": "Penting:",
       "DISCLAIMER_TEXT": "Alur ini menggambarkan hubungan proses dan data. Jenis jurnal, titik posting, pengakuan pendapatan/biaya, serta format laporan disesuaikan dengan implementasi dan kebijakan akuntansi perusahaan."
@@ -883,34 +874,19 @@
           "TITLE": "OPERASIONAL",
           "SUBTITLE": "Sedang Bergerak",
           "DESCRIPTION": "Open order, outstanding procurement, penerimaan barang, posisi stok, kebutuhan material, progress produksi, dan status project.",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "KEUANGAN",
           "SUBTITLE": "Sudah Tercatat",
           "DESCRIPTION": "Piutang, utang, kas dan bank, General Ledger, Balance, Laba Rugi, Neraca, serta laporan arus kas.",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "MANAJEMEN",
           "SUBTITLE": "Perlu Diputuskan",
           "DESCRIPTION": "Dashboard dan analisis membantu membaca tren penjualan, biaya produksi, budget versus actual project, serta transaksi yang membutuhkan perhatian.",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -2039,10 +2015,10 @@
           "DESCRIPTION": "Mendeteksi late entry penerimaan barang dan dokumen supplier."
         },
         "CARD_2": {
-        "DESCRIPTION": "Membedakan keterlambatan operasional dari keterlambatan administrasi."
+          "DESCRIPTION": "Membedakan keterlambatan operasional dari keterlambatan administrasi."
         },
         "CARD_3": {
-        "DESCRIPTION": "Memberi data objektif untuk evaluasi disiplin proses dan workload tim."
+          "DESCRIPTION": "Memberi data objektif untuk evaluasi disiplin proses dan workload tim."
         }
       }
     },
@@ -2100,6 +2076,42 @@
           "COLUMN_VALUE": "C04",
           "SHELF_BIN": "Shelf / Bin",
           "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "TRACEABLE RECEIVING, PICKING & DELIVERY",
+        "RIBBON_TAG": "MOVE",
+        "HEADING": "Receiving, put-away, picking, dan shipment berjalan dalam satu alur",
+        "DESCRIPTION": "Barcode item, serial number, dan storage location membantu menjaga ketepatan barang, quantity, dan lokasi.",
+        "FLOW_LABEL": "Alur pergerakan barang di warehouse",
+        "STAGES": {
+          "RECEIVING": "Receiving",
+          "RECEIVING_DETAIL": "Inbound",
+          "SCAN": "Scan",
+          "SCAN_DETAIL": "Identify",
+          "PUT_AWAY": "Put-away",
+          "PUT_AWAY_DETAIL": "Store",
+          "PICKING": "Picking",
+          "PICKING_DETAIL": "Prepare",
+          "SHIPMENT": "Shipment",
+          "SHIPMENT_DETAIL": "Outbound"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "TRACEABLE RECEIVING, PICKING & DELIVERY",
+        "RIBBON_TAG": "MOVE",
+        "HEADING": "Receiving, put-away, picking, dan shipment berjalan dalam satu alur",
+        "DESCRIPTION": "Barcode item, serial number, dan storage location membantu menjaga ketepatan barang, quantity, dan lokasi.",
+        "BOARD_EYEBROW": "INVENTORY HEALTH",
+        "PERIOD": "September 2026",
+        "ACCURACY": "98.6% ACCURACY",
+        "METRICS": {
+          "BELOW_MINIMUM": "Below minimum stock",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "Slow-moving item",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "Open adjustment",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
         }
       }
     }
