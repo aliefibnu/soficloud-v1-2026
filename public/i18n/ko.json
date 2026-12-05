@@ -2061,6 +2061,47 @@
       "BADGE_NUMBER": "04",
       "BADGE_LABEL": "재고 및 창고 관리",
       "ILLUSTRATION_ALT": "SOFICloud 재고 체크리스트, 재고 상자, 연필 일러스트"
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "재고와 창고 관리를 위한 네 가지 핵심 강점",
+      "SUBTITLE": "각 기능에서 재고 현황, 실제 보관 위치, 창고 작업 및 필요한 조치를 확인할 수 있습니다.",
+      "STOCK": {
+        "RIBBON_TITLE": "실시간 재고 가시성 및 관리",
+        "RIBBON_TAG": "확인",
+        "HEADING": "운영 결정을 내리기 전에 실제 재고를 확인하세요",
+        "DESCRIPTION": "창고, 위치, 사용 가능 상태, 입고 및 출고 요구사항별 재고 현황을 확인할 수 있습니다.",
+        "BOARD_EYEBROW": "재고 현황",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "보유 재고",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "사용 가능",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "할당됨",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "입고 예정",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "지능형 창고 위치 관리",
+        "RIBBON_TAG": "위치",
+        "HEADING": "보관 위치까지 상품의 실제 위치를 확인하세요",
+        "DESCRIPTION": "창고 구조를 운영에 맞게 설정하여 적치, 이동 및 피킹을 지원합니다.",
+        "FLOW_LABEL": "창고 위치 계층",
+        "STEPS": {
+          "WAREHOUSE": "창고",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "랙",
+          "RACK_VALUE": "R03",
+          "LEVEL": "단",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "열",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "선반 / 빈",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      }
     }
   }
 }

@@ -1,0 +1,53 @@
+.strength-ribbon {
+  background: linear-gradient(108deg, #d7e4fa 15.62%, #ebf2fd 63.94%, rgb(169 196 241 / 40%) 100%);
+}
+
+.stock-board-heading {
+  box-shadow: 0 5px 15px rgb(35 36 78 / 7%);
+}
+
+.stock-metric {
+  border: 1px solid #79aaf4;
+  box-shadow: 0 1px 4px rgb(35 36 78 / 5%);
+}
+
+.location-flow {
+  max-width: 720px;
+}
+
+.location-step {
+  min-height: 138px;
+}
+
+.location-icon {
+  width: 100%;
+  aspect-ratio: 1.13;
+  max-height: 82px;
+  border-radius: 8px;
+  background: radial-gradient(64.37% 118.95% at 50.57% 50%, #c3d7f7 0%, #ebf2fd 65.38%);
+}
+
+@media (min-width: 640px) {
+  .location-step:not(:last-child)::after {
+    position: absolute;
+    z-index: 2;
+    top: 51%;
+    right: -5px;
+    width: 10px;
+    height: 8px;
+    background: linear-gradient(90deg, #1e37e1 0%, #1c7dd8 100%);
+    content: '';
+  }
+}
+
+@media (max-width: 639px) {
+  .location-step:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 5px);
+    justify-self: center;
+  }
+
+  .location-step {
+    min-height: 116px;
+  }
+}

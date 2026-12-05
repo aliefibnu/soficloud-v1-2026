@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideTranslateService } from '@ngx-translate/core';
 import { InventoryManagement4 } from './inventory-management-4';
 
 describe('InventoryManagement4', () => {
@@ -11,6 +12,7 @@ describe('InventoryManagement4', () => {
 
     await TestBed.configureTestingModule({
       imports: [InventoryManagement4],
+      providers: [provideTranslateService({ fallbackLang: 'en', lang: 'en' })],
     }).compileComponents();
 
     fixture = TestBed.createComponent(InventoryManagement4);
@@ -27,15 +29,15 @@ describe('InventoryManagement4', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render all four empty feature component slots', () => {
+  it('should render the feature component slots including the new strengths section', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('app-inventory-management-4-hero')).toBeTruthy();
     expect(compiled.querySelector('app-inventory-management-4-overview')).toBeTruthy();
+    expect(compiled.querySelector('app-inventory-management-4-four-main-strengths')).toBeTruthy();
     expect(compiled.querySelector('app-inventory-management-4-capabilities')).toBeTruthy();
     expect(compiled.querySelector('app-inventory-management-4-subfooter')).toBeTruthy();
 
-    const renderedText = compiled.textContent?.trim() ?? '';
-    expect(renderedText).toBe('');
+    expect(compiled.querySelector('#four-main-strengths-heading')).toBeTruthy();
   });
 
   it('should scroll to the top on initialization in the browser when no hash is present', () => {

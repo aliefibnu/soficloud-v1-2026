@@ -2061,6 +2061,47 @@
       "BADGE_NUMBER": "04",
       "BADGE_LABEL": "Inventory & Warehouse Management",
       "ILLUSTRATION_ALT": "SOFICloud inventory clipboard with stock boxes and a pencil"
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "Four core strengths for controlling stock and warehouse operations",
+      "SUBTITLE": "Each capability shows stock position, physical location, warehouse activity, and the actions to take.",
+      "STOCK": {
+        "RIBBON_TITLE": "REAL-TIME INVENTORY VISIBILITY & CONTROL",
+        "RIBBON_TAG": "SEE",
+        "HEADING": "See actual stock before making operational decisions",
+        "DESCRIPTION": "Read stock position by warehouse, location, availability status, and incoming or outgoing requirements.",
+        "BOARD_EYEBROW": "STOCK POSITION",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "On Hand",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "Available",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "Allocated",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "Incoming",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "INTELLIGENT WAREHOUSE LOCATION MANAGEMENT",
+        "RIBBON_TAG": "LOCATED",
+        "HEADING": "Know an item's physical position down to its storage location",
+        "DESCRIPTION": "Warehouse structure can follow operational needs and support put-away, transfer, and picking.",
+        "FLOW_LABEL": "Warehouse location hierarchy",
+        "STEPS": {
+          "WAREHOUSE": "Warehouse",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "Rack",
+          "RACK_VALUE": "R03",
+          "LEVEL": "Level",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "Column",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "Shelf / Bin",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      }
     }
   }
 }

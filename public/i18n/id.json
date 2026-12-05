@@ -2061,6 +2061,47 @@
       "BADGE_NUMBER": "04",
       "BADGE_LABEL": "Manajemen Persediaan & Gudang",
       "ILLUSTRATION_ALT": "Ilustrasi clipboard persediaan SOFICloud dengan kotak stok dan pensil"
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "Empat kekuatan utama untuk mengendalikan stock dan warehouse",
+      "SUBTITLE": "Setiap capability menunjukkan posisi stock, lokasi fisik, aktivitas warehouse, dan tindakan yang perlu dilakukan.",
+      "STOCK": {
+        "RIBBON_TITLE": "REAL-TIME INVENTORY VISIBILITY & CONTROL",
+        "RIBBON_TAG": "SEE",
+        "HEADING": "Lihat stock aktual sebelum membuat keputusan operasional",
+        "DESCRIPTION": "Stock position dapat dibaca per warehouse, location, status availability, serta incoming dan outgoing requirement.",
+        "BOARD_EYEBROW": "STOCK POSITION",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "On Hand",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "Available",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "Allocated",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "Incoming",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "INTELLIGENT WAREHOUSE LOCATION MANAGEMENT",
+        "RIBBON_TAG": "LOCATED",
+        "HEADING": "Ketahui posisi fisik barang sampai storage location",
+        "DESCRIPTION": "Struktur warehouse dapat mengikuti kebutuhan operasi dan menjadi dasar put-away, transfer, serta picking.",
+        "FLOW_LABEL": "Hierarki lokasi warehouse",
+        "STEPS": {
+          "WAREHOUSE": "Warehouse",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "Rack",
+          "RACK_VALUE": "R03",
+          "LEVEL": "Level",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "Column",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "Shelf / Bin",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      }
     }
   }
 }

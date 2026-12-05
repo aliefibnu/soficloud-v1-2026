@@ -2061,6 +2061,47 @@
       "BADGE_NUMBER": "04",
       "BADGE_LABEL": "在庫・倉庫管理",
       "ILLUSTRATION_ALT": "SOFICloudの在庫チェックリスト、商品箱、鉛筆のイラスト"
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "在庫と倉庫を管理する4つの主な強み",
+      "SUBTITLE": "各機能で在庫状況、物理的な保管場所、倉庫作業、必要な対応を確認できます。",
+      "STOCK": {
+        "RIBBON_TITLE": "リアルタイム在庫の可視化と管理",
+        "RIBBON_TAG": "確認",
+        "HEADING": "実在庫を確認してから業務上の判断を行う",
+        "DESCRIPTION": "倉庫、保管場所、利用可能状況、入庫・出庫予定ごとに在庫状況を確認できます。",
+        "BOARD_EYEBROW": "在庫状況",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "手持ち在庫",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "利用可能",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "引当済み",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "入庫予定",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "インテリジェントな倉庫ロケーション管理",
+        "RIBBON_TAG": "所在",
+        "HEADING": "保管場所まで商品の物理的な位置を把握",
+        "DESCRIPTION": "倉庫構造を業務に合わせて設定し、格納、移動、ピッキングに活用できます。",
+        "FLOW_LABEL": "倉庫ロケーション階層",
+        "STEPS": {
+          "WAREHOUSE": "倉庫",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "ラック",
+          "RACK_VALUE": "R03",
+          "LEVEL": "段",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "列",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "棚 / ビン",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      }
     }
   }
 }

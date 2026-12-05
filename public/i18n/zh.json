@@ -2061,6 +2061,47 @@
       "BADGE_NUMBER": "04",
       "BADGE_LABEL": "库存与仓储管理",
       "ILLUSTRATION_ALT": "SOFICloud 库存清单、库存箱和铅笔插图"
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "库存与仓库管理的四大核心优势",
+      "SUBTITLE": "每项能力均展示库存状况、实际位置、仓库作业及需要采取的操作。",
+      "STOCK": {
+        "RIBBON_TITLE": "实时库存可视化与管控",
+        "RIBBON_TAG": "查看",
+        "HEADING": "做出运营决策前先查看实际库存",
+        "DESCRIPTION": "可按仓库、库位、可用状态以及入库和出库需求查看库存状况。",
+        "BOARD_EYEBROW": "库存状况",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "现有库存",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "可用",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "已分配",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "即将入库",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "智能仓库库位管理",
+        "RIBBON_TAG": "定位",
+        "HEADING": "精确掌握商品的实际位置及存储库位",
+        "DESCRIPTION": "仓库结构可根据运营需求设置，并支持上架、调拨和拣货。",
+        "FLOW_LABEL": "仓库库位层级",
+        "STEPS": {
+          "WAREHOUSE": "仓库",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "货架",
+          "RACK_VALUE": "R03",
+          "LEVEL": "层级",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "列",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "货架 / 储位",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      }
     }
   }
 }
