@@ -2050,5 +2050,17 @@
       "TITLE": "了解企业采购如何从需求到付款实现有效管控。",
       "DESCRIPTION": "与 SOFICloud 团队讨论 MRP、供应商寻源、审批、收货、发票和 Procure-to-Pay Tracking 流程。"
     }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "智能库存管理",
+      "TITLE_LINE_2": "智慧仓储",
+      "TITLE_LINE_3": "全面掌握",
+      "TITLE_LINE_4": "库存可视化",
+      "DESCRIPTION": "SOFICloud 将收货、存储位置、库存可用量、内部调拨、拣货和发货整合为统一、准确且可追溯的库存与仓储流程。",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "库存与仓储管理",
+      "ILLUSTRATION_ALT": "SOFICloud 库存清单、库存箱和铅笔插图"
+    }
   }
 }

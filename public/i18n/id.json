@@ -2050,5 +2050,17 @@
       "TITLE": "Lihat bagaimana pembelian perusahaan dikendalikan dari demand hingga payment.",
       "DESCRIPTION": "Diskusikan alur MRP, sourcing supplier, approval, receiving, invoice, dan Procure-to-Pay Tracking bersama tim SOFICloud."
     }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "Persediaan Cerdas",
+      "TITLE_LINE_2": "Gudang Lebih Pintar",
+      "TITLE_LINE_3": "Visibilitas Stok",
+      "TITLE_LINE_4": "Menyeluruh",
+      "DESCRIPTION": "SOFICloud menghubungkan receiving, storage location, stock availability, internal movement, picking dan shipment dalam satu proses Inventory & Warehouse yang terintegrasi, akurat dan mudah ditelusuri.",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "Manajemen Persediaan & Gudang",
+      "ILLUSTRATION_ALT": "Ilustrasi clipboard persediaan SOFICloud dengan kotak stok dan pensil"
+    }
   }
 }

@@ -2050,5 +2050,17 @@
       "TITLE": "需要から支払いまで、企業の購買がどのように管理されているかをご覧ください。",
       "DESCRIPTION": "MRP、サプライヤーソーシング、承認、入荷、請求書、Procure-to-Pay Trackingの流れをSOFICloudチームとご相談ください。"
     }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "スマートな在庫管理",
+      "TITLE_LINE_2": "より賢い倉庫運営",
+      "TITLE_LINE_3": "在庫をすべて",
+      "TITLE_LINE_4": "見える化",
+      "DESCRIPTION": "SOFICloudは入庫、保管場所、在庫状況、庫内移動、ピッキング、出荷をつなぎ、正確で追跡しやすい在庫・倉庫プロセスを実現します。",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "在庫・倉庫管理",
+      "ILLUSTRATION_ALT": "SOFICloudの在庫チェックリスト、商品箱、鉛筆のイラスト"
+    }
   }
 }

@@ -2050,5 +2050,17 @@
       "TITLE": "See how company purchasing is controlled from demand through payment.",
       "DESCRIPTION": "Discuss MRP workflows, supplier sourcing, approvals, receiving, invoicing, and Procure-to-Pay Tracking with the SOFICloud team."
     }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "Intelligent",
+      "TITLE_LINE_2": "Inventory Smarter",
+      "TITLE_LINE_3": "Warehouse",
+      "TITLE_LINE_4": "Full Stock Visibility",
+      "DESCRIPTION": "SOFICloud connects receiving, storage locations, stock availability, internal movements, picking, and shipments in one integrated, accurate, and traceable Inventory & Warehouse process.",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "Inventory & Warehouse Management",
+      "ILLUSTRATION_ALT": "SOFICloud inventory clipboard with stock boxes and a pencil"
+    }
   }
 }

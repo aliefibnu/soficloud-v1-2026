@@ -2050,5 +2050,17 @@
       "TITLE": "수요부터 결제까지 기업 구매가 어떻게 관리되는지 확인해 보세요.",
       "DESCRIPTION": "MRP, 공급업체 소싱, 승인, 입고, 송장, Procure-to-Pay Tracking 흐름을 SOFICloud 팀과 논의해 보세요."
     }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "지능형 재고 관리",
+      "TITLE_LINE_2": "더 스마트한 창고",
+      "TITLE_LINE_3": "전체 재고",
+      "TITLE_LINE_4": "실시간 가시성",
+      "DESCRIPTION": "SOFICloud는 입고, 보관 위치, 재고 현황, 내부 이동, 피킹, 출하를 하나의 통합되고 정확하며 추적 가능한 재고 및 창고 프로세스로 연결합니다.",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "재고 및 창고 관리",
+      "ILLUSTRATION_ALT": "SOFICloud 재고 체크리스트, 재고 상자, 연필 일러스트"
+    }
   }
 }
