@@ -2212,6 +2212,11 @@
       "BADGE_LABEL": "库存与仓储管理",
       "ILLUSTRATION_ALT": "SOFICloud 库存清单、库存箱和铅笔插图"
     },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "在一个集成视图中实现\n库存可视化与管控",
+      "DESCRIPTION": "SOFICloud 将从收货到发货的库存流程连接起来，让您在一个集成视图中查看商品位置、库存状况、工作量和问题。",
+      "CTA_LEARN_MORE": "了解更多"
+    },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "库存与仓库管理的四大核心优势",
       "SUBTITLE": "每项能力均展示库存状况、实际位置、仓库作业及需要采取的操作。",

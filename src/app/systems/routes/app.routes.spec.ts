@@ -212,4 +212,17 @@ describe('app.routes', () => {
     )();
     expect(loadedComponent).toBeDefined();
   });
+
+  it('should include and lazy load the fitur/manajemen-persediaan/lanjutan route', async () => {
+    const inventorySubpageRoute = routes.find(
+      (r: Route) => r.path === 'fitur/manajemen-persediaan/lanjutan',
+    );
+    expect(inventorySubpageRoute).toBeDefined();
+    expect(inventorySubpageRoute?.loadComponent).toBeDefined();
+
+    const loadedComponent = await (
+      inventorySubpageRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
 });

@@ -2216,6 +2216,11 @@
       "BADGE_LABEL": "在庫・倉庫管理",
       "ILLUSTRATION_ALT": "SOFICloudの在庫チェックリスト、商品箱、鉛筆のイラスト"
     },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "在庫をひとつの画面で\n可視化し、管理する",
+      "DESCRIPTION": "SOFICloudは入庫から出荷までの在庫プロセスをつなぎ、商品所在地、在庫状況、作業量、課題をひとつの画面で確認できます。",
+      "CTA_LEARN_MORE": "詳しく見る"
+    },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "在庫と倉庫を管理する4つの主な強み",
       "SUBTITLE": "各機能で在庫状況、物理的な保管場所、倉庫作業、必要な対応を確認できます。",

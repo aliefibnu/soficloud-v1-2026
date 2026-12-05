@@ -85,4 +85,11 @@ export const routes: Routes = [
         (m) => m.ProcurementSubpage3,
       ),
   },
+  {
+    path: 'fitur/manajemen-persediaan/lanjutan',
+    loadComponent: () =>
+      import('../../pages/features/inventory-management-4/inventory-subpage-4/inventory-subpage-4').then(
+        (m) => m.InventorySubpage4,
+      ),
+  },
 ];

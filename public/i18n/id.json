@@ -2207,6 +2207,11 @@
       "BADGE_LABEL": "Manajemen Persediaan & Gudang",
       "ILLUSTRATION_ALT": "Ilustrasi clipboard persediaan SOFICloud dengan kotak stok dan pensil"
     },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Visibilitas dan Kontrol Persediaan dalam\nSatu Tampilan Terintegrasi",
+      "DESCRIPTION": "SOFICloud menghubungkan proses persediaan dari Receiving hingga Shipment, dengan visibilitas\nlokasi item, posisi stok, beban kerja, dan kendala dalam satu tampilan terintegrasi.",
+      "CTA_LEARN_MORE": "Pelajari Selengkapnya"
+    },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "Empat kekuatan utama untuk mengendalikan stock dan warehouse",
       "SUBTITLE": "Setiap capability menunjukkan posisi stock, lokasi fisik, aktivitas warehouse, dan tindakan yang perlu dilakukan.",

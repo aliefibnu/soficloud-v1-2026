@@ -1,0 +1,20 @@
+import { isPlatformBrowser } from '@angular/common';
+import { Component, inject, OnInit, PLATFORM_ID } from '@angular/core';
+import { InventorySubcomp1 } from '../../../../components/features/inventory-management-4/inventory-subpage-4/sections/inventory-subcomp-1/inventory-subcomp-1';
+import { InventorySubcomp2 } from '../../../../components/features/inventory-management-4/inventory-subpage-4/sections/inventory-subcomp-2/inventory-subcomp-2';
+import { InventorySubcomp3 } from '../../../../components/features/inventory-management-4/inventory-subpage-4/sections/inventory-subcomp-3/inventory-subcomp-3';
+
+@Component({
+  imports: [InventorySubcomp1, InventorySubcomp2, InventorySubcomp3],
+  selector: 'app-inventory-subpage-4',
+  templateUrl: './inventory-subpage-4.html',
+})
+export class InventorySubpage4 implements OnInit {
+  private readonly platformId = inject(PLATFORM_ID);
+
+  ngOnInit(): void {
+    if (isPlatformBrowser(this.platformId) && !window.location.hash) {
+      window.scrollTo(0, 0);
+    }
+  }
+}

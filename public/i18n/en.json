@@ -2207,6 +2207,11 @@
       "BADGE_LABEL": "Inventory & Warehouse Management",
       "ILLUSTRATION_ALT": "SOFICloud inventory clipboard with stock boxes and a pencil"
     },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Inventory Visibility and Control in\nOne Integrated View",
+      "DESCRIPTION": "SOFICloud connects inventory processes from Receiving to Shipment, with visibility into\nitem locations, stock positions, workloads, and bottlenecks in one integrated view.",
+      "CTA_LEARN_MORE": "Learn More"
+    },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "Four core strengths for controlling stock and warehouse operations",
       "SUBTITLE": "Each capability shows stock position, physical location, warehouse activity, and the actions to take.",
