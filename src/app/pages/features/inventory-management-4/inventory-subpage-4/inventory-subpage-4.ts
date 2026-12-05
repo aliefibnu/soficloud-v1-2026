@@ -8,6 +8,7 @@ import { InventorySubcomp3 } from '../../../../components/features/inventory-man
   imports: [InventorySubcomp1, InventorySubcomp2, InventorySubcomp3],
   selector: 'app-inventory-subpage-4',
   templateUrl: './inventory-subpage-4.html',
+  styleUrl: './inventory-subpage-4.css',
 })
 export class InventorySubpage4 implements OnInit {
   private readonly platformId = inject(PLATFORM_ID);

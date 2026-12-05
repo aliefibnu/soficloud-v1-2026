@@ -1,18 +1,30 @@
+import { Component } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
+import { provideRouter, Router } from '@angular/router';
 import { provideTranslateService, TranslateService } from '@ngx-translate/core';
 import { InventoryManagement4Subfooter } from './subfooter';
+
+@Component({ template: '' })
+class DummyInventorySubpage {}
 
 describe('InventoryManagement4Subfooter', () => {
   let fixture: ComponentFixture<InventoryManagement4Subfooter>;
   let translateService: TranslateService;
+  let router: Router;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [InventoryManagement4Subfooter],
-      providers: [provideTranslateService({ fallbackLang: 'id', lang: 'id' })],
+      providers: [
+        provideRouter([
+          { path: 'fitur/manajemen-persediaan/lanjutan', component: DummyInventorySubpage },
+        ]),
+        provideTranslateService({ fallbackLang: 'id', lang: 'id' }),
+      ],
     }).compileComponents();
 
+    router = TestBed.inject(Router);
     translateService = TestBed.inject(TranslateService);
     translateService.setTranslation('id', {
       INVENTORY_MANAGEMENT_4: {
@@ -21,6 +33,7 @@ describe('InventoryManagement4Subfooter', () => {
           DESCRIPTION:
             'SOFICloud menghubungkan proses persediaan dari Receiving hingga Shipment, dengan visibilitas\nlokasi item, posisi stok, beban kerja, dan kendala dalam satu tampilan terintegrasi.',
           CTA_LEARN_MORE: 'Pelajari Selengkapnya',
+          CTA_SR_CONTEXT: 'perjalanan persediaan dari receiving hingga shipment',
         },
       },
     });
@@ -31,6 +44,7 @@ describe('InventoryManagement4Subfooter', () => {
           DESCRIPTION:
             'SOFICloud connects inventory processes from Receiving to Shipment, with visibility into\nitem locations, stock positions, workloads, and bottlenecks in one integrated view.',
           CTA_LEARN_MORE: 'Learn More',
+          CTA_SR_CONTEXT: 'the inventory journey from receiving to shipment',
         },
       },
     });
@@ -69,7 +83,10 @@ describe('InventoryManagement4Subfooter', () => {
 
     const cta = fixture.debugElement.query(By.css('[data-testid="inventory-subfooter-cta"]'));
     expect(cta.nativeElement.textContent).toContain('Pelajari Selengkapnya');
-    expect(fixture.nativeElement.querySelector('a, button')).toBeNull();
+    expect(cta.nativeElement.getAttribute('href')).toBe('/fitur/manajemen-persediaan/lanjutan');
+    expect(cta.query(By.css('.sr-only')).nativeElement.textContent).toContain(
+      'perjalanan persediaan dari receiving hingga shipment',
+    );
   });
 
   it('should render localized copy when the active language changes', async () => {
@@ -87,5 +104,13 @@ describe('InventoryManagement4Subfooter', () => {
       fixture.debugElement.query(By.css('[data-testid="inventory-subfooter-cta"]')).nativeElement
         .textContent,
     ).toContain('Learn More');
+  });
+
+  it('should navigate to the inventory subpage when the CTA is activated', async () => {
+    fixture.debugElement
+      .query(By.css('[data-testid="inventory-subfooter-cta"]'))
+      .nativeElement.click();
+    await fixture.whenStable();
+    expect(router.url).toBe('/fitur/manajemen-persediaan/lanjutan');
   });
 });

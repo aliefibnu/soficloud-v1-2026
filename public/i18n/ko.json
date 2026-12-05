@@ -2214,7 +2214,58 @@
     "MAIN_SUBFOOTER": {
       "TITLE": "하나의 통합 화면에서 확인하는\n재고 가시성과 관리",
       "DESCRIPTION": "SOFICloud는 입고부터 출하까지 재고 프로세스를 연결해 상품 위치, 재고 현황, 업무량과 문제를 하나의 통합 화면에서 확인할 수 있도록 합니다.",
-      "CTA_LEARN_MORE": "자세히 알아보기"
+      "CTA_LEARN_MORE": "자세히 알아보기",
+      "CTA_SR_CONTEXT": "입고부터 출하까지의 재고 여정"
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "입고부터 출하까지\n개별 품목의 이동을 추적하세요",
+      "SUBTITLE": "각 이동의 문서 참조, 수량, 출발 위치, 도착 위치와 최신 상태를 확인할 수 있습니다.",
+      "JOURNEY_EYEBROW": "품목 이동 경로",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "입고부터 출하까지 품목 이동 단계",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "발주 / 생산", "DETAIL": "출처" },
+        "GOODS_RECEIPT": { "TITLE": "입고", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "창고", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "보관 위치", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "창고 내 이동", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "할당", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "피킹", "DETAIL": "대기 중" },
+        "SHIPMENT_ISSUE": { "TITLE": "출하 / 출고", "DETAIL": "다음 단계" }
+      },
+      "SUMMARY_ARIA_LABEL": "발주, 입고 및 결제 요약",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "구매 요청" },
+        "PO_VALUE": { "LABEL": "발주 금액", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "입고 완료", "VALUE": "100%" },
+        "PAID": { "LABEL": "결제 완료", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "모든 품목의 위치를 정확히 확인하세요",
+      "SUBTITLE": "계층형 위치 구조를 통해 창고 팀은 품목 위치, 수량, 가용성 및 정확한 보관 위치를 파악할 수 있습니다.",
+      "HEALTH_EYEBROW": "재고 현황",
+      "PERIOD": "2026년 9월",
+      "ACCURACY": "정확도 98.6%",
+      "TABLE_CAPTION": "2026년 9월 재고 현황 요약",
+      "TABLE_COLUMNS": { "METRIC": "항목", "VALUE": "값" },
+      "METRICS": {
+        "ITEM": { "LABEL": "품목", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "보유 재고", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "할당됨", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "사용 가능", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "최근 이동", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "참조 정보", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "품목 보관 위치 경로: Batam Main, Zone A, Rack R03, Level 02, Column 04, Shelf S02",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "Zone A",
+        "RACK_R03": "Rack R03",
+        "LEVEL_02": "Level 02",
+        "COLUMN_04": "Column 04",
+        "SHELF_S02": "Shelf S02"
+      }
     },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "재고와 창고 관리를 위한 네 가지 핵심 강점",

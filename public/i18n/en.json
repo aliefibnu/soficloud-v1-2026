@@ -2210,7 +2210,58 @@
     "MAIN_SUBFOOTER": {
       "TITLE": "Inventory Visibility and Control in\nOne Integrated View",
       "DESCRIPTION": "SOFICloud connects inventory processes from Receiving to Shipment, with visibility into\nitem locations, stock positions, workloads, and bottlenecks in one integrated view.",
-      "CTA_LEARN_MORE": "Learn More"
+      "CTA_LEARN_MORE": "Learn More",
+      "CTA_SR_CONTEXT": "the inventory journey from receiving to shipment"
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "Trace one item's journey from receiving\nthrough shipment",
+      "SUBTITLE": "Every movement carries its document reference, quantity, source location, destination location, and latest status.",
+      "JOURNEY_EYEBROW": "ITEM JOURNEY",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "Item journey steps from receiving through shipment",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "PO / Production", "DETAIL": "Source" },
+        "GOODS_RECEIPT": { "TITLE": "Goods Receipt", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "Warehouse", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "Storage", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "Internal Transfer", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "Allocation", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "Picking", "DETAIL": "Pending" },
+        "SHIPMENT_ISSUE": { "TITLE": "Shipment / Issue", "DETAIL": "Next" }
+      },
+      "SUMMARY_ARIA_LABEL": "Purchase, receipt, and payment summary",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "Purchase Requisition" },
+        "PO_VALUE": { "LABEL": "PO VALUE", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "RECEIVED", "VALUE": "100%" },
+        "PAID": { "LABEL": "PAID", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "Know exactly where every item is",
+      "SUBTITLE": "A tiered location structure helps warehouse teams understand item positions, quantity, availability, and the correct storage reference.",
+      "HEALTH_EYEBROW": "INVENTORY HEALTH",
+      "PERIOD": "September 2026",
+      "ACCURACY": "98.6% ACCURACY",
+      "TABLE_CAPTION": "Inventory health summary for September 2026",
+      "TABLE_COLUMNS": { "METRIC": "Metric", "VALUE": "Value" },
+      "METRICS": {
+        "ITEM": { "LABEL": "Item", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "On Hand", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "Allocated", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "Available", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "Last Movement", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "Reference", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "Item location path: Batam Main, Zone A, Rack R03, Level 02, Column 04, Shelf S02",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "Zone A",
+        "RACK_R03": "Rack R03",
+        "LEVEL_02": "Level 02",
+        "COLUMN_04": "Column 04",
+        "SHELF_S02": "Shelf S02"
+      }
     },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "Four core strengths for controlling stock and warehouse operations",

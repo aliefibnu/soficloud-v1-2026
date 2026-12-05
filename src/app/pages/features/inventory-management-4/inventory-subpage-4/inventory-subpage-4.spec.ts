@@ -1,5 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
+import { provideTranslateService } from '@ngx-translate/core';
 import { InventorySubpage4 } from './inventory-subpage-4';
 
 describe('InventorySubpage4', () => {
@@ -12,6 +13,7 @@ describe('InventorySubpage4', () => {
 
     await TestBed.configureTestingModule({
       imports: [InventorySubpage4],
+      providers: [provideTranslateService({ fallbackLang: 'id', lang: 'id' })],
     }).compileComponents();
 
     fixture = TestBed.createComponent(InventorySubpage4);
@@ -42,7 +44,15 @@ describe('InventorySubpage4', () => {
     const children = Array.from(
       (fixture.nativeElement as HTMLElement).firstElementChild?.children ?? [],
     ).map((element) => element.tagName.toLowerCase());
-    expect(children).toEqual(selectors);
+    expect(children).toEqual(['div', 'app-inventory-subcomp-3']);
+
+    const gradientBand = fixture.debugElement.query(By.css('[data-gradient-band]'));
+    expect(gradientBand.nativeElement.classList.contains('inventory-gradient-band')).toBe(true);
+    const bandChildren = Array.from((gradientBand.nativeElement as HTMLElement).children).map(
+      (element) => element.tagName.toLowerCase(),
+    );
+    expect(bandChildren).toEqual(['app-inventory-subcomp-1', 'app-inventory-subcomp-2']);
+    expect(fixture.debugElement.query(By.css('#inventory-location-health'))).toBeTruthy();
   });
 
   it('should scroll to the top on initialization when no hash is present', () => {

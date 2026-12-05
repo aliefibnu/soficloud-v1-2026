@@ -2215,7 +2215,58 @@
     "MAIN_SUBFOOTER": {
       "TITLE": "在一个集成视图中实现\n库存可视化与管控",
       "DESCRIPTION": "SOFICloud 将从收货到发货的库存流程连接起来，让您在一个集成视图中查看商品位置、库存状况、工作量和问题。",
-      "CTA_LEARN_MORE": "了解更多"
+      "CTA_LEARN_MORE": "了解更多",
+      "CTA_SR_CONTEXT": "从收货到发货的库存流程"
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "追踪单个商品从收货\n到发货的全过程",
+      "SUBTITLE": "每次移动都会保留单据参考、数量、来源位置、目标位置和最新状态。",
+      "JOURNEY_EYEBROW": "商品流转",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "商品从收货到发货的流转步骤",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "采购单 / 生产", "DETAIL": "来源" },
+        "GOODS_RECEIPT": { "TITLE": "收货", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "仓库", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "库位", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "内部调拨", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "分配", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "拣货", "DETAIL": "待处理" },
+        "SHIPMENT_ISSUE": { "TITLE": "发货 / 出库", "DETAIL": "下一步" }
+      },
+      "SUMMARY_ARIA_LABEL": "采购、收货与付款摘要",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "采购申请" },
+        "PO_VALUE": { "LABEL": "采购订单金额", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "已收货", "VALUE": "100%" },
+        "PAID": { "LABEL": "已付款", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "精准掌握每件商品的位置",
+      "SUBTITLE": "分级库位结构帮助仓库团队了解商品位置、数量、可用性及准确的存储参考信息。",
+      "HEALTH_EYEBROW": "库存健康状况",
+      "PERIOD": "2026年9月",
+      "ACCURACY": "98.6% 准确率",
+      "TABLE_CAPTION": "2026年9月库存健康状况摘要",
+      "TABLE_COLUMNS": { "METRIC": "指标", "VALUE": "数值" },
+      "METRICS": {
+        "ITEM": { "LABEL": "商品", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "现有库存", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "已分配", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "可用库存", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "最近移动", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "参考信息", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "商品库位路径：Batam Main、A区、R03货架、02层、04列、S02货架",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "A区",
+        "RACK_R03": "R03货架",
+        "LEVEL_02": "02层",
+        "COLUMN_04": "04列",
+        "SHELF_S02": "S02货架"
+      }
     },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "库存与仓库管理的四大核心优势",

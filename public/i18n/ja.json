@@ -2219,7 +2219,58 @@
     "MAIN_SUBFOOTER": {
       "TITLE": "在庫をひとつの画面で\n可視化し、管理する",
       "DESCRIPTION": "SOFICloudは入庫から出荷までの在庫プロセスをつなぎ、商品所在地、在庫状況、作業量、課題をひとつの画面で確認できます。",
-      "CTA_LEARN_MORE": "詳しく見る"
+      "CTA_LEARN_MORE": "詳しく見る",
+      "CTA_SR_CONTEXT": "入庫から出荷までの在庫の流れ"
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "入庫から出荷まで、\nひとつの商品を追跡",
+      "SUBTITLE": "移動ごとに伝票番号、数量、移動元・移動先の場所、最新状況を確認できます。",
+      "JOURNEY_EYEBROW": "商品フロー",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "入庫から出荷までの商品フロー",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "発注 / 生産", "DETAIL": "発生元" },
+        "GOODS_RECEIPT": { "TITLE": "入荷", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "倉庫", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "保管場所", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "倉庫内移動", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "引当", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "ピッキング", "DETAIL": "保留中" },
+        "SHIPMENT_ISSUE": { "TITLE": "出荷 / 払出", "DETAIL": "次の工程" }
+      },
+      "SUMMARY_ARIA_LABEL": "発注、入荷、支払いの概要",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "購買依頼" },
+        "PO_VALUE": { "LABEL": "発注金額", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "入荷済み", "VALUE": "100%" },
+        "PAID": { "LABEL": "支払済み", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "すべての商品の位置を正確に把握",
+      "SUBTITLE": "階層化されたロケーション構造により、倉庫チームは商品の位置、数量、利用可能数、正確な保管場所を把握できます。",
+      "HEALTH_EYEBROW": "在庫状況",
+      "PERIOD": "2026年9月",
+      "ACCURACY": "正確度 98.6%",
+      "TABLE_CAPTION": "2026年9月の在庫状況サマリー",
+      "TABLE_COLUMNS": { "METRIC": "項目", "VALUE": "値" },
+      "METRICS": {
+        "ITEM": { "LABEL": "商品", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "手持ち在庫", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "引当済み", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "利用可能", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "最終移動", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "参照情報", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "商品の保管場所：Batam Main、ゾーンA、ラックR03、レベル02、列04、棚S02",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "ゾーンA",
+        "RACK_R03": "ラックR03",
+        "LEVEL_02": "レベル02",
+        "COLUMN_04": "列04",
+        "SHELF_S02": "棚S02"
+      }
     },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "在庫と倉庫を管理する4つの主な強み",

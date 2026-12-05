@@ -1,1 +1,128 @@
-<!-- Inventory subcomponent 2 scaffold. -->
+<section
+  id="inventory-location-health"
+  tabindex="-1"
+  aria-labelledby="inventory-subcomp-2-heading"
+  class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-0 pb-8 sm:pb-9 lg:pb-10 focus:outline-none"
+>
+  <header class="text-center max-w-4xl mx-auto">
+    <h2
+      id="inventory-subcomp-2-heading"
+      class="font-inter font-bold text-[#FDFDFD] text-[28px] sm:text-[36px] lg:text-[44px] leading-[1.15] tracking-[-0.02em]"
+    >
+      {{ 'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.TITLE' | translate }}
+    </h2>
+    <p
+      class="mt-2.5 sm:mt-3 font-dm-sans font-normal text-[#FDFDFD] text-[12.5px] sm:text-[14px] leading-[1.45] max-w-2xl mx-auto"
+    >
+      {{ 'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.SUBTITLE' | translate }}
+    </p>
+  </header>
+
+  <div
+    class="inventory-health-layout max-w-5xl mx-auto mt-7 sm:mt-8 lg:mt-12 grid grid-cols-1 items-center gap-5 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] lg:gap-5"
+  >
+    <article
+      class="inventory-health-board min-w-0 rounded-3xl sm:rounded-[28px] bg-[#FDFDFD] border border-[#EEF1F7]/80 shadow-[0_12px_36px_rgba(35,36,78,0.08)] overflow-clip"
+    >
+      <header
+        class="inventory-health-header flex items-center justify-between gap-3 px-5 sm:px-7 py-3 sm:py-3.5"
+      >
+        <div>
+          <p
+            class="font-dm-sans font-normal text-[#777B89] text-[9px] sm:text-[10px] leading-tight uppercase"
+          >
+            {{ 'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.HEALTH_EYEBROW' | translate }}
+          </p>
+          <h3
+            id="inventory-health-period"
+            class="mt-0.5 font-inter font-semibold text-[#23244E] text-[14px] sm:text-[16px] leading-tight"
+          >
+            {{ 'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.PERIOD' | translate }}
+          </h3>
+        </div>
+
+        <span
+          class="inventory-accuracy-badge inline-flex shrink-0 items-center justify-center rounded-full bg-[#0D7F80] px-3 py-1.5 font-dm-sans font-semibold text-white text-[9px] sm:text-[10px] leading-none whitespace-nowrap"
+        >
+          {{ 'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.ACCURACY' | translate }}
+        </span>
+      </header>
+
+      <div class="px-5 sm:px-7">
+        <table class="inventory-health-table w-full border-collapse text-left">
+          <caption class="sr-only">
+            {{
+              'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.TABLE_CAPTION' | translate
+            }}
+          </caption>
+          <thead class="sr-only">
+            <tr>
+              <th scope="col">
+                {{ 'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.TABLE_COLUMNS.METRIC' | translate }}
+              </th>
+              <th scope="col">
+                {{ 'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.TABLE_COLUMNS.VALUE' | translate }}
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (metric of healthMetrics; track metric.id) {
+              <tr class="inventory-health-row">
+                <th
+                  scope="row"
+                  class="py-2.5 sm:py-3 font-dm-sans font-medium text-[#23244E] text-[11px] sm:text-[12px] leading-tight"
+                >
+                  {{ metric.labelKey | translate }}
+                </th>
+                <td
+                  class="py-2.5 sm:py-3 text-right font-dm-sans font-semibold text-[#23244E] text-[10.5px] sm:text-[11px] leading-tight tabular-nums whitespace-nowrap"
+                >
+                  {{ metric.valueKey | translate }}
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <div
+      class="inventory-location-board min-w-0 rounded-2xl sm:rounded-[22px] bg-[#FDFDFD] border border-[#EEF1F7]/80 shadow-[0_8px_28px_rgba(35,36,78,0.08)] px-3.5 sm:px-4 py-4 sm:py-5"
+    >
+      <ol
+        role="list"
+        [attr.aria-label]="
+          'INVENTORY_MANAGEMENT_4.INVENTORY_SUBCOMP_2.LOCATION_PATH_ARIA_LABEL' | translate
+        "
+        class="inventory-location-list m-0 p-0 list-none"
+      >
+        @for (node of locationNodes; track node.id) {
+          <li
+            class="inventory-location-node relative flex min-w-0 items-center justify-center"
+            [class.location-top-left]="node.gridPosition === 'top-left'"
+            [class.location-top-center]="node.gridPosition === 'top-center'"
+            [class.location-top-right]="node.gridPosition === 'top-right'"
+            [class.location-bottom-right]="node.gridPosition === 'bottom-right'"
+            [class.location-bottom-center]="node.gridPosition === 'bottom-center'"
+            [class.location-bottom-left]="node.gridPosition === 'bottom-left'"
+          >
+            <span
+              class="inventory-location-pill inline-flex min-h-6 items-center justify-center rounded-md border border-transparent bg-white px-2 py-1 font-dm-sans font-medium text-[#23244E] text-[9.5px] sm:text-[10px] leading-none whitespace-nowrap shadow-[0_2px_10px_rgba(35,36,78,0.08)]"
+              [class.inventory-location-pill-highlight]="node.id === 'shelf-s02'"
+            >
+              {{ node.labelKey | translate }}
+            </span>
+
+            @if (node.connector === 'right') {
+              <span aria-hidden="true" class="inventory-location-connector connector-right">→</span>
+            } @else if (node.connector === 'down') {
+              <span aria-hidden="true" class="inventory-location-connector connector-down">↓</span>
+            } @else if (node.connector === 'left') {
+              <span aria-hidden="true" class="inventory-location-connector connector-left">←</span>
+            }
+          </li>
+        }
+      </ol>
+    </div>
+  </div>
+</section>

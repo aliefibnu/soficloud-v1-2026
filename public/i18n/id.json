@@ -2210,7 +2210,58 @@
     "MAIN_SUBFOOTER": {
       "TITLE": "Visibilitas dan Kontrol Persediaan dalam\nSatu Tampilan Terintegrasi",
       "DESCRIPTION": "SOFICloud menghubungkan proses persediaan dari Receiving hingga Shipment, dengan visibilitas\nlokasi item, posisi stok, beban kerja, dan kendala dalam satu tampilan terintegrasi.",
-      "CTA_LEARN_MORE": "Pelajari Selengkapnya"
+      "CTA_LEARN_MORE": "Pelajari Selengkapnya",
+      "CTA_SR_CONTEXT": "perjalanan persediaan dari receiving hingga shipment"
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "Telusuri perjalanan satu item dari receiving\nsampai shipment",
+      "SUBTITLE": "Setiap movement tetap membawa referensi dokumen, quantity, lokasi asal, lokasi tujuan, dan status terakhir.",
+      "JOURNEY_EYEBROW": "ITEM JOURNEY",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "Tahapan perjalanan item dari receiving hingga shipment",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "PO / Production", "DETAIL": "Source" },
+        "GOODS_RECEIPT": { "TITLE": "Goods Receipt", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "Warehouse", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "Storage", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "Internal Transfer", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "Allocation", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "Picking", "DETAIL": "Pending" },
+        "SHIPMENT_ISSUE": { "TITLE": "Shipment / Issue", "DETAIL": "Next" }
+      },
+      "SUMMARY_ARIA_LABEL": "Ringkasan permintaan, penerimaan, dan pembayaran",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "Purchase Requisition" },
+        "PO_VALUE": { "LABEL": "PO VALUE", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "RECEIVED", "VALUE": "100%" },
+        "PAID": { "LABEL": "PAID", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "Ketahui dengan pasti posisi setiap item",
+      "SUBTITLE": "Struktur lokasi bertingkat membantu tim warehouse memahami posisi barang, quantity, availability, dan storage reference yang tepat.",
+      "HEALTH_EYEBROW": "KESEHATAN PERSEDIAAN",
+      "PERIOD": "September 2026",
+      "ACCURACY": "98,6% AKURASI",
+      "TABLE_CAPTION": "Ringkasan kesehatan persediaan untuk September 2026",
+      "TABLE_COLUMNS": { "METRIC": "Metrik", "VALUE": "Nilai" },
+      "METRICS": {
+        "ITEM": { "LABEL": "Barang", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "Stok Fisik", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "Dialokasikan", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "Tersedia", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "Pergerakan Terakhir", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "Referensi", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "Hierarki lokasi barang: Batam Main, Zona A, Rak R03, Level 02, Kolom 04, Rak S02",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "Zona A",
+        "RACK_R03": "Rak R03",
+        "LEVEL_02": "Level 02",
+        "COLUMN_04": "Kolom 04",
+        "SHELF_S02": "Rak S02"
+      }
     },
     "FOUR_MAIN_STRENGTHS": {
       "TITLE": "Empat kekuatan utama untuk mengendalikan stock dan warehouse",
