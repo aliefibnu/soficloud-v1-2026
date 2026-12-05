@@ -54,7 +54,7 @@ export class InventoryManagement4FurtherControl {
       imageSrc: '/images/landing/features/4/barcode-driven.svg',
       imageWidth: 295,
       imageHeight: 165,
-      illustrationWidth: '49cqi',
+      illustrationWidth: '46cqi',
       offsetX: '0%',
       offsetY: '0%',
     },

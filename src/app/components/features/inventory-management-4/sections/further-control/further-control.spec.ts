@@ -75,10 +75,19 @@ describe('InventoryManagement4FurtherControl', () => {
     const section = compiled.querySelector('section#further-control');
     const cards = Array.from(compiled.querySelectorAll('article.further-control-card'));
     const images = Array.from(compiled.querySelectorAll('img.further-control-card-illustration'));
+    const barcodeCard = compiled.querySelector<HTMLElement>(
+      'article.further-control-card[data-capability="barcode-driven"]',
+    );
 
     expect(section?.getAttribute('aria-labelledby')).toBe('further-control-heading');
     expect(compiled.querySelector('h2')?.textContent).toContain('Deeper Control');
     expect(cards).toHaveLength(10);
+    expect(barcodeCard?.querySelector('h3')?.textContent).toContain(
+      'Barcode-Driven Receiving, Put-Away & Picking',
+    );
+    expect(barcodeCard?.querySelector('p')?.textContent).toContain('Scan items and locations.');
+    expect(barcodeCard?.querySelector('img')?.getAttribute('width')).toBe('295');
+    expect(barcodeCard?.querySelector('img')?.getAttribute('height')).toBe('165');
     expect(images.map((image) => image.getAttribute('src'))).toEqual([
       '/images/landing/features/4/multi-warehouse.svg',
       '/images/landing/features/4/advanced-bin.svg',

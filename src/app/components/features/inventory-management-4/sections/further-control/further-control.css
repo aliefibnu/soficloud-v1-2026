@@ -45,6 +45,22 @@
   }
 }
 
+@container further-control-card (inline-size >= 420px) {
+  .further-control-card[data-capability='barcode-driven'] .further-control-card-copy {
+    inline-size: 78%;
+    padding-inline-end: 0.75rem;
+  }
+
+  .further-control-card[data-capability='barcode-driven'] h3 {
+    max-inline-size: 26ch;
+  }
+
+  .further-control-card[data-capability='barcode-driven'] p {
+    inline-size: 58%;
+    max-inline-size: 28rem;
+  }
+}
+
 @media (max-width: 639px) {
   .further-control-card {
     min-block-size: 15rem;
