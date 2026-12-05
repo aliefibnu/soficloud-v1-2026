@@ -2039,12 +2039,10 @@
           "DESCRIPTION": "Mendeteksi late entry penerimaan barang dan dokumen supplier."
         },
         "CARD_2": {
-          "TITLE": "Receivable & Payable",
-          "DESCRIPTION": "AR/AP Aging, Customer/Supplier Statement, dan Due Date Analysis."
+        "DESCRIPTION": "Membedakan keterlambatan operasional dari keterlambatan administrasi."
         },
         "CARD_3": {
-          "TITLE": "Accounting Reports",
-          "DESCRIPTION": "General Ledger, Trial Balance, Journal Listing, dan Account Movement."
+        "DESCRIPTION": "Memberi data objektif untuk evaluasi disiplin proses dan workload tim."
         }
       }
     },

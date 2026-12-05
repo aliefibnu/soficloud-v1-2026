@@ -42,12 +42,10 @@ const ID_TRANSLATIONS = {
           DESCRIPTION: 'Mendeteksi late entry penerimaan barang dan dokumen supplier.',
         },
         CARD_2: {
-          TITLE: 'Receivable & Payable',
-          DESCRIPTION: 'AR/AP Aging, Customer/Supplier Statement, dan Due Date Analysis.',
+          DESCRIPTION: 'Membedakan keterlambatan operasional dari keterlambatan administrasi.',
         },
         CARD_3: {
-          TITLE: 'Accounting Reports',
-          DESCRIPTION: 'General Ledger, Trial Balance, Journal Listing, dan Account Movement.',
+          DESCRIPTION: 'Memberi data objektif untuk evaluasi disiplin proses dan workload tim.',
         },
       },
     },
@@ -93,12 +91,10 @@ const EN_TRANSLATIONS = {
           DESCRIPTION: 'Detects late entries in goods receipts and supplier documents.',
         },
         CARD_2: {
-          TITLE: 'Receivable & Payable',
-          DESCRIPTION: 'AR/AP Aging, Customer/Supplier Statements, and Due Date Analysis.',
+          DESCRIPTION: 'Distinguishes operational delays from administrative delays.',
         },
         CARD_3: {
-          TITLE: 'Accounting Reports',
-          DESCRIPTION: 'General Ledger, Trial Balance, Journal Listing, and Account Movement.',
+          DESCRIPTION: 'Provides objective data to evaluate process discipline and team workload.',
         },
       },
     },
@@ -224,36 +220,25 @@ describe('ProcurementManagement3 Timeliness', () => {
     });
   });
 
-  it('should render 3 right-hand numbered cards (01–03) with optional heading on card 01 and corner badges', () => {
+  it('should render 3 heading-free right-hand descriptions (01–03) with corner badges', () => {
     const cards = fixture.debugElement.queryAll(By.css('.timeliness-card'));
     expect(cards.length).toBe(3);
 
-    const card1 = cards[0];
-    expect(card1.query(By.css('h3'))).toBeNull();
-    expect(card1.query(By.css('p')).nativeElement.textContent.trim()).toBe(
+    const expectedDescriptions = [
       'Mendeteksi late entry penerimaan barang dan dokumen supplier.',
-    );
-    expect(card1.query(By.css('.timeliness-card-badge')).nativeElement.textContent.trim()).toBe(
-      '01',
-    );
+      'Membedakan keterlambatan operasional dari keterlambatan administrasi.',
+      'Memberi data objektif untuk evaluasi disiplin proses dan workload tim.',
+    ];
 
-    const card2 = cards[1];
-    expect(card2.query(By.css('h3')).nativeElement.textContent.trim()).toBe('Receivable & Payable');
-    expect(card2.query(By.css('p')).nativeElement.textContent.trim()).toBe(
-      'AR/AP Aging, Customer/Supplier Statement, dan Due Date Analysis.',
-    );
-    expect(card2.query(By.css('.timeliness-card-badge')).nativeElement.textContent.trim()).toBe(
-      '02',
-    );
-
-    const card3 = cards[2];
-    expect(card3.query(By.css('h3')).nativeElement.textContent.trim()).toBe('Accounting Reports');
-    expect(card3.query(By.css('p')).nativeElement.textContent.trim()).toBe(
-      'General Ledger, Trial Balance, Journal Listing, dan Account Movement.',
-    );
-    expect(card3.query(By.css('.timeliness-card-badge')).nativeElement.textContent.trim()).toBe(
-      '03',
-    );
+    cards.forEach((card, index) => {
+      expect(card.query(By.css('h3'))).toBeNull();
+      expect(card.query(By.css('p')).nativeElement.textContent.trim()).toBe(
+        expectedDescriptions[index],
+      );
+      expect(card.query(By.css('.timeliness-card-badge')).nativeElement.textContent.trim()).toBe(
+        `0${index + 1}`,
+      );
+    });
   });
 
   it('should widen header/subtitle to 2 lines and apply short-viewport vertical compaction without shrinking heading typography', () => {
@@ -275,6 +260,8 @@ describe('ProcurementManagement3 Timeliness', () => {
       ?.nativeElement as HTMLElement;
     const card = fixture.debugElement.query(By.css('.timeliness-card'))
       ?.nativeElement as HTMLElement;
+    const cardBadge = fixture.debugElement.query(By.css('.timeliness-card-badge'))
+      ?.nativeElement as HTMLElement;
 
     expect(section.classList.contains('py-8')).toBe(true);
     expect(section.classList.contains('sm:py-10')).toBe(true);
@@ -286,14 +273,19 @@ describe('ProcurementManagement3 Timeliness', () => {
     expect(subtitle.classList.contains('max-w-230')).toBe(true);
     expect(subtitle.classList.contains('short:mt-2')).toBe(true);
     expect(grid.classList.contains('short:mt-5')).toBe(true);
-    expect(headerCell.classList.contains('short:py-3.5')).toBe(true);
-    expect(bodyCell.classList.contains('short:py-4')).toBe(true);
-    expect(cardsList.classList.contains('short:gap-3')).toBe(true);
-    expect(card.classList.contains('min-h-31')).toBe(true);
-    expect(card.classList.contains('short:min-h-25')).toBe(true);
-    expect(card.classList.contains('short:pt-3.5')).toBe(true);
-    expect(card.classList.contains('short:pb-4')).toBe(true);
-    expect(card.classList.contains('short:gap-1.5')).toBe(true);
+    expect(headerCell.classList.contains('short:py-3.5')).toBe(false);
+    expect(bodyCell.classList.contains('short:py-4')).toBe(false);
+    expect(grid.classList.contains('lg:max-w-[1124px]')).toBe(true);
+    expect(grid.classList.contains('lg:items-center')).toBe(true);
+    expect(cardsList.classList.contains('h-full')).toBe(false);
+    expect(card.classList.contains('lg:min-h-19')).toBe(true);
+    expect(card.classList.contains('lg:py-2')).toBe(true);
+    expect(card.classList.contains('lg:justify-center')).toBe(true);
+    expect(cardBadge.classList.contains('w-6.5')).toBe(true);
+
+    const cardDescription = fixture.debugElement.query(By.css('.timeliness-card p'))
+      ?.nativeElement as HTMLElement;
+    expect(cardDescription.classList.contains('text-left')).toBe(true);
   });
 
   it('should localize heading, subtitle, and card copy when switching language to en', async () => {
@@ -310,5 +302,17 @@ describe('ProcurementManagement3 Timeliness', () => {
       .query(By.css('[data-card-id="late-entry-detection"] p'))
       .nativeElement.textContent.trim();
     expect(card1Desc).toBe('Detects late entries in goods receipts and supplier documents.');
+
+    const card2Desc = fixture.debugElement
+      .query(By.css('[data-card-id="operational-delay"] p'))
+      .nativeElement.textContent.trim();
+    expect(card2Desc).toBe('Distinguishes operational delays from administrative delays.');
+
+    const card3Desc = fixture.debugElement
+      .query(By.css('[data-card-id="process-discipline"] p'))
+      .nativeElement.textContent.trim();
+    expect(card3Desc).toBe(
+      'Provides objective data to evaluate process discipline and team workload.',
+    );
   });
 });

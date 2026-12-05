@@ -2039,12 +2039,10 @@
           "DESCRIPTION": "Detects late entries in goods receipts and supplier documents."
         },
         "CARD_2": {
-          "TITLE": "Receivable & Payable",
-          "DESCRIPTION": "AR/AP Aging, Customer/Supplier Statements, and Due Date Analysis."
+        "DESCRIPTION": "Distinguishes operational delays from administrative delays."
         },
         "CARD_3": {
-          "TITLE": "Accounting Reports",
-          "DESCRIPTION": "General Ledger, Trial Balance, Journal Listing, and Account Movement."
+        "DESCRIPTION": "Provides objective data to evaluate process discipline and team workload."
         }
       }
     },

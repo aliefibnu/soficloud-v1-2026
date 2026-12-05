@@ -13,7 +13,6 @@ export interface TimelinessDocumentRow {
 export interface TimelinessHighlightCard {
   readonly id: string;
   readonly number: string;
-  readonly titleKey?: string;
   readonly descriptionKey: string;
 }
 
@@ -63,15 +62,13 @@ export class Timeliness {
       descriptionKey: 'PROCUREMENT_MANAGEMENT_3.TIMELINESS.CARDS.CARD_1.DESCRIPTION',
     },
     {
-      id: 'receivable-payable',
+      id: 'operational-delay',
       number: '02',
-      titleKey: 'PROCUREMENT_MANAGEMENT_3.TIMELINESS.CARDS.CARD_2.TITLE',
       descriptionKey: 'PROCUREMENT_MANAGEMENT_3.TIMELINESS.CARDS.CARD_2.DESCRIPTION',
     },
     {
-      id: 'accounting-reports',
+      id: 'process-discipline',
       number: '03',
-      titleKey: 'PROCUREMENT_MANAGEMENT_3.TIMELINESS.CARDS.CARD_3.TITLE',
       descriptionKey: 'PROCUREMENT_MANAGEMENT_3.TIMELINESS.CARDS.CARD_3.DESCRIPTION',
     },
   ];
