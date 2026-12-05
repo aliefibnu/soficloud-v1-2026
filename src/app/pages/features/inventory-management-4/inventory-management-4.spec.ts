@@ -34,10 +34,12 @@ describe('InventoryManagement4', () => {
     expect(compiled.querySelector('app-inventory-management-4-hero')).toBeTruthy();
     expect(compiled.querySelector('app-inventory-management-4-overview')).toBeTruthy();
     expect(compiled.querySelector('app-inventory-management-4-four-main-strengths')).toBeTruthy();
+    expect(compiled.querySelector('app-inventory-management-4-further-control')).toBeTruthy();
     expect(compiled.querySelector('app-inventory-management-4-capabilities')).toBeTruthy();
     expect(compiled.querySelector('app-inventory-management-4-subfooter')).toBeTruthy();
 
     expect(compiled.querySelector('#four-main-strengths-heading')).toBeTruthy();
+    expect(compiled.querySelector('#further-control-heading')).toBeTruthy();
   });
 
   it('should scroll to the top on initialization in the browser when no hash is present', () => {

@@ -1529,11 +1529,26 @@
         "HEADING": "Build selling prices with clearer cost and margin foundations",
         "DESCRIPTION": "Estimates connect directly with BOM and Routing so materials, production processes, and estimated COGS form the pricing basis before a quotation is issued.",
         "STEPS": {
-          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
-          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
-          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
-          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
-          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+          "INQUIRY": {
+            "TITLE": "Inquiry",
+            "SUBTITLE": "Requirement"
+          },
+          "BOM_ROUTING": {
+            "TITLE": "BOM & Routing",
+            "SUBTITLE": "Cost driver"
+          },
+          "ESTIMATED_COGS": {
+            "TITLE": "Estimated COGS",
+            "SUBTITLE": "Cost basis"
+          },
+          "SELLING_PRICE": {
+            "TITLE": "Selling Price",
+            "SUBTITLE": "Margin review"
+          },
+          "QUOTATION": {
+            "TITLE": "Quotation",
+            "SUBTITLE": "Customer offer"
+          }
         }
       },
       "FULFILLMENT": {
@@ -1542,11 +1557,26 @@
         "HEADING": "Customer demand becomes actionable input for inventory and production",
         "DESCRIPTION": "Available Finished Goods can be reserved right away. Shortages flow into SO Unplanned and continue to Production Planning and Manufacturing.",
         "STAGES": {
-          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
-          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
-          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
-          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
-          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+          "SALES_ORDER": {
+            "TITLE": "Sales Order",
+            "SUBTITLE": "Customer demand"
+          },
+          "FG_AVAILABLE": {
+            "TITLE": "FG Availability",
+            "SUBTITLE": "Stock check"
+          },
+          "RESERVE_FG": {
+            "TITLE": "Reserve FG",
+            "SUBTITLE": "Available"
+          },
+          "SO_UNPLANNED": {
+            "TITLE": "SO Unplanned",
+            "SUBTITLE": "Shortage"
+          },
+          "PRODUCTION": {
+            "TITLE": "Production",
+            "SUBTITLE": "Fulfill"
+          }
         }
       },
       "VISIBILITY": {
@@ -1558,9 +1588,18 @@
         "BOARD_ORDER_CODE": "SO-2609-0182",
         "BOARD_BADGE": "67% complete",
         "ROWS": {
-          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
-          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
-          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+          "ORDER": {
+            "LABEL": "Order",
+            "VALUE": "Confirmed"
+          },
+          "FULFILLMENT": {
+            "LABEL": "Fulfillment",
+            "VALUE": "In Production"
+          },
+          "FINANCIAL": {
+            "LABEL": "Financial",
+            "VALUE": "Not Invoiced"
+          }
         }
       }
     },
@@ -1573,19 +1612,71 @@
       "PREV_ARIA": "Previous pipeline stage",
       "NEXT_ARIA": "Next pipeline stage",
       "STAGES": {
-        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
-        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
-        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
-        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
-        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
-        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
-        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
-        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
-        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
-        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
-        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
-        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
-        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+        "STAGE_01": {
+          "NUMBER": "01",
+          "TITLE": "Customer Inquiry",
+          "SUBTITLE": "RFQ"
+        },
+        "STAGE_02": {
+          "NUMBER": "02",
+          "TITLE": "Cost Estimate",
+          "SUBTITLE": "COGS"
+        },
+        "STAGE_03": {
+          "NUMBER": "03",
+          "TITLE": "Quotation",
+          "SUBTITLE": "Offer"
+        },
+        "STAGE_04": {
+          "NUMBER": "04",
+          "TITLE": "Sales Order",
+          "SUBTITLE": "Demand"
+        },
+        "STAGE_05": {
+          "NUMBER": "05",
+          "TITLE": "Credit & Pricing",
+          "SUBTITLE": "Control"
+        },
+        "STAGE_06": {
+          "NUMBER": "06",
+          "TITLE": "FG Reservation",
+          "SUBTITLE": "Fulfill"
+        },
+        "STAGE_07": {
+          "NUMBER": "07",
+          "TITLE": "Production",
+          "SUBTITLE": "Shortage"
+        },
+        "STAGE_08": {
+          "NUMBER": "08",
+          "TITLE": "Logistics",
+          "SUBTITLE": "Container"
+        },
+        "STAGE_09": {
+          "NUMBER": "09",
+          "TITLE": "Packing List",
+          "SUBTITLE": "Shipment"
+        },
+        "STAGE_10": {
+          "NUMBER": "10",
+          "TITLE": "Delivery Order",
+          "SUBTITLE": "Delivery"
+        },
+        "STAGE_11": {
+          "NUMBER": "11",
+          "TITLE": "Sales Invoice",
+          "SUBTITLE": "Billing"
+        },
+        "STAGE_12": {
+          "NUMBER": "12",
+          "TITLE": "Receivable",
+          "SUBTITLE": "AR"
+        },
+        "STAGE_13": {
+          "NUMBER": "13",
+          "TITLE": "Payment",
+          "SUBTITLE": "Collected"
+        }
       }
     },
     "FUNCTIONAL_DEPTH": {
@@ -1644,22 +1735,52 @@
           "HEADING": "Customer demand flows directly into production planning.",
           "DESCRIPTION": "Available stock is reserved. Any shortage becomes an SO Unplanned order for Planning review before continuing to Manufacturing.",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Sales Order"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "FG Reservation"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "SO Unplanned"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         },
         "PACKING_TO_DELIVERY": {
           "HEADING": "Packing becomes the operational layer ahead of Delivery Order.",
           "DESCRIPTION": "Available stock is reserved. Any shortage becomes an SO Unplanned order for Planning review before continuing to Manufacturing.",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Logistics"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "Container"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "Packing List"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         }
       }
@@ -1678,40 +1799,88 @@
           "TAG": "ORDER",
           "TITLE": "Commercial",
           "METRICS": {
-            "M1": { "LABEL": "Order value", "VALUE": "Rp428 Jt" },
-            "M2": { "LABEL": "Price category", "VALUE": "Industrial A" },
-            "M3": { "LABEL": "Est. margin", "VALUE": "24.8%" },
-            "M4": { "LABEL": "Requested date", "VALUE": "18 Sep" }
+            "M1": {
+              "LABEL": "Order value",
+              "VALUE": "Rp428 Jt"
+            },
+            "M2": {
+              "LABEL": "Price category",
+              "VALUE": "Industrial A"
+            },
+            "M3": {
+              "LABEL": "Est. margin",
+              "VALUE": "24.8%"
+            },
+            "M4": {
+              "LABEL": "Requested date",
+              "VALUE": "18 Sep"
+            }
           }
         },
         "FULFILLMENT": {
           "TAG": "FULFILLMENT",
           "TITLE": "Inventory & Production",
           "METRICS": {
-            "M1": { "LABEL": "FG available", "VALUE": "18 unit" },
-            "M2": { "LABEL": "Reserved", "VALUE": "18 unit" },
-            "M3": { "LABEL": "Outstanding", "VALUE": "7 unit" },
-            "M4": { "LABEL": "Production", "VALUE": "In planning" }
+            "M1": {
+              "LABEL": "FG available",
+              "VALUE": "18 unit"
+            },
+            "M2": {
+              "LABEL": "Reserved",
+              "VALUE": "18 unit"
+            },
+            "M3": {
+              "LABEL": "Outstanding",
+              "VALUE": "7 unit"
+            },
+            "M4": {
+              "LABEL": "Production",
+              "VALUE": "In planning"
+            }
           }
         },
         "LOGISTICS": {
           "TAG": "LOGISTICS",
           "TITLE": "Shipment & Delivery",
           "METRICS": {
-            "M1": { "LABEL": "Packing", "VALUE": "Draft" },
-            "M2": { "LABEL": "Container", "VALUE": "1 × 20 FT" },
-            "M3": { "LABEL": "Shipment ref.", "VALUE": "Pending" },
-            "M4": { "LABEL": "Delivery", "VALUE": "Scheduled" }
+            "M1": {
+              "LABEL": "Packing",
+              "VALUE": "Draft"
+            },
+            "M2": {
+              "LABEL": "Container",
+              "VALUE": "1 × 20 FT"
+            },
+            "M3": {
+              "LABEL": "Shipment ref.",
+              "VALUE": "Pending"
+            },
+            "M4": {
+              "LABEL": "Delivery",
+              "VALUE": "Scheduled"
+            }
           }
         },
         "FINANCIAL": {
           "TAG": "FINANCIAL",
           "TITLE": "Billing & Collection",
           "METRICS": {
-            "M1": { "LABEL": "Invoice", "VALUE": "Not issued" },
-            "M2": { "LABEL": "Outstanding AR", "VALUE": "Rp0" },
-            "M3": { "LABEL": "Amount paid", "VALUE": "Prepaid 20%" },
-            "M4": { "LABEL": "Credit exposure", "VALUE": "Within limit" }
+            "M1": {
+              "LABEL": "Invoice",
+              "VALUE": "Not issued"
+            },
+            "M2": {
+              "LABEL": "Outstanding AR",
+              "VALUE": "Rp0"
+            },
+            "M3": {
+              "LABEL": "Amount paid",
+              "VALUE": "Prepaid 20%"
+            },
+            "M4": {
+              "LABEL": "Credit exposure",
+              "VALUE": "Within limit"
+            }
           }
         }
       }
@@ -2112,6 +2281,52 @@
           "SLOW_MOVING_VALUE": "Rp96 Jt",
           "OPEN_ADJUSTMENT": "Open adjustment",
           "OPEN_ADJUSTMENT_VALUE": "100%"
+        }
+      }
+    },
+    "FURTHER_CONTROL": {
+      "TITLE": "Deeper Control for Every Item and Its Movement",
+      "SUBTITLE": "These ten capabilities answer four key questions: stock quantity, physical position, availability, and the transactions that change them.",
+      "CARDS": {
+        "MULTI_WAREHOUSE": {
+          "TITLE": "Multi-Warehouse & Multi-Location Inventory",
+          "DESCRIPTION": "Monitor stock by site, warehouse, and location in one consolidated stock position."
+        },
+        "ADVANCED_BIN": {
+          "TITLE": "Advanced Bin / Rack Location Management",
+          "DESCRIPTION": "Rack, level, column, and shelf/bin structures show each item's position precisely."
+        },
+        "BARCODE_DRIVEN": {
+          "TITLE": "Barcode-Driven Receiving, Put-Away & Picking",
+          "DESCRIPTION": "Scan items and storage locations to reduce errors in item, quantity, and location."
+        },
+        "SERIAL_NUMBER": {
+          "TITLE": "Serial Number Traceability",
+          "DESCRIPTION": "Record serial numbers to trace each unit from receiving through issue."
+        },
+        "AVAILABILITY": {
+          "TITLE": "Inventory Availability & Allocation Control",
+          "DESCRIPTION": "Clearly distinguish On Hand, Available, Reserved, Incoming, and Outstanding stock."
+        },
+        "MINIMUM_STOCK": {
+          "TITLE": "Minimum Stock & Replenishment Planning",
+          "DESCRIPTION": "Minimum stock highlights replenishment needs for follow-up by Procurement."
+        },
+        "STOCK_TRANSFER": {
+          "TITLE": "Stock Transfer & Internal Movement Control",
+          "DESCRIPTION": "Transfers between warehouses and storage locations have a clear document trail."
+        },
+        "CYCLE_COUNT": {
+          "TITLE": "Cycle Count, Stock Opname & Adjustment",
+          "DESCRIPTION": "Physical counts, variances, and adjustments preserve stock accuracy and correction history."
+        },
+        "INVENTORY_AGING": {
+          "TITLE": "Inventory Aging, Movement & Stock Analysis",
+          "DESCRIPTION": "Identify fast-, slow-, and non-moving stock, excess inventory, and actions to take."
+        },
+        "END_TO_END": {
+          "TITLE": "End-to-End Tracking & Warehouse Dashboard",
+          "DESCRIPTION": "Connect receiving, storage, transfer, allocation, picking, and shipment in one view."
         }
       }
     }
