@@ -182,6 +182,19 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
+  it('should include and lazy load the fitur/manajemen-persediaan route', async () => {
+    const inventoryManagementRoute = routes.find(
+      (r: Route) => r.path === 'fitur/manajemen-persediaan',
+    );
+    expect(inventoryManagementRoute).toBeDefined();
+    expect(inventoryManagementRoute?.loadComponent).toBeDefined();
+
+    const loadedComponent = await (
+      inventoryManagementRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
+
   it('should include the fitur/manajemen-pengadaan/lanjutan route', () => {
     const procurementSubpageRoute = routes.find(
       (r: Route) => r.path === 'fitur/manajemen-pengadaan/lanjutan',

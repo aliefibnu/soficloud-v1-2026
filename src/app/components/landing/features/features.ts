@@ -222,6 +222,7 @@
         id: 4,
         titleKey: 'FEATURES.CARDS.INVENTORY.TITLE',
         descKey: 'FEATURES.CARDS.INVENTORY.DESC',
+        route: '/fitur/manajemen-persediaan',
         topBg: 'linear-gradient(166.99deg, #DEFCFC -7.22%, #1EEBEB 140.68%)',
         domeBg: '#C2FAFA',
         layers: [
