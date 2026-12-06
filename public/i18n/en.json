@@ -2213,6 +2213,10 @@
       "CTA_LEARN_MORE": "Learn More",
       "CTA_SR_CONTEXT": "the inventory journey from receiving to shipment"
     },
+    "SUBPAGE_4_SUBFOOTER": {
+      "TITLE": "See stock on hand, available, allocated,\nand its physical location in one system.",
+      "DESCRIPTION": "Discuss multi-warehouse, storage locations, barcode operations, allocation, transfers, stock counts,\nreplenishment, and movement tracking with the SOFICloud team."
+    },
     "INVENTORY_SUBCOMP_1": {
       "TITLE": "Trace one item's journey from receiving\nthrough shipment",
       "SUBTITLE": "Every movement carries its document reference, quantity, source location, destination location, and latest status.",
@@ -2261,6 +2265,70 @@
         "LEVEL_02": "Level 02",
         "COLUMN_04": "Column 04",
         "SHELF_S02": "Shelf S02"
+      }
+    },
+    "INVENTORY_SUBCOMP_3": {
+      "TITLE": "Stock position, workload, and exceptions in\none management view",
+      "SUBTITLE": "Management can review accuracy, incoming activity, pending picking, open transfers, and replenishment needs at a glance.",
+      "DASHBOARD_EYEBROW": "INVENTORY DASHBOARD",
+      "DASHBOARD_TITLE": "All Warehouse – July 2026",
+      "UPDATED_AT": "Update 08.30",
+      "KPIS_ARIA_LABEL": "Consolidated warehouse stock position and accuracy summary",
+      "KPIS": {
+        "TOTAL_STOCK_UNITS": {
+          "LABEL": "TOTAL STOCK UNITS",
+          "VALUE": "12,480",
+          "CAPTION": "Consolidated"
+        },
+        "ALLOCATED": {
+          "LABEL": "ALLOCATED",
+          "VALUE": "1,240",
+          "CAPTION": "Reserved demand"
+        },
+        "INCOMING": {
+          "LABEL": "INCOMING",
+          "VALUE": "860",
+          "CAPTION": "Open inbound"
+        },
+        "BELOW_MIN_STOCK": {
+          "LABEL": "BELOW MIN STOCK",
+          "VALUE": "320",
+          "CAPTION": "Action required"
+        },
+        "STOCK_ACCURACY": {
+          "LABEL": "STOCK ACCURACY",
+          "VALUE": "98.6%",
+          "CAPTION": "Latest count"
+        }
+      },
+      "WORKLOAD": {
+        "EYEBROW": "WAREHOUSE ACTIVITY",
+        "TITLE": "Current workload",
+        "LIST_ARIA_LABEL": "Current warehouse activity workload",
+        "ITEMS": {
+          "PENDING_RECEIVING": "Pending Receiving",
+          "PENDING_PICKING": "Pending Picking",
+          "OPEN_TRANSFER": "Open Transfer"
+        }
+      },
+      "EXCEPTIONS": {
+        "EYEBROW": "ATTENTION REQUIRED",
+        "TITLE": "Inventory exception",
+        "LIST_ARIA_LABEL": "Inventory exceptions requiring attention",
+        "ITEMS": {
+          "BELOW_MIN_STOCK": {
+            "TITLE": "320 items below minimum stock",
+            "ACTION": "Review replenishment"
+          },
+          "OPEN_ADJUSTMENT": {
+            "TITLE": "9 adjustment document open",
+            "ACTION": "Complete approval"
+          },
+          "SLOW_MOVING_ITEMS": {
+            "TITLE": "184 slow-moving items",
+            "ACTION": "Review analysis"
+          }
+        }
       }
     },
     "FOUR_MAIN_STRENGTHS": {

@@ -1,3 +1,4 @@
+import { NgOptimizedImage } from '@angular/common';
 import { Component } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 
@@ -16,7 +17,7 @@ interface InventoryLocationNode {
 }
 
 @Component({
-  imports: [TranslatePipe],
+  imports: [NgOptimizedImage, TranslatePipe],
   selector: 'app-inventory-subcomp-2',
   templateUrl: './inventory-subcomp-2.html',
   styleUrl: './inventory-subcomp-2.css',

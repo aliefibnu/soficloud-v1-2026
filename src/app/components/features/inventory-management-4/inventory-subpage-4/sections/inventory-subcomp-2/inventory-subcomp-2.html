@@ -2,7 +2,7 @@
   id="inventory-location-health"
   tabindex="-1"
   aria-labelledby="inventory-subcomp-2-heading"
-  class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-0 pb-8 sm:pb-9 lg:pb-10 focus:outline-none"
+  class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-section short:py-8 scroll-mt-14 sm:scroll-mt-16 lg:scroll-mt-14 focus:outline-none"
 >
   <header class="text-center max-w-4xl mx-auto">
     <h2
@@ -113,12 +113,25 @@
               {{ node.labelKey | translate }}
             </span>
 
-            @if (node.connector === 'right') {
-              <span aria-hidden="true" class="inventory-location-connector connector-right">→</span>
-            } @else if (node.connector === 'down') {
-              <span aria-hidden="true" class="inventory-location-connector connector-down">↓</span>
-            } @else if (node.connector === 'left') {
-              <span aria-hidden="true" class="inventory-location-connector connector-left">←</span>
+            @if (node.connector) {
+              <span
+                aria-hidden="true"
+                class="inventory-location-connector"
+                [class.connector-right]="node.connector === 'right'"
+                [class.connector-down]="node.connector === 'down'"
+                [class.connector-left]="node.connector === 'left'"
+              >
+                <img
+                  ngSrc="/images/landing/features/1/arrow.svg"
+                  width="25"
+                  height="20"
+                  alt=""
+                  aria-hidden="true"
+                  draggable="false"
+                  loading="lazy"
+                  class="inventory-location-arrow block w-3.5 h-2.5 object-contain select-none pointer-events-none"
+                />
+              </span>
             }
           </li>
         }

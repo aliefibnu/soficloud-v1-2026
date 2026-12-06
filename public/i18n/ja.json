@@ -2222,6 +2222,10 @@
       "CTA_LEARN_MORE": "詳しく見る",
       "CTA_SR_CONTEXT": "入庫から出荷までの在庫の流れ"
     },
+    "SUBPAGE_4_SUBFOOTER": {
+      "TITLE": "手持ち在庫、引当可能数、引当済み数量、\nそして実際の保管場所をひとつのシステムで確認。",
+      "DESCRIPTION": "マルチ倉庫、保管ロケーション、バーコード運用、引当、倉庫間移動、棚卸、\n補充、移動追跡について SOFICloud チームにご相談ください。"
+    },
     "INVENTORY_SUBCOMP_1": {
       "TITLE": "入庫から出荷まで、\nひとつの商品を追跡",
       "SUBTITLE": "移動ごとに伝票番号、数量、移動元・移動先の場所、最新状況を確認できます。",
@@ -2270,6 +2274,70 @@
         "LEVEL_02": "レベル02",
         "COLUMN_04": "列04",
         "SHELF_S02": "棚S02"
+      }
+    },
+    "INVENTORY_SUBCOMP_3": {
+      "TITLE": "在庫状況、作業負荷、例外を\nひとつの管理ビューで把握",
+      "SUBTITLE": "管理者は在庫精度、入荷予定、ピッキング待ち、未完了の倉庫間移動、補充ニーズをひと目で確認できます。",
+      "DASHBOARD_EYEBROW": "在庫ダッシュボード",
+      "DASHBOARD_TITLE": "全倉庫 – 2026年7月",
+      "UPDATED_AT": "更新 08:30",
+      "KPIS_ARIA_LABEL": "全倉庫の在庫状況と精度の概要",
+      "KPIS": {
+        "TOTAL_STOCK_UNITS": {
+          "LABEL": "総在庫数",
+          "VALUE": "12,480",
+          "CAPTION": "統合合計"
+        },
+        "ALLOCATED": {
+          "LABEL": "引当済み",
+          "VALUE": "1,240",
+          "CAPTION": "予約需要"
+        },
+        "INCOMING": {
+          "LABEL": "入荷予定",
+          "VALUE": "860",
+          "CAPTION": "未入庫"
+        },
+        "BELOW_MIN_STOCK": {
+          "LABEL": "最小在庫未満",
+          "VALUE": "320",
+          "CAPTION": "対応が必要"
+        },
+        "STOCK_ACCURACY": {
+          "LABEL": "在庫精度",
+          "VALUE": "98.6%",
+          "CAPTION": "最新棚卸"
+        }
+      },
+      "WORKLOAD": {
+        "EYEBROW": "倉庫アクティビティ",
+        "TITLE": "現在の作業負荷",
+        "LIST_ARIA_LABEL": "現在の倉庫作業負荷",
+        "ITEMS": {
+          "PENDING_RECEIVING": "入荷待ち",
+          "PENDING_PICKING": "ピッキング待ち",
+          "OPEN_TRANSFER": "移動処理中"
+        }
+      },
+      "EXCEPTIONS": {
+        "EYEBROW": "要確認事項",
+        "TITLE": "在庫例外",
+        "LIST_ARIA_LABEL": "対応が必要な在庫例外一覧",
+        "ITEMS": {
+          "BELOW_MIN_STOCK": {
+            "TITLE": "最小在庫を下回る品目 320件",
+            "ACTION": "補充を確認"
+          },
+          "OPEN_ADJUSTMENT": {
+            "TITLE": "未承認の在庫調整伝票 9件",
+            "ACTION": "承認を完了"
+          },
+          "SLOW_MOVING_ITEMS": {
+            "TITLE": "滞留在庫品目 184件",
+            "ACTION": "分析を確認"
+          }
+        }
       }
     },
     "FOUR_MAIN_STRENGTHS": {

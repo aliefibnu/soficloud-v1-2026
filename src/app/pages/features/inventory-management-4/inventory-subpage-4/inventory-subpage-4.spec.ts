@@ -30,11 +30,12 @@ describe('InventorySubpage4', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render the three inventory subcomponents in order', () => {
+  it('should render the three inventory subcomponents and subfooter in order', () => {
     const selectors = [
       'app-inventory-subcomp-1',
       'app-inventory-subcomp-2',
       'app-inventory-subcomp-3',
+      'app-inventory-subpage-4-subfooter',
     ];
 
     for (const selector of selectors) {
@@ -44,7 +45,7 @@ describe('InventorySubpage4', () => {
     const children = Array.from(
       (fixture.nativeElement as HTMLElement).firstElementChild?.children ?? [],
     ).map((element) => element.tagName.toLowerCase());
-    expect(children).toEqual(['div', 'app-inventory-subcomp-3']);
+    expect(children).toEqual(['div', 'app-inventory-subcomp-3', 'app-inventory-subpage-4-subfooter']);
 
     const gradientBand = fixture.debugElement.query(By.css('[data-gradient-band]'));
     expect(gradientBand.nativeElement.classList.contains('inventory-gradient-band')).toBe(true);
@@ -53,11 +54,44 @@ describe('InventorySubpage4', () => {
     );
     expect(bandChildren).toEqual(['app-inventory-subcomp-1', 'app-inventory-subcomp-2']);
     expect(fixture.debugElement.query(By.css('#inventory-location-health'))).toBeTruthy();
+    expect(fixture.debugElement.query(By.css('#subfooter'))).toBeTruthy();
   });
 
   it('should scroll to the top on initialization when no hash is present', () => {
     scrollToSpy.mockClear();
     component.ngOnInit();
     expect(scrollToSpy).toHaveBeenCalledWith(0, 0);
+  });
+
+  it('should apply consistent --section-padding vertical rhythm classes across all four sections', () => {
+    const expectedSpacing: ReadonlyArray<{
+      selector: string;
+      classes: readonly string[];
+    }> = [
+      {
+        selector: 'section#inventory-item-journey',
+        classes: ['pt-16', 'md:pt-20', 'lg:pt-24', 'short:pt-16', 'pb-section', 'short:pb-8'],
+      },
+      {
+        selector: 'section#inventory-location-health',
+        classes: ['py-section', 'short:py-8'],
+      },
+      {
+        selector: 'section#inventory-management-view',
+        classes: ['py-section', 'short:py-8'],
+      },
+      {
+        selector: 'section#subfooter',
+        classes: ['pt-section', 'short:pt-8', 'pb-16', 'md:pb-20', 'lg:pb-24', 'short:pb-16'],
+      },
+    ];
+
+    for (const { selector, classes } of expectedSpacing) {
+      const sectionEl = fixture.debugElement.query(By.css(selector))?.nativeElement as HTMLElement;
+      expect(sectionEl).toBeTruthy();
+      for (const cls of classes) {
+        expect(sectionEl.classList.contains(cls)).toBe(true);
+      }
+    }
   });
 });

@@ -131,9 +131,28 @@ describe('InventorySubcomp2', () => {
       'column-04',
       'shelf-s02',
     ]);
-    expect(
+    const connectors = Array.from(
       fixture.nativeElement.querySelectorAll('.inventory-location-connector[aria-hidden="true"]'),
-    ).toHaveLength(5);
+    ) as HTMLElement[];
+    expect(connectors).toHaveLength(5);
+    expect(
+      connectors.map((connector) =>
+        connector.classList.contains('connector-right')
+          ? 'right'
+          : connector.classList.contains('connector-down')
+            ? 'down'
+            : 'left',
+      ),
+    ).toEqual(['right', 'right', 'down', 'left', 'left']);
+
+    const connectorArrows = Array.from(
+      fixture.nativeElement.querySelectorAll('.inventory-location-connector img'),
+    ) as HTMLImageElement[];
+    expect(connectorArrows).toHaveLength(5);
+    for (const arrow of connectorArrows) {
+      expect(arrow.getAttribute('src')).toBe('/images/landing/features/1/arrow.svg');
+      expect(arrow.getAttribute('alt')).toBe('');
+    }
     expect(fixture.nativeElement.textContent).toContain('Rak S02');
   });
 

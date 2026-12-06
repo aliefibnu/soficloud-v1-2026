@@ -2217,6 +2217,10 @@
       "CTA_LEARN_MORE": "자세히 알아보기",
       "CTA_SR_CONTEXT": "입고부터 출하까지의 재고 여정"
     },
+    "SUBPAGE_4_SUBFOOTER": {
+      "TITLE": "보유 재고, 가용 재고, 할당 재고와\n실제 보관 위치를 하나의 시스템에서 확인하세요.",
+      "DESCRIPTION": "다중 창고, 보관 위치, 바코드 운영, 할당, 이동, 재고 실사,\n보충 및 이동 추적을 SOFICloud 팀과 함께 논의해 보세요."
+    },
     "INVENTORY_SUBCOMP_1": {
       "TITLE": "입고부터 출하까지\n개별 품목의 이동을 추적하세요",
       "SUBTITLE": "각 이동의 문서 참조, 수량, 출발 위치, 도착 위치와 최신 상태를 확인할 수 있습니다.",
@@ -2265,6 +2269,70 @@
         "LEVEL_02": "Level 02",
         "COLUMN_04": "Column 04",
         "SHELF_S02": "Shelf S02"
+      }
+    },
+    "INVENTORY_SUBCOMP_3": {
+      "TITLE": "재고 현황, 작업량, 예외 사항을\n하나의 관리 뷰에서 확인하세요",
+      "SUBTITLE": "관리자는 재고 정확도, 입고 예정 활동, 피킹 대기, 미완료 이동 및 보충 필요량을 한눈에 파악할 수 있습니다.",
+      "DASHBOARD_EYEBROW": "재고 대시보드",
+      "DASHBOARD_TITLE": "전체 창고 – 2026년 7월",
+      "UPDATED_AT": "업데이트 08:30",
+      "KPIS_ARIA_LABEL": "전체 창고 재고 현황 및 정확도 요약",
+      "KPIS": {
+        "TOTAL_STOCK_UNITS": {
+          "LABEL": "총 재고 수량",
+          "VALUE": "12,480",
+          "CAPTION": "통합 기준"
+        },
+        "ALLOCATED": {
+          "LABEL": "할당됨",
+          "VALUE": "1,240",
+          "CAPTION": "예약 수요"
+        },
+        "INCOMING": {
+          "LABEL": "입고 예정",
+          "VALUE": "860",
+          "CAPTION": "미입고 물량"
+        },
+        "BELOW_MIN_STOCK": {
+          "LABEL": "최소 재고 미만",
+          "VALUE": "320",
+          "CAPTION": "조치 필요"
+        },
+        "STOCK_ACCURACY": {
+          "LABEL": "재고 정확도",
+          "VALUE": "98.6%",
+          "CAPTION": "최근 실사"
+        }
+      },
+      "WORKLOAD": {
+        "EYEBROW": "창고 활동",
+        "TITLE": "현재 작업량",
+        "LIST_ARIA_LABEL": "현재 창고 작업량 목록",
+        "ITEMS": {
+          "PENDING_RECEIVING": "입고 대기",
+          "PENDING_PICKING": "피킹 대기",
+          "OPEN_TRANSFER": "진행 중인 이동"
+        }
+      },
+      "EXCEPTIONS": {
+        "EYEBROW": "확인 필요",
+        "TITLE": "재고 예외 사항",
+        "LIST_ARIA_LABEL": "확인이 필요한 재고 예외 목록",
+        "ITEMS": {
+          "BELOW_MIN_STOCK": {
+            "TITLE": "최소 재고 미만 품목 320건",
+            "ACTION": "보충 검토"
+          },
+          "OPEN_ADJUSTMENT": {
+            "TITLE": "미승인 재고 조정 문서 9건",
+            "ACTION": "승인 완료"
+          },
+          "SLOW_MOVING_ITEMS": {
+            "TITLE": "저회전 품목 184건",
+            "ACTION": "분석 검토"
+          }
+        }
       }
     },
     "FOUR_MAIN_STRENGTHS": {

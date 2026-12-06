@@ -2218,6 +2218,10 @@
       "CTA_LEARN_MORE": "了解更多",
       "CTA_SR_CONTEXT": "从收货到发货的库存流程"
     },
+    "SUBPAGE_4_SUBFOOTER": {
+      "TITLE": "在一个系统中查看现有库存、可用库存、\n已分配数量及其实际物理位置。",
+      "DESCRIPTION": "与 SOFICloud 团队交流多仓库管理、库位管理、条码作业、库存分配、调拨、\n盘点、补货与流转追踪。"
+    },
     "INVENTORY_SUBCOMP_1": {
       "TITLE": "追踪单个商品从收货\n到发货的全过程",
       "SUBTITLE": "每次移动都会保留单据参考、数量、来源位置、目标位置和最新状态。",
@@ -2266,6 +2270,70 @@
         "LEVEL_02": "02层",
         "COLUMN_04": "04列",
         "SHELF_S02": "S02货架"
+      }
+    },
+    "INVENTORY_SUBCOMP_3": {
+      "TITLE": "在一个管理视图中掌握库存状态、\n作业负荷与异常情况",
+      "SUBTITLE": "管理层可简洁查看库存准确率、入库动态、待拣货任务、未完成调拨及补货需求。",
+      "DASHBOARD_EYEBROW": "库存仪表板",
+      "DASHBOARD_TITLE": "全部仓库 – 2026年7月",
+      "UPDATED_AT": "更新 08:30",
+      "KPIS_ARIA_LABEL": "全部仓库库存状态与准确率汇总",
+      "KPIS": {
+        "TOTAL_STOCK_UNITS": {
+          "LABEL": "库存总件数",
+          "VALUE": "12,480",
+          "CAPTION": "合并汇总"
+        },
+        "ALLOCATED": {
+          "LABEL": "已分配",
+          "VALUE": "1,240",
+          "CAPTION": "预留需求"
+        },
+        "INCOMING": {
+          "LABEL": "预计入库",
+          "VALUE": "860",
+          "CAPTION": "未完成入库"
+        },
+        "BELOW_MIN_STOCK": {
+          "LABEL": "低于最低库存",
+          "VALUE": "320",
+          "CAPTION": "需要处理"
+        },
+        "STOCK_ACCURACY": {
+          "LABEL": "库存准确率",
+          "VALUE": "98.6%",
+          "CAPTION": "最新盘点"
+        }
+      },
+      "WORKLOAD": {
+        "EYEBROW": "仓库作业",
+        "TITLE": "当前作业负荷",
+        "LIST_ARIA_LABEL": "当前仓库作业负荷列表",
+        "ITEMS": {
+          "PENDING_RECEIVING": "待收货",
+          "PENDING_PICKING": "待拣货",
+          "OPEN_TRANSFER": "未完成调拨"
+        }
+      },
+      "EXCEPTIONS": {
+        "EYEBROW": "需要关注",
+        "TITLE": "库存异常",
+        "LIST_ARIA_LABEL": "需要关注的库存异常列表",
+        "ITEMS": {
+          "BELOW_MIN_STOCK": {
+            "TITLE": "320 项商品低于最低库存",
+            "ACTION": "查看补货"
+          },
+          "OPEN_ADJUSTMENT": {
+            "TITLE": "9 份库存调整单待处理",
+            "ACTION": "完成审批"
+          },
+          "SLOW_MOVING_ITEMS": {
+            "TITLE": "184 项滞销商品",
+            "ACTION": "查看分析"
+          }
+        }
       }
     },
     "FOUR_MAIN_STRENGTHS": {
