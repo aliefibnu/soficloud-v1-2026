@@ -2459,5 +2459,403 @@
         }
       }
     }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "从产品结构",
+      "TITLE_LINE_2": "到实际成本",
+      "TITLE_LINE_3": "全面掌控",
+      "TITLE_LINE_4": "生产制造",
+      "DESCRIPTION": "在一个集成系统中管理从物料计划、设备产能到生产品质与成本的全流程生产业务，让各部门均可实时监控并追溯生产数据。",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "制造与生产管控",
+      "ILLUSTRATION_ALT": "SOFICloud 工业机械臂、带生产货箱的传送带与制造齿轮插图"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "生产数据直接传导\n并影响财务报表",
+      "SUBTITLE": "需求、物料、生产活动、库存价值和成本通过跨部门业务流转保持实时联动。",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "销售",
+          "DESCRIPTION": "需求与履约交付需求"
+        },
+        "PROCUREMENT": {
+          "TITLE": "采购",
+          "DESCRIPTION": "物料短缺与采购执行"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "库存与仓储",
+          "DESCRIPTION": "领料、退料、在制品与产成品"
+        },
+        "QUALITY": {
+          "TITLE": "质量",
+          "DESCRIPTION": "检验结果、损耗与批次"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "财务管理",
+          "DESCRIPTION": "凭证、估值、主营成本与盈利分析"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "精细至每个环节的",
+      "TITLE_LINE_2": "生产制造管控",
+      "SUBTITLE": "十二项核心能力，全面支撑生产计划（PPIC）、车间生产、仓储、质量与成本会计工作。",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM 与\n工艺路线管理",
+          "DESCRIPTION": "定义物料结构、工序阶段、工作中心、机台设备、标准工时与标准成本。"
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "版本与\n替代料管理",
+          "DESCRIPTION": "统一管理 BOM 版本、生效日期、单位换算以及替代物料方案。"
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "未排产订单与\n计划向导",
+          "DESCRIPTION": "归集未排产销售需求，并将其一键转化为生产计划与制造工单（MO）。"
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "机台产能与\n日排程",
+          "DESCRIPTION": "灵活配置产能、工作日历、班次、设备、每日产量及交货期限。"
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "即时齐套与\n物料可用性",
+          "DESCRIPTION": "结合可用量、已预留、在途量、缺料与替代料信息实时核查 BOM 需求。"
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "物料预留与\n采购联动",
+          "DESCRIPTION": "按制造工单锁定所需物料，并将缺料需求直接转入采购流程。"
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "制造工单\n全流程控制",
+          "DESCRIPTION": "实时监控生产工单、工艺路线、进度、计划与实际对比及完工状态。"
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "车间实绩与\n在制品（WIP）追踪",
+          "DESCRIPTION": "记录领料与退料、工时、产出以及工序间的在制品流转。"
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "质量与\n生产损耗管控",
+          "DESCRIPTION": "全面追踪生产过程中的良品产出、不良品（NG）、返工、报废与损耗。"
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "批次与\n生产追溯",
+          "DESCRIPTION": "贯通追踪原材料、在制品、产成品与生产批次之间的关联关系。"
+        },
+        "STANDARD_COST": {
+          "TITLE": "标准成本与\n自动凭证",
+          "DESCRIPTION": "将料、工、费归集至在制品及产成品，并自动生成对应会计凭证。"
+        },
+        "ACTUAL_COST": {
+          "TITLE": "实际成本与\n差异分析",
+          "DESCRIPTION": "对比实际成本与标准成本，评估成本差异、主营成本（COGS）与盈利能力。"
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "从生产计划到盈利分析的\n全流程集成与管控",
+      "DESCRIPTION": "SOFICloud 将生产计划、品质管理与成本控制融为一体，\n助力企业实时监控产出成果与整体盈利水平。",
+      "CTA_LEARN_MORE": "了解更多"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "每个职能皆有掌控\n全体团队共享基准",
+      "SUBTITLE": "从生产基础数据到成本评估，选择您想深入了解的模块领域",
+      "TABS_ARIA_LABEL": "制造管控领域",
+      "PLACEHOLDER_NOTE": "该领域的详细内容正在准备中。",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "构建一致可靠的生产基础数据"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "将销售需求转化为可执行生产计划"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "掌握齐套状态，及时跟进缺料项"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "实时监控车间现场真实执行情况"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "管控良品产出、损耗与产品追溯链"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "追溯生产成本直至利润影响分析"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "构建一致可靠的生产基础数据",
+        "DESCRIPTION": "BOM 与工艺路线作为物料需求、作业顺序、标准工时与成本核算的统一依据。\n产品结构变更可通过版本号与生效日期全程追溯。",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "产品结构示例",
+        "FG_TITLE": "实木餐桌 – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "实木桌板",
+            "TYPE": "原材料"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "实木桌腿",
+            "TYPE": "原材料"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "涂料与包装",
+            "TYPE": "工艺物料"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "组装 (Assembly)",
+          "PAINTING": "涂装 (Painting)",
+          "PACKAGING": "包装 (Packaging)"
+        },
+        "FOOTNOTE": "BOM + 工艺路线 + 工作中心 + 标准工时构成计划排产与成本核算的基础",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "结构与工艺",
+            "DESCRIPTION": "规划原材料（RM）、在制品（WIP）、半成品（SFG）与产成品（FG），并定义工艺路线、工作中心、机台与标准工时。"
+          },
+          "VERSION_UOM": {
+            "TITLE": "版本与单位",
+            "DESCRIPTION": "管理版本迭代、生效日期及件、千克、米、卷、包、箱等单位换算，确保需求与领用依据准确一致。"
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "替代料与成本",
+            "DESCRIPTION": "设定替代物料方案及基础成本参数，为生产计划与标准成本核算提供支撑。"
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "将销售需求转化为可执行生产计划",
+        "DESCRIPTION": "PPIC 审阅尚未排程的需求，并将其分解为按机台与班次执行的生产任务。\n结合产能、工作日历与交期，帮助团队制定切实可行的排产计划。",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "排程示意 / 班次 1",
+        "MACHINE_HEADER": "机台 / MO",
+        "DAYS": {
+          "MON": "周一",
+          "TUE": "周二",
+          "WED": "周三",
+          "THU": "周四",
+          "FRI": "周五"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "生产",
+            "SR_RANGE": "周一至周二"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "生产",
+            "SR_RANGE": "周二至周三"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "计划",
+            "SR_RANGE": "周四至周五"
+          }
+        },
+        "FOOTNOTE": "MO-01 与 MO-02：物料已齐套。MO-03：在途来料，下达前待收货与检验",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "需求与向导",
+            "DESCRIPTION": "SO Unplanned 汇总未入排程的需求，按 Review Demand、Planning Setup、Daily Planning 及 Confirm & Create MO 流程推进。"
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "产能与排程",
+            "DESCRIPTION": "配置工作日历、班次、工时、机台与计划数量，通过多 MO 甘特图直观查看负荷及潜在产能冲突。"
+          },
+          "RELEASE_MO": {
+            "TITLE": "下达 MO",
+            "DESCRIPTION": "在下达制造工单前复核齐套与产能状况，清晰区分草稿计划与已具备执行条件的生产任务。"
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "掌握齐套状态，及时跟进缺料项。",
+        "DESCRIPTION": "围绕生产需求评估物料齐套状况。在正式投产前，需要将仓库现存、其他工单预留及\n在途来料放在同一视图下综合核验。",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "齐套示意 / 单项物料",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "需求量",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "在库量",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "已预留",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "可用量",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "在途量",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "当前缺料",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg。待 25 kg 在途物料收货并具备投用条件后，剩余 15 kg 缺口将流转至采购部门跟进。",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "基于 BOM 的\n物料需求",
+            "DESCRIPTION": "无需先创建 Sales Order，即可自动计算所需数量并执行即时物料可用性检查。"
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "清晰的\n可用状态",
+            "DESCRIPTION": "明确区分在库、已预留、可用、在途、缺料及齐套日期；在途物料尚未构成可直接领用的库存。"
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "预留与\n采购衔接",
+            "DESCRIPTION": "按 MO 预留物料并评估合适的替代料方案，将缺料需求直接流转至 Purchase Requisition 与 Purchase Order。"
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "实时监控车间现场真实执行情况",
+        "DESCRIPTION": "Manufacturing Order 将作业计划落地至生产车间。分工序记录将\n物料消耗、工时、产出以及在制品位置一直贯通到成品完工。",
+        "BANNER_TITLE": "实时监控车间现场\n真实执行情况",
+        "PROGRESS_EYEBROW": "排程示意 / 班次 1",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "对比计划与实际执行并复核 MO 状态。Production complete 与发货及开票分离管理，使每项状态清晰可读。",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "实际物料",
+            "DESCRIPTION": "按实际执行情况记录发料（issue）与退料（return），物料消耗可追溯至生产需求及库存事务。"
+          },
+          "ROUTING_WIP": {
+            "TITLE": "工艺路线与 WIP",
+            "DESCRIPTION": "按工作中心、机台与班次跟踪作业活动，实时监控工序间 WIP 流转、实际产出以及实际工时。"
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "进度与\n完工状态",
+            "DESCRIPTION": "对比计划与实际执行并复核 MO 状态。Production complete 与发货及开票分离管理，使每项状态清晰可读。"
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "管控良品产出、损耗与产品追溯链",
+        "DESCRIPTION": "质量检验直接融入生产记录之中。检验结果与批次履历帮助团队\n完整追溯所用物料、经过的工序以及最终成品产出。",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "检验结果示例 / 100 单位",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "良品（Good output）",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "不良品（NG）",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → 返工（Rework）",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → 报废（Scrap）",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01 与 MO-02：物料已齐套。MO-03：在途来料，下达前待收货与检验",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "产出与损耗",
+            "DESCRIPTION": "持续跟踪 good output、NG、rework、scrap 与 production loss，并按机台、班次或 Manufacturing Order 复盘产出表现。"
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "质量检验节点",
+            "DESCRIPTION": "在关键工序节点记录检验结果，清晰区分合格品与需后续处理的工单任务。"
+          },
+          "LOT_BATCH": {
+            "TITLE": "批次与追溯",
+            "DESCRIPTION": "全面串联原材料批次、WIP 与成品之间的关系，在发生质量异常时快速定位并追溯源头。"
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "追溯生产成本直至利润影响分析",
+        "DESCRIPTION": "生产成本从标准成本逐步流转至实际核算。材料、直接人工与制造费用\n沿工艺路线逐级归集，最终形成 WIP 与产成品价值。",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "成本核算示例 / 单件产品",
+        "COLUMNS": {
+          "COMPONENT": "成本构成",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "合计 (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "不利差异（Unfavourable variance）",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "实际毛利",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "对比计划与实际执行并复核 MO 状态。Production complete 与发货及开票分离管理，使每项状态清晰可读。",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "标准成本与\n成本卷算",
+            "DESCRIPTION": "设定标准原材料、直接人工及制造费用。当前工序成本直接叠加至上道工序价值之上，无需重复重算累计总值。"
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "实际归集与凭证",
+            "DESCRIPTION": "实际材料成本联动库存事务，人工与制造费用来自实绩记录或成本分摊，并由生产业务自动生成会计分录。"
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "成本差异与\n盈利分析",
+            "DESCRIPTION": "在相同产出口径下对比标准与实际成本，通过期末对账清晰解释成本差异及其对主营业务成本和产品利润的影响。"
+          }
+        }
+      }
+    }
   }
 }

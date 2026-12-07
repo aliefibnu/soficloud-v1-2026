@@ -2454,5 +2454,403 @@
         }
       }
     }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "Kendalikan Produksi",
+      "TITLE_LINE_2": "Dari Struktur Produk",
+      "TITLE_LINE_3": "Hingga Biaya",
+      "TITLE_LINE_4": "Aktual",
+      "DESCRIPTION": "Kelola seluruh proses produksi, mulai dari perencanaan material dan kapasitas mesin hingga kualitas dan biaya produksi, dalam satu sistem terintegrasi dengan data yang dapat dipantau dan ditelusuri oleh setiap divisi.",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "MANUFACTURING & PRODUCTION CONTROL",
+      "ILLUSTRATION_ALT": "Ilustrasi lengan robot industri, ban berjalan dengan kotak produksi, dan roda gigi manufaktur SOFICloud"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "Data produksi membawa\ndampak sampai laporan keuangan",
+      "SUBTITLE": "Demand, material, aktivitas produksi, nilai persediaan, dan biaya tetap terhubung melalui transaksi antarbagian.",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "Sales",
+          "DESCRIPTION": "Demand dan kebutuhan pemenuhan"
+        },
+        "PROCUREMENT": {
+          "TITLE": "Procurement",
+          "DESCRIPTION": "Shortage dan pembelian material"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "Inventory & Warehouse",
+          "DESCRIPTION": "Issue, return, WIP, dan finished goods"
+        },
+        "QUALITY": {
+          "TITLE": "Quality",
+          "DESCRIPTION": "Hasil pemeriksaan, loss, dan lot"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "Financial Management",
+          "DESCRIPTION": "Jurnal, valuasi, HPP, dan profitabilitas"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "Kontrol Produksi",
+      "TITLE_LINE_2": "Sampai Ke Detailnya",
+      "SUBTITLE": "Dua belas ringkasan kemampuan untuk mendukung pekerjaan PPIC, produksi, gudang, quality, dan cost accounting.",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing\nManagement",
+          "DESCRIPTION": "Tetapkan struktur material, tahapan proses, work centre, mesin, waktu, dan standard cost."
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "Version & Material\nSubstitution",
+          "DESCRIPTION": "Kelola versi BOM, effective date, konversi satuan, serta pilihan material pengganti."
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "SO Unplanned & Planning\nWizard",
+          "DESCRIPTION": "Kelompokkan demand yang belum dijadwalkan dan ubah menjadi rencana serta Manufacturing Order."
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "Machine Capacity & Daily\nScheduling",
+          "DESCRIPTION": "Atur kapasitas, kalender, shift, mesin, quantity harian, dan due date."
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "Instant Material\nAvailability",
+          "DESCRIPTION": "Periksa kebutuhan BOM dengan informasi available, reserved, incoming, shortage, dan substitute."
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "Material Booking &\nProcurement",
+          "DESCRIPTION": "Reservasikan kebutuhan per MO dan teruskan shortage menjadi proses pembelian."
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "Manufacturing Order\nControl",
+          "DESCRIPTION": "Pantau order produksi, routing, progress, planned versus actual, dan status completion."
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "Shop Floor & WIP\nTracking",
+          "DESCRIPTION": "Catat material issue dan return, waktu kerja, output, serta perpindahan WIP antarproses."
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "Quality & Production Loss\nControl",
+          "DESCRIPTION": "Pantau good output, NG, rework, scrap, serta loss selama proses produksi."
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "Lot & Production\nTraceability",
+          "DESCRIPTION": "Telusuri hubungan raw material, WIP, finished goods, dan lot hasil produksi."
+        },
+        "STANDARD_COST": {
+          "TITLE": "Standard Cost & Automatic\nJournal",
+          "DESCRIPTION": "Akumulasikan material, labour, dan overhead menjadi WIP serta FG beserta jurnal terkait."
+        },
+        "ACTUAL_COST": {
+          "TITLE": "Actual Cost & Variance\nAnalysis",
+          "DESCRIPTION": "Bandingkan biaya aktual dengan standard dan evaluasi variance, HPP, serta profitabilitas."
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Integrasi dan Kontrol Produksi dari\nPerencanaan hingga Profitabilitas",
+      "DESCRIPTION": "SOFICloud mengintegrasikan proses produksi dari perencanaan hingga pengendalian kualitas dan\nbiaya untuk memantau hasil serta profitabilitas bisnis.",
+      "CTA_LEARN_MORE": "Pelajari Selengkapnya"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "Setiap Fungsi Punya Kendali\nSeluruh Tim Punya Acuan",
+      "SUBTITLE": "Dari fondasi data produksi hingga evaluasi biaya, pilih area yang ingin Anda pelajari",
+      "TABS_ARIA_LABEL": "Area kontrol manufaktur",
+      "PLACEHOLDER_NOTE": "Konten detail untuk area ini sedang disiapkan.",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "Bangun fondasi produksi yang konsisten"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "Ubah demand menjadi rencana produksi"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "Ketahui yang siap. Tindak lanjuti yang kurang"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "Pantau yang benar-benar terjadi di shop floor"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "Kendalikan hasil baik, loss, dan jejak produk"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "Telusuri biaya sampai dampaknya pada laba"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "Bangun Fondasi Produksi Yang Konsisten",
+        "DESCRIPTION": "BOM dan routing menjadi acuan bersama untuk kebutuhan bahan, urutan pekerjaan, waktu, serta\nperhitungan biaya. Perubahan struktur produk dapat ditelusuri melalui versi dan masa berlaku.",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "CONTOH STRUKTUR PRODUK",
+        "FG_TITLE": "Meja Kayu – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "Papan Kayu",
+            "TYPE": "Raw Material"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "Kaki Meja",
+            "TYPE": "Raw Material"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "Cat & Kemasan",
+            "TYPE": "Material Proses"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "BOM + Routing + Work Centre + Waktu Standar menjadi dasar planning dan costing",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "Struktur & proses",
+            "DESCRIPTION": "Susun bahan baku (RM), barang dalam proses (WIP), barang setengah jadi (SFG), dan barang jadi (FG). Tetapkan routing, work centre, mesin, serta waktu standar."
+          },
+          "VERSION_UOM": {
+            "TITLE": "Versi & satuan",
+            "DESCRIPTION": "Kelola versioning, effective date, dan konversi pcs, kg, meter, roll, pack, atau carton agar kebutuhan dan pemakaian memakai dasar yang sesuai."
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "Alternatif & biaya",
+            "DESCRIPTION": "Tentukan material substitusi serta parameter biaya dasar untuk mendukung planning dan standard cost."
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "Ubah Demand Menjadi Rencana Produksi",
+        "DESCRIPTION": "PPIC meninjau kebutuhan yang belum dijadwalkan, lalu menyusunnya menjadi pekerjaan per mesin dan\nshift. Kapasitas, kalender, dan due date membantu tim menentukan rencana yang dapat dijalankan.",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "ILLUSTRASI JADWAL / SHIFT 1",
+        "MACHINE_HEADER": "Mesin / MO",
+        "DAYS": {
+          "MON": "Sen",
+          "TUE": "Sel",
+          "WED": "Rab",
+          "THU": "Kam",
+          "FRI": "Jum"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "Produksi",
+            "SR_RANGE": "Senin sampai Selasa"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "Produksi",
+            "SR_RANGE": "Selasa sampai Rabu"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "Rencana",
+            "SR_RANGE": "Kamis sampai Jumat"
+          }
+        },
+        "FOOTNOTE": "MO-01 dan MO-02: material siap. MO-03: incoming, menunggu penerimaan dan inspeksi sebelum release",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "Demand & wizard",
+            "DESCRIPTION": "SO Unplanned mengumpulkan kebutuhan yang belum masuk jadwal. Lanjutkan melalui Review Demand, Planning Setup, Daily Planning, lalu Confirm & Create MO."
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "Kapasitas & jadwal",
+            "DESCRIPTION": "Tentukan kalender, shift, jam kerja, mesin, dan planned quantity. Gantt beberapa MO membantu melihat beban serta potensi benturan kapasitas."
+          },
+          "RELEASE_MO": {
+            "TITLE": "Release MO",
+            "DESCRIPTION": "Tinjau kesiapan material dan kapasitas sebelum merilis Manufacturing Order. Bedakan rencana yang masih draft dari pekerjaan yang siap dieksekusi."
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "Ketahui yang siap. Tindak lanjuti yang kurang.",
+        "DESCRIPTION": "Kesiapan material dibaca terhadap kebutuhan produksi. Saldo gudang, alokasi untuk order lain, dan\nmaterial yang masih dalam perjalanan perlu dilihat bersama sebelum produksi dijalankan.",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "CONTOH READINESS / SATU MATERIAL",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "Required",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "On hand",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "Reserved",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "Available",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "Incoming",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "Shortage saat ini",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg. Setelah incoming 25 kg diterima dan siap digunakan, sisa kebutuhan 15 kg ditindaklanjuti ke procurement.",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "Kebutuhan\nberdasarkan BOM",
+            "DESCRIPTION": "Hitung required quantity dan lakukan instant material availability check tanpa harus membuat Sales Order terlebih dahulu."
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "Ketersediaan\nyang jelas",
+            "DESCRIPTION": "Bedakan on hand, reserved, available, incoming, shortage, dan ready date. Material incoming belum merupakan stok yang siap dipakai."
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "Booking &\nprocurement",
+            "DESCRIPTION": "Reservasikan material per MO, tinjau substitusi yang sesuai, dan teruskan shortage ke Purchase Requisition serta Purchase Order."
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "Pantau yang benar-benar terjadi di shop floor",
+        "DESCRIPTION": "Manufacturing Order membawa rencana kerja ke lantai produksi. Catatan per proses menghubungkan\npemakaian material, waktu, output, dan posisi pekerjaan hingga menjadi barang jadi.",
+        "BANNER_TITLE": "Pantau yang benar-benar\nterjadi di shop floor",
+        "PROGRESS_EYEBROW": "ILLUSTRASI JADWAL / SHIFT 1",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "Bandingkan planned dengan actual dan tinjau status MO. Production complete dipisahkan dari delivery dan billing agar setiap status terbaca jelas.",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "Material aktual",
+            "DESCRIPTION": "Catat material issue dan return sesuai realisasi. Pemakaian dapat ditelusuri ke kebutuhan produksi serta transaksi persediaan."
+          },
+          "ROUTING_WIP": {
+            "TITLE": "Routing & WIP",
+            "DESCRIPTION": "Ikuti aktivitas per work centre, mesin, dan shift. Pantau perpindahan WIP antarproses, actual output, serta actual time."
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "Progress &\ncompletion",
+            "DESCRIPTION": "Bandingkan planned dengan actual dan tinjau status MO. Production complete dipisahkan dari delivery dan billing agar setiap status terbaca jelas."
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "Kendalikan Hasil Baik, Loss, Dan Jejak Produk",
+        "DESCRIPTION": "Kualitas menjadi bagian dari catatan produksi. Hasil pemeriksaan dan riwayat lot membantu tim\nmenelusuri material yang digunakan, proses yang dilalui, serta hasil akhirnya",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "CONTOH HASIL PEMERIKSAAN / 100 UNIT",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "Good output",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "NG",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → Rework",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → Scrap",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01 dan MO-02: material siap. MO-03: incoming, menunggu penerimaan dan inspeksi sebelum release",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "Output & loss",
+            "DESCRIPTION": "Pantau good output, NG, rework, scrap, dan production loss. Tinjau hasil per mesin, shift, atau Manufacturing Order."
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "Quality checkpoint",
+            "DESCRIPTION": "Catat pemeriksaan pada tahap yang relevan sehingga hasil baik dan pekerjaan yang perlu ditindaklanjuti dapat dibedakan."
+          },
+          "LOT_BATCH": {
+            "TITLE": "Lot & batch",
+            "DESCRIPTION": "Telusuri hubungan lot bahan baku, WIP, dan finished goods. Riwayat ini membantu penelusuran ketika ditemukan masalah kualitas."
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "Telusuri biaya sampai dampaknya pada laba",
+        "DESCRIPTION": "Biaya produksi bergerak dari standard menuju realisasi. Material, tenaga kerja langsung, dan overhead\ndiakumulasikan mengikuti routing hingga membentuk nilai WIP serta barang jadi.",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "CONTOH COSTING / SATU UNIT",
+        "COLUMNS": {
+          "COMPONENT": "Komponen",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "Total (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "Unfavourable variance",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "Laba kotor aktual",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "Bandingkan planned dengan actual dan tinjau status MO. Production complete dipisahkan dari delivery dan billing agar setiap status terbaca jelas.",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "Standard & cost\nroll-up",
+            "DESCRIPTION": "Tetapkan standard raw material, direct labour, dan factory overhead. Biaya tahap berjalan ditambahkan ke nilai proses sebelumnya tanpa menghitung ulang nilai kumulatif."
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "Actual & jurnal",
+            "DESCRIPTION": "Actual material mengikuti transaksi inventory; labour dan overhead berasal dari transaksi atau alokasi biaya. Transaksi produksi terkait membentuk jurnal accounting."
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "Variance &\nprofitabilitas",
+            "DESCRIPTION": "Bandingkan standard dengan actual pada basis output yang sama. Rekonsiliasi periode menjelaskan variance serta dampaknya pada HPP dan laba produk."
+          }
+        }
+      }
+    }
   }
 }

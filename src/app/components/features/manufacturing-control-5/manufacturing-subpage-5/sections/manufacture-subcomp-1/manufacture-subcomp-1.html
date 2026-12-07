@@ -1,0 +1,987 @@
+<section
+  id="manufacture-subcomp-1"
+  tabindex="-1"
+  aria-labelledby="manufacture-subcomp-1-heading"
+  class="manufacture-subcomp-1-section w-full -mt-4 pt-4 scroll-mt-10 sm:scroll-mt-12 focus:outline-none"
+>
+  <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 md:pt-18 lg:pt-20 pb-16 sm:pb-20 lg:pb-24">
+    <header class="text-center max-w-4xl mx-auto">
+      <h2
+        id="manufacture-subcomp-1-heading"
+        class="font-inter font-bold text-[#FDFDFD] text-[28px] sm:text-[36px] lg:text-[44px] leading-[1.16] tracking-[-0.02em] whitespace-pre-line"
+      >
+        {{ 'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.TITLE' | translate }}
+      </h2>
+      <p
+        class="mt-3 sm:mt-3.5 font-dm-sans font-normal text-[#FDFDFD]/95 text-[13.5px] sm:text-[15px] leading-normal max-w-2xl mx-auto"
+      >
+        {{ 'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.SUBTITLE' | translate }}
+      </p>
+    </header>
+
+    <div
+      class="mt-9 sm:mt-11 lg:mt-12 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,36fr)_minmax(0,64fr)] lg:items-start lg:gap-5"
+    >
+      <div
+        role="tablist"
+        aria-orientation="vertical"
+        [attr.aria-label]="
+          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.TABS_ARIA_LABEL' | translate
+        "
+        class="flex flex-col gap-3.5 sm:gap-4"
+      >
+        @for (tab of tabs; track tab.id; let i = $index) {
+          <button
+            type="button"
+            role="tab"
+            [id]="'tab-manufacture-' + tab.id"
+            [attr.data-tab-id]="tab.id"
+            [attr.aria-selected]="activeTabId() === tab.id ? 'true' : 'false'"
+            [attr.tabindex]="activeTabId() === tab.id ? 0 : -1"
+            (click)="selectTab(tab.id)"
+            (keydown)="onTabKeydown($event, i)"
+            class="manufacture-tab-card w-full text-left cursor-pointer select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#23244E]"
+          >
+            <span
+              class="manufacture-tab-badge font-dm-sans font-semibold text-[13px] sm:text-[14px] leading-none tabular-nums"
+            >
+              {{ tab.number }}
+            </span>
+
+            <div class="w-full px-5 sm:px-7 pt-2 pb-4.5 sm:pb-5">
+              <span
+                class="manufacture-tab-title block font-dm-sans font-bold text-[15px] sm:text-[16px] lg:text-[16.5px] leading-snug tracking-[-0.01em] uppercase"
+              >
+                {{ tab.titleKey | translate }}
+              </span>
+              <span
+                class="manufacture-tab-subtitle mt-1 block font-dm-sans font-normal text-[12px] sm:text-[12.5px] leading-snug"
+              >
+                {{ tab.subtitleKey | translate }}
+              </span>
+            </div>
+          </button>
+        }
+      </div>
+
+      <div class="manufacture-tabpanel-stack">
+        @for (tab of tabs; track tab.id) {
+          <div
+            [id]="'panel-manufacture-' + tab.id"
+            [attr.data-tab-panel]="tab.id"
+            role="tabpanel"
+            [attr.aria-labelledby]="'tab-manufacture-' + tab.id"
+            [attr.tabindex]="activeTabId() === tab.id ? 0 : null"
+            [attr.hidden]="activeTabId() === tab.id ? null : 'until-found'"
+            (beforematch)="selectTab(tab.id)"
+            class="manufacture-tabpanel rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#23244E]"
+          >
+            <div
+              class="rounded-xl bg-[#FDFDFD] border border-[#EEF2F9] shadow-[0_14px_40px_rgba(35,36,78,0.12)] px-5 sm:px-9 lg:px-11 py-7 sm:py-9 lg:py-10"
+            >
+              @switch (tab.id) {
+                @case ('master-data') {
+                <header class="text-center">
+                  <h3
+                    class="font-inter font-bold text-[#23244E] text-[22px] sm:text-[26px] lg:text-[29px] leading-tight tracking-[-0.02em]"
+                  >
+                    {{
+                      'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MASTER_DATA_PANEL.HEADING'
+                        | translate
+                    }}
+                  </h3>
+                  <p
+                    class="mt-2.5 font-dm-sans font-normal text-[#23244E]/80 text-[12px] sm:text-[13px] leading-[1.45] max-w-165 mx-auto lg:whitespace-pre-line"
+                  >
+                    {{
+                      'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MASTER_DATA_PANEL.DESCRIPTION'
+                        | translate
+                    }}
+                  </p>
+                  <div
+                    data-testid="master-data-divider"
+                    aria-hidden="true"
+                    class="w-full max-w-162.5 h-0.5 bg-[#365AD2] mx-auto mt-4 sm:mt-5"
+                  ></div>
+                </header>
+
+                <article
+                  class="mt-6 rounded-2xl bg-[#FDFDFD] border border-[#EEF2F9] shadow-[0_10px_30px_rgba(35,36,78,0.08)] overflow-clip"
+                >
+                  <div
+                    class="manufacture-banner-surface px-5 sm:px-12 py-5 sm:py-6 flex items-center gap-5 sm:gap-10"
+                  >
+                    <div
+                      data-testid="master-data-banner-placeholder"
+                      aria-hidden="true"
+                      class="w-22 h-17 sm:w-27 sm:h-20 shrink-0 rounded-xl bg-white shadow-[0_2px_10px_rgba(35,36,78,0.05)]"
+                    ></div>
+                    <h4
+                      class="font-inter font-bold text-[#23244E] text-[20px] sm:text-[25px] lg:text-[27px] leading-tight tracking-[-0.02em]"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MASTER_DATA_PANEL.BANNER_TITLE'
+                          | translate
+                      }}
+                    </h4>
+                  </div>
+
+                  <div class="bg-white px-5 sm:px-7 pt-5 pb-4.5">
+                    <p
+                      class="font-dm-sans font-semibold text-[#23244E] text-[10.5px] sm:text-[11px] leading-none tracking-[0.04em] uppercase"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MASTER_DATA_PANEL.BOM_EYEBROW'
+                          | translate
+                      }}
+                    </p>
+
+                    <div
+                      data-testid="master-data-fg-node"
+                      class="mt-2.5 rounded-lg border-[1.5px] border-[#4A7EE8] bg-white px-4 py-2.5 text-center font-dm-sans font-bold text-[#23244E] text-[13px] sm:text-[14px] leading-snug"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MASTER_DATA_PANEL.FG_TITLE'
+                          | translate
+                      }}
+                    </div>
+
+                    <div class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                      @for (comp of bomComponents; track comp.id) {
+                        <div
+                          [attr.data-bom-component]="comp.id"
+                          class="rounded-lg border-[1.5px] border-[#4A7EE8] bg-white px-3 py-2 text-center"
+                        >
+                          <p
+                            class="font-dm-sans font-bold text-[#23244E] text-[12px] sm:text-[12.5px] leading-tight"
+                          >
+                            {{ comp.titleKey | translate }}
+                          </p>
+                          <p
+                            class="mt-0.5 font-dm-sans font-normal text-[#595C78] text-[10.5px] leading-tight"
+                          >
+                            {{ comp.typeKey | translate }}
+                          </p>
+                        </div>
+                      }
+                    </div>
+
+                    <div
+                      class="mt-3.5 border-t border-[#E6ECF6] pt-3 grid grid-cols-3 gap-2 text-center"
+                    >
+                      @for (step of routingSteps; track step.id) {
+                        <span
+                          [attr.data-routing-step]="step.id"
+                          class="font-dm-sans font-semibold text-[#23244E] text-[11.5px] sm:text-[12px] leading-tight"
+                        >
+                          {{ step.labelKey | translate }}
+                        </span>
+                      }
+                    </div>
+
+                    <p
+                      class="mt-4 font-dm-sans italic text-[#595C78] text-[9.5px] sm:text-[10px] leading-snug"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MASTER_DATA_PANEL.FOOTNOTE'
+                          | translate
+                      }}
+                    </p>
+                  </div>
+                </article>
+
+                <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  @for (item of highlights; track item.id) {
+                    <article
+                      [attr.data-highlight-card]="item.id"
+                      class="rounded-2xl bg-[#FDFDFD] border border-[#F2F4F8] shadow-[0_8px_24px_rgba(35,36,78,0.07)] px-4 pb-5 pt-0 flex flex-col items-center"
+                    >
+                      <h4
+                        class="rounded-b-lg bg-[#FFEEEC] px-4 py-2 text-center font-dm-sans font-bold text-[#23244E] text-[11.5px] sm:text-[12px] leading-tight whitespace-nowrap"
+                      >
+                        {{ item.titleKey | translate }}
+                      </h4>
+                      <p
+                        class="mt-3.5 font-dm-sans font-normal text-[#23244E]/85 text-[11px] sm:text-[11.5px] leading-[1.48] text-left"
+                      >
+                        {{ item.descriptionKey | translate }}
+                      </p>
+                    </article>
+                  }
+                </div>
+                }
+                @case ('planning-scheduling') {
+                  <header class="text-center">
+                    <h3
+                      class="font-inter font-bold text-[#23244E] text-[22px] sm:text-[26px] lg:text-[29px] leading-tight tracking-[-0.02em]"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.PLANNING_SCHEDULING_PANEL.HEADING'
+                          | translate
+                      }}
+                    </h3>
+                    <p
+                      class="mt-2.5 font-dm-sans font-normal text-[#23244E]/80 text-[12px] sm:text-[13px] leading-[1.45] max-w-165 mx-auto lg:whitespace-pre-line"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.PLANNING_SCHEDULING_PANEL.DESCRIPTION'
+                          | translate
+                      }}
+                    </p>
+                    <div
+                      data-testid="planning-scheduling-divider"
+                      aria-hidden="true"
+                      class="w-full max-w-162.5 h-0.5 bg-[#365AD2] mx-auto mt-4 sm:mt-5"
+                    ></div>
+                  </header>
+
+                  <article
+                    class="mt-5 sm:mt-6 rounded-2xl bg-[#FDFDFD] border border-[#EEF2F9] shadow-[0_10px_30px_rgba(35,36,78,0.08)] overflow-clip"
+                  >
+                    <div
+                      class="manufacture-banner-surface px-5 sm:px-12 lg:px-14 py-5 sm:py-6 flex items-center gap-5 sm:gap-7"
+                    >
+                      <div
+                        data-testid="planning-scheduling-banner-placeholder"
+                        aria-hidden="true"
+                        class="w-21 h-18.5 sm:w-27 sm:h-23.75 shrink-0 rounded-xl bg-white shadow-[0_2px_10px_rgba(35,36,78,0.05)]"
+                      ></div>
+                      <h4
+                        class="font-inter font-bold text-[#23244E] text-[20px] sm:text-[25px] lg:text-[28px] leading-[1.16] tracking-[-0.02em] whitespace-pre-line"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.PLANNING_SCHEDULING_PANEL.BANNER_TITLE'
+                            | translate
+                        }}
+                      </h4>
+                    </div>
+
+                    <div class="bg-white px-5 sm:px-8 pt-5 pb-5 sm:pb-6">
+                      <p
+                        id="planning-schedule-eyebrow"
+                        class="font-dm-sans font-semibold text-[#23244E] text-[10.5px] sm:text-[11px] leading-none tracking-[0.04em] uppercase"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.PLANNING_SCHEDULING_PANEL.SCHEDULE_EYEBROW'
+                            | translate
+                        }}
+                      </p>
+
+                      <div
+                        data-testid="planning-schedule-region"
+                        role="region"
+                        aria-labelledby="planning-schedule-eyebrow"
+                        [attr.tabindex]="activeTabId() === 'planning-scheduling' ? 0 : null"
+                        class="planning-schedule-scroll mt-6 sm:mt-7 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#23244E]"
+                      >
+                        <div class="planning-schedule-grid">
+                          <div
+                            aria-hidden="true"
+                            class="planning-schedule-header border-b border-[#E2E6EE] pb-3"
+                          >
+                            <span
+                              data-testid="planning-machine-header"
+                              class="pl-5 sm:pl-7 font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[13px] leading-none whitespace-nowrap"
+                            >
+                              {{
+                                'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.PLANNING_SCHEDULING_PANEL.MACHINE_HEADER'
+                                  | translate
+                              }}
+                            </span>
+                            @for (day of planningDays; track day.id) {
+                              <span
+                                [attr.data-schedule-day]="day.id"
+                                class="text-center font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[13px] leading-none"
+                              >
+                                {{ day.labelKey | translate }}
+                              </span>
+                            }
+                          </div>
+
+                          <ul role="list" class="planning-schedule-rows">
+                            @for (row of planningScheduleRows; track row.id) {
+                              <li
+                                [attr.data-schedule-row]="row.id"
+                                class="planning-schedule-row border-b border-[#E2E6EE]"
+                              >
+                                <span
+                                  data-schedule-label
+                                  class="pl-5 sm:pl-7 font-dm-sans font-medium text-[#23244E] text-[11.5px] sm:text-[12.5px] leading-none whitespace-nowrap"
+                                >
+                                  {{ row.machineMoKey | translate }}
+                                </span>
+                                <div class="planning-schedule-track">
+                                  <span
+                                    data-schedule-bar
+                                    [style.inset-inline-start.%]="row.startPercent"
+                                    [style.inline-size.%]="row.widthPercent"
+                                    class="planning-schedule-bar font-dm-sans font-medium text-[#23244E] text-[11.5px] sm:text-[12px] leading-none whitespace-nowrap"
+                                  >
+                                    {{ row.statusKey | translate }}
+                                    <span class="sr-only">
+                                      , {{ row.srRangeKey | translate }}
+                                    </span>
+                                  </span>
+                                </div>
+                              </li>
+                            }
+                          </ul>
+                        </div>
+                      </div>
+
+                      <p
+                        data-testid="planning-scheduling-footnote"
+                        class="mt-5 sm:mt-6 font-dm-sans italic text-[#595C78] text-[9.5px] sm:text-[10px] leading-snug"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.PLANNING_SCHEDULING_PANEL.FOOTNOTE'
+                            | translate
+                        }}
+                      </p>
+                    </div>
+                  </article>
+
+                  <div class="mt-7 sm:mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+                    @for (item of planningHighlights; track item.id) {
+                      <article
+                        [attr.data-planning-highlight-card]="item.id"
+                        class="rounded-2xl bg-[#FDFDFD] border border-[#F2F4F8] shadow-[0_8px_24px_rgba(35,36,78,0.07)] px-4 sm:px-4.5 pb-5 sm:pb-6 pt-0 flex flex-col items-center"
+                      >
+                        <h4
+                          class="min-w-34 sm:min-w-35 h-9 rounded-b-lg bg-[#FFEEEC] px-4 flex items-center justify-center text-center font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[12.5px] leading-tight whitespace-nowrap"
+                        >
+                          {{ item.titleKey | translate }}
+                        </h4>
+                        <p
+                          class="mt-3.5 sm:mt-4 w-full font-dm-sans font-normal text-[#23244E]/85 text-[11px] sm:text-[11.5px] leading-[1.48] text-justify"
+                        >
+                          {{ item.descriptionKey | translate }}
+                        </p>
+                      </article>
+                    }
+                  </div>
+                }
+                @case ('material-planning') {
+                  <header class="text-center">
+                    <h3
+                      class="font-inter font-bold text-[#23244E] text-[22px] sm:text-[26px] lg:text-[29px] leading-tight tracking-[-0.02em]"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MATERIAL_PLANNING_PANEL.HEADING'
+                          | translate
+                      }}
+                    </h3>
+                    <p
+                      class="mt-2.5 font-dm-sans font-normal text-[#23244E]/80 text-[12px] sm:text-[13px] leading-[1.45] max-w-165 mx-auto lg:whitespace-pre-line"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MATERIAL_PLANNING_PANEL.DESCRIPTION'
+                          | translate
+                      }}
+                    </p>
+                    <div
+                      data-testid="material-planning-divider"
+                      aria-hidden="true"
+                      class="w-full max-w-162.5 h-0.5 bg-[#365AD2] mx-auto mt-4 sm:mt-5"
+                    ></div>
+                  </header>
+
+                  <article
+                    class="mt-5 sm:mt-6 rounded-2xl bg-[#FDFDFD] border border-[#EEF2F9] shadow-[0_10px_30px_rgba(35,36,78,0.08)] overflow-clip"
+                  >
+                    <div
+                      class="manufacture-banner-surface px-5 sm:px-12 lg:px-14 py-5 sm:py-6 flex items-center gap-5 sm:gap-7"
+                    >
+                      <div
+                        data-testid="material-planning-banner-placeholder"
+                        aria-hidden="true"
+                        class="w-21 h-18.5 sm:w-27 sm:h-23.75 shrink-0 rounded-xl bg-white shadow-[0_2px_10px_rgba(35,36,78,0.05)]"
+                      ></div>
+                      <h4
+                        class="font-inter font-bold text-[#23244E] text-[20px] sm:text-[25px] lg:text-[28px] leading-[1.16] tracking-[-0.02em] whitespace-pre-line"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MATERIAL_PLANNING_PANEL.BANNER_TITLE'
+                            | translate
+                        }}
+                      </h4>
+                    </div>
+
+                    <div class="bg-white px-5 sm:px-8 pt-5 pb-5 sm:pb-6">
+                      <p
+                        id="material-readiness-eyebrow"
+                        class="font-dm-sans font-semibold text-[#23244E] text-[10.5px] sm:text-[11px] leading-none tracking-[0.04em] uppercase"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MATERIAL_PLANNING_PANEL.METRICS_EYEBROW'
+                            | translate
+                        }}
+                      </p>
+
+                      <dl
+                        data-testid="material-readiness-grid"
+                        class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-6 sm:gap-x-7 gap-y-3.5 sm:gap-y-5"
+                      >
+                        @for (metric of materialReadinessMetrics; track metric.id) {
+                          <div
+                            [attr.data-readiness-metric]="metric.id"
+                            class="manufacture-metric-box min-h-13.5 rounded-lg border-[1.5px] border-[#4A7EE8] bg-white px-4 py-2 sm:py-2.5 text-center flex flex-col items-center justify-center"
+                          >
+                            <dt
+                              class="font-dm-sans font-normal text-[#595C78] text-[10.5px] sm:text-[11px] leading-tight"
+                            >
+                              {{ metric.labelKey | translate }}
+                            </dt>
+                            <dd
+                              class="mt-0.5 font-dm-sans font-bold text-[#23244E] text-[19px] sm:text-[21px] leading-[1.2] tracking-[-0.01em] tabular-nums"
+                            >
+                              {{ metric.valueKey | translate }}
+                            </dd>
+                          </div>
+                        }
+                      </dl>
+
+                      <p
+                        data-testid="material-planning-footnote"
+                        class="mt-5 sm:mt-6 font-dm-sans italic text-[#595C78] text-[9.5px] sm:text-[10px] leading-snug"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.MATERIAL_PLANNING_PANEL.FOOTNOTE'
+                            | translate
+                        }}
+                      </p>
+                    </div>
+                  </article>
+
+                  <div class="manufacture-highlight-grid mt-7 sm:mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+                    @for (item of materialHighlights; track item.id) {
+                      <article
+                        [attr.data-material-highlight-card]="item.id"
+                        class="manufacture-highlight-card rounded-2xl bg-[#FDFDFD] border border-[#F2F4F8] shadow-[0_8px_24px_rgba(35,36,78,0.07)] px-4 sm:px-4.5 pb-5 sm:pb-6 pt-0 flex flex-col items-center"
+                      >
+                        <h4
+                          class="min-w-[min(100%,136px)] sm:min-w-[min(100%,140px)] min-h-11 rounded-b-lg bg-[#FFEEEC] px-4 py-1.5 flex items-center justify-center text-center font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[12.5px] leading-tight whitespace-pre-line"
+                        >
+                          {{ item.titleKey | translate }}
+                        </h4>
+                        <p
+                          class="mt-3.5 sm:mt-4 w-full font-dm-sans font-normal text-[#23244E]/85 text-[11px] sm:text-[11.5px] leading-[1.48] text-justify"
+                        >
+                          {{ item.descriptionKey | translate }}
+                        </p>
+                      </article>
+                    }
+                  </div>
+                }
+                @case ('execution-wip') {
+                  <header class="text-center">
+                    <h3
+                      class="font-inter font-bold text-[#23244E] text-[22px] sm:text-[26px] lg:text-[29px] leading-tight tracking-[-0.02em]"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.EXECUTION_WIP_PANEL.HEADING'
+                          | translate
+                      }}
+                    </h3>
+                    <p
+                      class="mt-2.5 font-dm-sans font-normal text-[#23244E]/80 text-[12px] sm:text-[13px] leading-[1.45] max-w-165 mx-auto lg:whitespace-pre-line"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.EXECUTION_WIP_PANEL.DESCRIPTION'
+                          | translate
+                      }}
+                    </p>
+                    <div
+                      data-testid="execution-wip-divider"
+                      aria-hidden="true"
+                      class="w-full max-w-162.5 h-0.5 bg-[#365AD2] mx-auto mt-4 sm:mt-5"
+                    ></div>
+                  </header>
+
+                  <article
+                    class="mt-5 sm:mt-6 rounded-2xl bg-[#FDFDFD] border border-[#EEF2F9] shadow-[0_10px_30px_rgba(35,36,78,0.08)] overflow-clip"
+                  >
+                    <div
+                      class="manufacture-banner-surface px-5 sm:px-12 lg:px-14 py-5 sm:py-6 flex items-center gap-5 sm:gap-7"
+                    >
+                      <div
+                        data-testid="execution-wip-banner-placeholder"
+                        aria-hidden="true"
+                        class="w-21 h-18.5 sm:w-27 sm:h-23.75 shrink-0 rounded-xl bg-white shadow-[0_2px_10px_rgba(35,36,78,0.05)]"
+                      ></div>
+                      <h4
+                        class="font-inter font-bold text-[#23244E] text-[20px] sm:text-[25px] lg:text-[28px] leading-[1.16] tracking-[-0.02em] whitespace-pre-line"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.EXECUTION_WIP_PANEL.BANNER_TITLE'
+                            | translate
+                        }}
+                      </h4>
+                    </div>
+
+                    <div class="bg-white px-5 sm:px-8 pt-5 pb-5 sm:pb-6">
+                      <p
+                        id="execution-wip-eyebrow"
+                        class="font-dm-sans font-semibold text-[#23244E] text-[10.5px] sm:text-[11px] leading-none tracking-[0.04em] uppercase"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.EXECUTION_WIP_PANEL.PROGRESS_EYEBROW'
+                            | translate
+                        }}
+                      </p>
+
+                      <ul
+                        role="list"
+                        data-testid="execution-wip-progress-list"
+                        class="execution-progress-list mt-5 sm:mt-6 list-none mx-0 p-0 grid gap-x-3 sm:gap-x-4.5"
+                      >
+                        @for (row of executionProgressRows; track row.id) {
+                          <li
+                            [attr.data-execution-row]="row.id"
+                            class="execution-progress-row col-span-full grid min-h-11 py-2 items-center border-[#E2E6EE] not-last:border-b"
+                          >
+                            <span
+                              [id]="'execution-step-label-' + row.id"
+                              data-execution-label
+                              class="font-dm-sans font-medium text-[#23244E] text-[11.5px] sm:text-[12.5px] leading-none whitespace-nowrap"
+                            >
+                              {{ row.labelKey | translate }}
+                            </span>
+
+                            <progress
+                              data-execution-bar
+                              max="100"
+                              [value]="row.progress"
+                              [attr.aria-labelledby]="'execution-step-label-' + row.id"
+                              class="execution-progress-bar appearance-none border-0 w-full h-1.75 rounded-full overflow-clip bg-[#DCDCDC]"
+                            ></progress>
+
+                            <span
+                              data-execution-value
+                              aria-hidden="true"
+                              class="font-dm-sans font-medium text-[#23244E] text-[11.5px] sm:text-[12.5px] leading-none tabular-nums text-right"
+                            >
+                              {{ row.progress }}
+                            </span>
+                          </li>
+                        }
+                      </ul>
+
+                      <p
+                        data-testid="execution-wip-footnote"
+                        class="mt-5 sm:mt-6 font-dm-sans italic text-[#595C78] text-[9.5px] sm:text-[10px] leading-snug"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.EXECUTION_WIP_PANEL.FOOTNOTE'
+                            | translate
+                        }}
+                      </p>
+                    </div>
+                  </article>
+
+                  <div
+                    class="manufacture-highlight-grid mt-7 sm:mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5"
+                  >
+                    @for (item of executionHighlights; track item.id) {
+                      <article
+                        [attr.data-execution-highlight-card]="item.id"
+                        class="manufacture-highlight-card rounded-2xl bg-[#FDFDFD] border border-[#F2F4F8] shadow-[0_8px_24px_rgba(35,36,78,0.07)] px-4 sm:px-4.5 pb-5 sm:pb-6 pt-0 flex flex-col items-center"
+                      >
+                        <h4
+                          class="min-w-[min(100%,136px)] sm:min-w-[min(100%,140px)] min-h-11 rounded-b-lg bg-[#FFEEEC] px-4 py-1.5 flex items-center justify-center text-center font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[12.5px] leading-tight whitespace-pre-line"
+                        >
+                          {{ item.titleKey | translate }}
+                        </h4>
+                        <p
+                          class="mt-3.5 sm:mt-4 w-full font-dm-sans font-normal text-[#23244E]/85 text-[11px] sm:text-[11.5px] leading-[1.48] text-justify"
+                        >
+                          {{ item.descriptionKey | translate }}
+                        </p>
+                      </article>
+                    }
+                  </div>
+                }
+                @case ('quality-traceability') {
+                  <header class="text-center">
+                    <h3
+                      class="font-inter font-bold text-[#23244E] text-[22px] sm:text-[26px] lg:text-[29px] leading-tight tracking-[-0.02em]"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.QUALITY_TRACEABILITY_PANEL.HEADING'
+                          | translate
+                      }}
+                    </h3>
+                    <p
+                      class="mt-2.5 font-dm-sans font-normal text-[#23244E]/80 text-[12px] sm:text-[13px] leading-[1.45] max-w-165 mx-auto lg:whitespace-pre-line"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.QUALITY_TRACEABILITY_PANEL.DESCRIPTION'
+                          | translate
+                      }}
+                    </p>
+                    <div
+                      data-testid="quality-traceability-divider"
+                      aria-hidden="true"
+                      class="w-full max-w-162.5 h-0.5 bg-[#365AD2] mx-auto mt-4 sm:mt-5"
+                    ></div>
+                  </header>
+
+                  <article
+                    class="mt-5 sm:mt-6 rounded-2xl bg-[#FDFDFD] border border-[#EEF2F9] shadow-[0_10px_30px_rgba(35,36,78,0.08)] overflow-clip"
+                  >
+                    <div
+                      class="manufacture-banner-surface px-5 sm:px-12 lg:px-14 py-5 sm:py-6 flex items-center gap-5 sm:gap-7"
+                    >
+                      <div
+                        data-testid="quality-traceability-banner-placeholder"
+                        aria-hidden="true"
+                        class="w-21 h-18.5 sm:w-27 sm:h-23.75 shrink-0 rounded-xl bg-white shadow-[0_2px_10px_rgba(35,36,78,0.05)]"
+                      ></div>
+                      <h4
+                        class="font-inter font-bold text-[#23244E] text-[20px] sm:text-[25px] lg:text-[28px] leading-[1.16] tracking-[-0.02em] whitespace-pre-line"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.QUALITY_TRACEABILITY_PANEL.BANNER_TITLE'
+                            | translate
+                        }}
+                      </h4>
+                    </div>
+
+                    <div class="bg-white px-5 sm:px-8 pt-5 pb-5 sm:pb-6">
+                      <p
+                        id="quality-inspection-eyebrow"
+                        class="font-dm-sans font-semibold text-[#23244E] text-[10.5px] sm:text-[11px] leading-none tracking-[0.04em] uppercase"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.QUALITY_TRACEABILITY_PANEL.METRICS_EYEBROW'
+                            | translate
+                        }}
+                      </p>
+
+                      <dl
+                        data-testid="quality-inspection-grid"
+                        class="mt-4 sm:mt-4.5 w-full max-w-md mx-auto grid grid-cols-1 sm:grid-cols-2 gap-x-6 sm:gap-x-10 gap-y-3.5 sm:gap-y-4"
+                      >
+                        @for (metric of qualityInspectionMetrics; track metric.id) {
+                          <div
+                            [attr.data-quality-metric]="metric.id"
+                            class="manufacture-metric-box min-h-13.5 rounded-lg border-[1.5px] border-[#4A7EE8] bg-white px-4 py-2 sm:py-2.5 text-center flex flex-col items-center justify-center"
+                          >
+                            <dt
+                              class="font-dm-sans font-normal text-[#595C78] text-[10.5px] sm:text-[11px] leading-tight"
+                            >
+                              {{ metric.labelKey | translate }}
+                            </dt>
+                            <dd
+                              class="mt-0.5 font-dm-sans font-bold text-[#23244E] text-[19px] sm:text-[21px] leading-[1.2] tracking-[-0.01em] tabular-nums"
+                            >
+                              {{ metric.valueKey | translate }}
+                            </dd>
+                          </div>
+                        }
+                      </dl>
+
+                      <div class="mt-4 sm:mt-4.5 border-t border-[#E2E6EE] pt-4 sm:pt-4.5">
+                        <ul
+                          role="list"
+                          data-testid="quality-stage-list"
+                          class="w-full max-w-115 mx-auto grid grid-cols-3 gap-2 text-center list-none m-0 p-0"
+                        >
+                          @for (step of qualityStageSteps; track step.id) {
+                            <li
+                              [attr.data-quality-stage]="step.id"
+                              class="font-dm-sans font-semibold text-[#23244E] text-[11.5px] sm:text-[12px] leading-tight"
+                            >
+                              {{ step.labelKey | translate }}
+                            </li>
+                          }
+                        </ul>
+                      </div>
+
+                      <p
+                        data-testid="quality-traceability-footnote"
+                        class="mt-5 font-dm-sans italic text-[#595C78] text-[9.5px] sm:text-[10px] leading-snug"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.QUALITY_TRACEABILITY_PANEL.FOOTNOTE'
+                            | translate
+                        }}
+                      </p>
+                    </div>
+                  </article>
+
+                  <div
+                    class="manufacture-highlight-grid mt-7 sm:mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5"
+                  >
+                    @for (item of qualityHighlights; track item.id) {
+                      <article
+                        [attr.data-quality-highlight-card]="item.id"
+                        class="manufacture-highlight-card rounded-2xl bg-[#FDFDFD] border border-[#F2F4F8] shadow-[0_8px_24px_rgba(35,36,78,0.07)] px-4 sm:px-4.5 pb-5 sm:pb-6 pt-0 flex flex-col items-center"
+                      >
+                        <h4
+                          class="min-w-[min(100%,136px)] sm:min-w-[min(100%,140px)] min-h-9 rounded-b-lg bg-[#FFEEEC] px-4 py-1.5 flex items-center justify-center text-center font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[12.5px] leading-tight whitespace-pre-line"
+                        >
+                          {{ item.titleKey | translate }}
+                        </h4>
+                        <p
+                          class="mt-3.5 sm:mt-4 w-full font-dm-sans font-normal text-[#23244E]/85 text-[11px] sm:text-[11.5px] leading-[1.48] text-justify"
+                        >
+                          {{ item.descriptionKey | translate }}
+                        </p>
+                      </article>
+                    }
+                  </div>
+                }
+                @case ('costing-variance') {
+                  <header class="text-center">
+                    <h3
+                      class="font-inter font-bold text-[#23244E] text-[22px] sm:text-[26px] lg:text-[29px] leading-tight tracking-[-0.02em]"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.HEADING'
+                          | translate
+                      }}
+                    </h3>
+                    <p
+                      class="mt-2.5 font-dm-sans font-normal text-[#23244E]/80 text-[12px] sm:text-[13px] leading-[1.45] max-w-165 mx-auto lg:whitespace-pre-line"
+                    >
+                      {{
+                        'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.DESCRIPTION'
+                          | translate
+                      }}
+                    </p>
+                    <div
+                      data-testid="costing-variance-divider"
+                      aria-hidden="true"
+                      class="w-full max-w-162.5 h-0.5 bg-[#365AD2] mx-auto mt-4 sm:mt-5"
+                    ></div>
+                  </header>
+
+                  <article
+                    class="mt-5 sm:mt-6 rounded-2xl bg-[#FDFDFD] border border-[#EEF2F9] shadow-[0_10px_30px_rgba(35,36,78,0.08)] overflow-clip"
+                  >
+                    <div
+                      class="manufacture-banner-surface px-5 sm:px-12 lg:px-14 py-5 sm:py-6 flex items-center gap-5 sm:gap-7"
+                    >
+                      <div
+                        data-testid="costing-variance-banner-placeholder"
+                        aria-hidden="true"
+                        class="w-21 h-18.5 sm:w-27 sm:h-23.75 shrink-0 rounded-xl bg-white shadow-[0_2px_10px_rgba(35,36,78,0.05)]"
+                      ></div>
+                      <h4
+                        class="font-inter font-bold text-[#23244E] text-[20px] sm:text-[25px] lg:text-[28px] leading-[1.16] tracking-[-0.02em] whitespace-pre-line"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.BANNER_TITLE'
+                            | translate
+                        }}
+                      </h4>
+                    </div>
+
+                    <div class="bg-white px-5 sm:px-8 pt-5 pb-5 sm:pb-6">
+                      <p
+                        id="costing-table-eyebrow"
+                        class="font-dm-sans font-semibold text-[#23244E] text-[10.5px] sm:text-[11px] leading-none tracking-[0.04em] uppercase"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.TABLE_EYEBROW'
+                            | translate
+                        }}
+                      </p>
+
+                      <div
+                        data-testid="costing-table-region"
+                        role="region"
+                        aria-labelledby="costing-table-eyebrow"
+                        [attr.tabindex]="activeTabId() === 'costing-variance' ? 0 : null"
+                        class="mt-4 sm:mt-5 overflow-x-auto overscroll-x-contain rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#23244E]"
+                      >
+                        <table
+                          data-testid="costing-comparison-table"
+                          class="w-full min-w-90 border-collapse text-left"
+                        >
+                          <caption class="sr-only">
+                            {{
+                              'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.TABLE_EYEBROW'
+                                | translate
+                            }}
+                          </caption>
+                          <thead>
+                            <tr class="border-b border-[#E2E6EE]">
+                              <th
+                                scope="col"
+                                class="py-2.5 pl-4 sm:pl-6 pr-3 font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[13px] leading-none"
+                              >
+                                {{
+                                  'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.COLUMNS.COMPONENT'
+                                    | translate
+                                }}
+                              </th>
+                              <th
+                                scope="col"
+                                class="w-23 sm:w-29 py-2.5 px-3 text-right font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[13px] leading-none whitespace-nowrap"
+                              >
+                                {{
+                                  'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.COLUMNS.STANDARD'
+                                    | translate
+                                }}
+                              </th>
+                              <th
+                                scope="col"
+                                class="w-23 sm:w-29 py-2.5 pl-3 pr-4 sm:pr-6 text-right font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[13px] leading-none whitespace-nowrap"
+                              >
+                                {{
+                                  'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.COLUMNS.ACTUAL'
+                                    | translate
+                                }}
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            @for (row of costingRows; track row.id) {
+                              <tr [attr.data-costing-row]="row.id" class="border-b border-[#E2E6EE]">
+                                <th
+                                  scope="row"
+                                  class="py-2.5 pl-4 sm:pl-6 pr-3 font-dm-sans font-normal text-[#23244E]/85 text-[11.5px] sm:text-[12.5px] leading-none"
+                                >
+                                  {{ row.componentKey | translate }}
+                                </th>
+                                <td
+                                  data-costing-standard
+                                  class="py-2.5 px-3 text-right font-dm-sans font-normal text-[#23244E]/85 text-[11.5px] sm:text-[12.5px] leading-none tabular-nums whitespace-nowrap"
+                                >
+                                  {{ row.standardKey | translate }}
+                                </td>
+                                <td
+                                  data-costing-actual
+                                  class="py-2.5 pl-3 pr-4 sm:pr-6 text-right font-dm-sans font-normal text-[#23244E]/85 text-[11.5px] sm:text-[12.5px] leading-none tabular-nums whitespace-nowrap"
+                                >
+                                  {{ row.actualKey | translate }}
+                                </td>
+                              </tr>
+                            }
+                          </tbody>
+                          <tfoot>
+                            <tr data-costing-row="total" class="border-b border-[#E2E6EE]">
+                              <th
+                                scope="row"
+                                class="py-2.5 pl-4 sm:pl-6 pr-3 font-dm-sans font-bold text-[#23244E] text-[11.5px] sm:text-[12.5px] leading-none"
+                              >
+                                {{
+                                  'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.ROWS.TOTAL.LABEL'
+                                    | translate
+                                }}
+                              </th>
+                              <td
+                                data-costing-standard
+                                class="py-2.5 px-3 text-right font-dm-sans font-bold text-[#23244E] text-[11.5px] sm:text-[12.5px] leading-none tabular-nums whitespace-nowrap"
+                              >
+                                {{
+                                  'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.ROWS.TOTAL.STANDARD'
+                                    | translate
+                                }}
+                              </td>
+                              <td
+                                data-costing-actual
+                                class="py-2.5 pl-3 pr-4 sm:pr-6 text-right font-dm-sans font-bold text-[#23244E] text-[11.5px] sm:text-[12.5px] leading-none tabular-nums whitespace-nowrap"
+                              >
+                                {{
+                                  'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.ROWS.TOTAL.ACTUAL'
+                                    | translate
+                                }}
+                              </td>
+                            </tr>
+                          </tfoot>
+                        </table>
+                      </div>
+
+                      <div
+                        class="mt-5 sm:mt-6 rounded-xl bg-[#FDFDFD] border border-[#EEF2F9] shadow-[0_6px_22px_rgba(35,36,78,0.08)] px-4 sm:px-6 py-3.5 sm:py-4"
+                      >
+                        <dl
+                          data-testid="costing-summary-metrics"
+                          class="flex flex-wrap items-start gap-x-10 sm:gap-x-14 gap-y-3"
+                        >
+                          @for (metric of costingSummaryMetrics; track metric.id) {
+                            <div [attr.data-costing-summary]="metric.id">
+                              <dt
+                                class="font-dm-sans font-normal text-[#595C78] text-[10.5px] sm:text-[11px] leading-tight"
+                              >
+                                {{ metric.labelKey | translate }}
+                              </dt>
+                              <dd
+                                class="mt-1 font-dm-sans font-bold text-[#23244E] text-[15px] sm:text-[17px] leading-[1.2] tracking-[-0.01em] tabular-nums"
+                              >
+                                {{ metric.valueKey | translate }}
+                              </dd>
+                            </div>
+                          }
+                        </dl>
+                      </div>
+
+                      <p
+                        data-testid="costing-variance-footnote"
+                        class="mt-5 sm:mt-6 font-dm-sans italic text-[#595C78] text-[9.5px] sm:text-[10px] leading-snug"
+                      >
+                        {{
+                          'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.COSTING_VARIANCE_PANEL.FOOTNOTE'
+                            | translate
+                        }}
+                      </p>
+                    </div>
+                  </article>
+
+                  <div
+                    class="manufacture-highlight-grid mt-7 sm:mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5"
+                  >
+                    @for (item of costingHighlights; track item.id) {
+                      <article
+                        [attr.data-costing-highlight-card]="item.id"
+                        class="manufacture-highlight-card rounded-2xl bg-[#FDFDFD] border border-[#F2F4F8] shadow-[0_8px_24px_rgba(35,36,78,0.07)] px-4 sm:px-4.5 pb-5 sm:pb-6 pt-0 flex flex-col items-center"
+                      >
+                        <h4
+                          class="min-w-[min(100%,136px)] sm:min-w-[min(100%,140px)] min-h-11 rounded-b-lg bg-[#FFEEEC] px-4 py-1.5 flex items-center justify-center text-center font-dm-sans font-semibold text-[#23244E] text-[12px] sm:text-[12.5px] leading-tight whitespace-pre-line"
+                        >
+                          {{ item.titleKey | translate }}
+                        </h4>
+                        <p
+                          class="mt-3.5 sm:mt-4 w-full font-dm-sans font-normal text-[#23244E]/85 text-[11px] sm:text-[11.5px] leading-[1.48] text-justify"
+                        >
+                          {{ item.descriptionKey | translate }}
+                        </p>
+                      </article>
+                    }
+                  </div>
+                }
+                @default {
+                <div class="py-12 text-center flex flex-col items-center">
+                  <span
+                    class="inline-flex items-center justify-center rounded-lg bg-[#E8F0FE] px-3 py-1 font-dm-sans font-semibold text-[#23244E] text-[12px] tabular-nums"
+                  >
+                    {{ tab.number }}
+                  </span>
+                  <h3
+                    class="mt-4 font-inter font-bold text-[#23244E] text-[22px] sm:text-[26px] leading-tight tracking-[-0.02em]"
+                  >
+                    {{ tab.titleKey | translate }}
+                  </h3>
+                  <p
+                    class="mt-2 font-dm-sans font-normal text-[#23244E]/80 text-[13px] sm:text-[14px] max-w-md"
+                  >
+                    {{ tab.subtitleKey | translate }}
+                  </p>
+                  <p class="mt-5 font-dm-sans text-[#595C78] text-[12.5px]">
+                    {{
+                      'MANUFACTURING_CONTROL_5.MANUFACTURE_SUBCOMP_1.PLACEHOLDER_NOTE' | translate
+                    }}
+                  </p>
+                </div>
+                }
+              }
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

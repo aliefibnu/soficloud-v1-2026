@@ -79,6 +79,13 @@ export const routes: Routes = [
       ),
   },
   {
+    path: 'fitur/kontrol-manufaktur',
+    loadComponent: () =>
+      import('../../pages/features/manufacturing-control-5/manufacturing-control-5').then(
+        (m) => m.ManufacturingControl5,
+      ),
+  },
+  {
     path: 'fitur/manajemen-pengadaan/lanjutan',
     loadComponent: () =>
       import('../../pages/features/procurement-management-3/procurement-subpage-3/procurement-subpage-3').then(
@@ -90,6 +97,13 @@ export const routes: Routes = [
     loadComponent: () =>
       import('../../pages/features/inventory-management-4/inventory-subpage-4/inventory-subpage-4').then(
         (m) => m.InventorySubpage4,
+      ),
+  },
+  {
+    path: 'fitur/kontrol-manufaktur/lanjutan',
+    loadComponent: () =>
+      import('../../pages/features/manufacturing-control-5/manufacturing-subpage-5/manufacturing-subpage-5').then(
+        (m) => m.ManufacturingSubpage5,
       ),
   },
 ];

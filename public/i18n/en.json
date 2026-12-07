@@ -2454,5 +2454,403 @@
         }
       }
     }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "Control Production",
+      "TITLE_LINE_2": "From Product Structure",
+      "TITLE_LINE_3": "To Actual Costs",
+      "TITLE_LINE_4": "",
+      "DESCRIPTION": "Manage the entire production process, from material planning and machine capacity to production quality and costs, in one integrated system with data that can be monitored and traced by every division.",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "MANUFACTURING & PRODUCTION CONTROL",
+      "ILLUSTRATION_ALT": "Illustration of SOFICloud industrial robot arm, conveyor belt with production boxes, and manufacturing gears"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "Production data carries\nimpact through to financial reports",
+      "SUBTITLE": "Demand, materials, production activities, inventory values, and costs stay connected through cross-departmental transactions.",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "Sales",
+          "DESCRIPTION": "Demand and fulfillment requirements"
+        },
+        "PROCUREMENT": {
+          "TITLE": "Procurement",
+          "DESCRIPTION": "Shortages and material purchasing"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "Inventory & Warehouse",
+          "DESCRIPTION": "Issue, return, WIP, and finished goods"
+        },
+        "QUALITY": {
+          "TITLE": "Quality",
+          "DESCRIPTION": "Inspection results, loss, and lots"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "Financial Management",
+          "DESCRIPTION": "Journals, valuation, COGS, and profitability"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "Production Control",
+      "TITLE_LINE_2": "Down to Every Detail",
+      "SUBTITLE": "Twelve core capabilities supporting PPIC, production, warehouse, quality, and cost accounting.",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing\nManagement",
+          "DESCRIPTION": "Define material structures, process stages, work centres, machines, times, and standard costs."
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "Version & Material\nSubstitution",
+          "DESCRIPTION": "Manage BOM versions, effective dates, unit conversions, and substitute material options."
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "SO Unplanned & Planning\nWizard",
+          "DESCRIPTION": "Group unscheduled demand and convert it into production plans and Manufacturing Orders."
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "Machine Capacity & Daily\nScheduling",
+          "DESCRIPTION": "Configure capacities, calendars, shifts, machines, daily quantities, and due dates."
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "Instant Material\nAvailability",
+          "DESCRIPTION": "Check BOM requirements with available, reserved, incoming, shortage, and substitute details."
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "Material Booking &\nProcurement",
+          "DESCRIPTION": "Reserve material needs per MO and route shortages directly into purchasing."
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "Manufacturing Order\nControl",
+          "DESCRIPTION": "Monitor production orders, routings, progress, planned versus actuals, and completion status."
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "Shop Floor & WIP\nTracking",
+          "DESCRIPTION": "Record material issues and returns, labor hours, output, and inter-process WIP movements."
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "Quality & Production Loss\nControl",
+          "DESCRIPTION": "Track good output, NG, rework, scrap, and losses throughout production."
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "Lot & Production\nTraceability",
+          "DESCRIPTION": "Trace relationships across raw materials, WIP, finished goods, and production lots."
+        },
+        "STANDARD_COST": {
+          "TITLE": "Standard Cost & Automatic\nJournal",
+          "DESCRIPTION": "Accumulate material, labor, and overhead into WIP and finished goods with automated journals."
+        },
+        "ACTUAL_COST": {
+          "TITLE": "Actual Cost & Variance\nAnalysis",
+          "DESCRIPTION": "Compare actual costs against standards and evaluate variances, COGS, and profitability."
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Production Integration and Control from\nPlanning to Profitability",
+      "DESCRIPTION": "SOFICloud integrates production processes from planning through quality and\ncost control to monitor outcomes and business profitability.",
+      "CTA_LEARN_MORE": "Learn More"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "Every Function Has Control\nEvery Team Shares One Reference",
+      "SUBTITLE": "From production master data to cost evaluation, choose the area you want to explore",
+      "TABS_ARIA_LABEL": "Manufacturing control areas",
+      "PLACEHOLDER_NOTE": "Detailed content for this area is coming soon.",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "Build a consistent production foundation"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "Turn demand into actionable production plans"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "Know what is ready and act on shortages"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "Track what truly happens on the shop floor"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "Control good output, loss, and product lineage"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "Trace costs through to profit impact"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "Build a Consistent Production Foundation",
+        "DESCRIPTION": "BOM and routing serve as a shared reference for material needs, work sequences, standard times, and\ncosting. Product structure changes remain traceable through versions and effective dates.",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "PRODUCT STRUCTURE EXAMPLE",
+        "FG_TITLE": "Wooden Table – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "Wood Plank",
+            "TYPE": "Raw Material"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "Table Legs",
+            "TYPE": "Raw Material"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "Paint & Packaging",
+            "TYPE": "Process Material"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "BOM + Routing + Work Centre + Standard Time form the basis for planning and costing",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "Structure & process",
+            "DESCRIPTION": "Organize raw materials (RM), work-in-process (WIP), semi-finished goods (SFG), and finished goods (FG). Define routing, work centres, machines, and standard times."
+          },
+          "VERSION_UOM": {
+            "TITLE": "Versions & units",
+            "DESCRIPTION": "Manage versioning, effective dates, and pcs, kg, meter, roll, pack, or carton conversions so requirements and usage follow the right basis."
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "Substitutes & costing",
+            "DESCRIPTION": "Define substitute materials and base cost parameters to support production planning and standard costing."
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "Turn Demand Into Actionable Production Plans",
+        "DESCRIPTION": "PPIC reviews unscheduled demand and organizes it into jobs per machine and\nshift. Capacity, calendars, and due dates help teams commit to executable plans.",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "SCHEDULE ILLUSTRATION / SHIFT 1",
+        "MACHINE_HEADER": "Machine / MO",
+        "DAYS": {
+          "MON": "Mon",
+          "TUE": "Tue",
+          "WED": "Wed",
+          "THU": "Thu",
+          "FRI": "Fri"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "Production",
+            "SR_RANGE": "Monday to Tuesday"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "Production",
+            "SR_RANGE": "Tuesday to Wednesday"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "Planned",
+            "SR_RANGE": "Thursday to Friday"
+          }
+        },
+        "FOOTNOTE": "MO-01 and MO-02: materials ready. MO-03: incoming, awaiting receipt and inspection before release",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "Demand & wizard",
+            "DESCRIPTION": "SO Unplanned gathers demand not yet scheduled. Proceed through Review Demand, Planning Setup, Daily Planning, then Confirm & Create MO."
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "Capacity & schedule",
+            "DESCRIPTION": "Set calendars, shifts, working hours, machines, and planned quantities. Multi-MO Gantt views highlight load and potential capacity clashes."
+          },
+          "RELEASE_MO": {
+            "TITLE": "Release MO",
+            "DESCRIPTION": "Review material readiness and capacity before releasing Manufacturing Orders. Distinguish draft plans from jobs ready for shop-floor execution."
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "Know What Is Ready. Act on Shortages.",
+        "DESCRIPTION": "Material readiness is evaluated against production needs. Warehouse balance, allocations for other orders, and\nincoming materials must be reviewed together before production begins.",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "READINESS EXAMPLE / ONE MATERIAL",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "Required",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "On hand",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "Reserved",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "Available",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "Incoming",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "Current shortage",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg. Once the incoming 25 kg is received and ready for use, the remaining 15 kg requirement is routed to procurement.",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "BOM-based\nrequirements",
+            "DESCRIPTION": "Calculate required quantities and run an instant material availability check without having to create a Sales Order first."
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "Clear\navailability",
+            "DESCRIPTION": "Distinguish on hand, reserved, available, incoming, shortage, and ready date. Incoming material is not yet stock ready for use."
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "Booking &\nprocurement",
+            "DESCRIPTION": "Reserve materials per MO, review suitable substitutes, and forward shortages to Purchase Requisitions and Purchase Orders."
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "Track What Truly Happens on the Shop Floor",
+        "DESCRIPTION": "Manufacturing Orders bring work plans onto the production floor. Per-process records connect\nmaterial usage, time, output, and job position through to finished goods.",
+        "BANNER_TITLE": "Track What Truly Happens\non the Shop Floor",
+        "PROGRESS_EYEBROW": "SCHEDULE ILLUSTRATION / SHIFT 1",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "Compare planned against actual and review MO status. Production complete is separated from delivery and billing so every status remains clear.",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "Actual material",
+            "DESCRIPTION": "Record material issues and returns as realized. Usage remains traceable back to production requirements and inventory transactions."
+          },
+          "ROUTING_WIP": {
+            "TITLE": "Routing & WIP",
+            "DESCRIPTION": "Follow activities by work centre, machine, and shift. Monitor WIP movement between processes, actual output, and actual time."
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "Progress &\ncompletion",
+            "DESCRIPTION": "Compare planned against actual and review MO status. Production complete is separated from delivery and billing so every status remains clear."
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "Control Good Output, Loss, and Product Lineage",
+        "DESCRIPTION": "Quality becomes part of every production record. Inspection results and lot history help teams\ntrace the materials used, the processes passed through, and the final output.",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "INSPECTION EXAMPLE / 100 UNITS",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "Good output",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "NG",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → Rework",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → Scrap",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01 and MO-02: materials ready. MO-03: incoming, awaiting receipt and inspection before release",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "Output & loss",
+            "DESCRIPTION": "Monitor good output, NG, rework, scrap, and production loss. Review results per machine, shift, or Manufacturing Order."
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "Quality checkpoint",
+            "DESCRIPTION": "Record inspections at relevant process stages so conforming output and jobs needing follow-up are clearly separated."
+          },
+          "LOT_BATCH": {
+            "TITLE": "Lot & batch",
+            "DESCRIPTION": "Trace relationships across raw material lots, WIP, and finished goods. This history supports root-cause tracking when quality issues arise."
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "Trace Costs Through to Profit Impact",
+        "DESCRIPTION": "Production costs move from standard to realized. Material, direct labour, and overhead\nare accumulated along the routing to form WIP and finished goods value.",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "COSTING EXAMPLE / ONE UNIT",
+        "COLUMNS": {
+          "COMPONENT": "Component",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "Total (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "Unfavourable variance",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "Actual gross profit",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "Compare planned against actual and review MO status. Production complete is separated from delivery and billing so every status remains clear.",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "Standard & cost\nroll-up",
+            "DESCRIPTION": "Define standard raw material, direct labour, and factory overhead. Current-stage costs add onto prior process value without recalculating cumulative totals."
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "Actual & journal",
+            "DESCRIPTION": "Actual material follows inventory transactions; labour and overhead come from direct entries or cost allocations. Production events automatically generate accounting journals."
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "Variance &\nprofitability",
+            "DESCRIPTION": "Compare standard against actual on the same output basis. Period reconciliation explains variances and their impact on COGS and product profit."
+          }
+        }
+      }
+    }
   }
 }

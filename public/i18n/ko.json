@@ -2458,5 +2458,403 @@
         }
       }
     }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "제품 구조부터",
+      "TITLE_LINE_2": "실제 원가까지",
+      "TITLE_LINE_3": "생산 공정을",
+      "TITLE_LINE_4": "완벽하게 통제",
+      "DESCRIPTION": "자재 계획과 설비 가동 능력부터 품질 및 제조 원가까지 전체 생산 공정을 하나의 통합 시스템에서 관리하며, 모든 부서가 데이터를 모니터링하고 추적할 수 있습니다.",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "제조 및 생산 관리",
+      "ILLUSTRATION_ALT": "SOFICloud 산업용 로봇 팔, 생산 상자가 놓인 컨베이어 벨트, 제조 톱니바퀴 일러스트"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "생산 데이터가 재무제표까지\n직접적인 영향을 전달합니다",
+      "SUBTITLE": "수요, 자재, 생산 활동, 재고 가치 및 원가는 부서 간 거래를 통해 항상 연결됩니다.",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "영업",
+          "DESCRIPTION": "수요 및 납품 충족 요건"
+        },
+        "PROCUREMENT": {
+          "TITLE": "구매",
+          "DESCRIPTION": "부족 자재 및 자재 구매"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "재고 및 창고",
+          "DESCRIPTION": "불출, 반품, 재공품(WIP), 완제품"
+        },
+        "QUALITY": {
+          "TITLE": "품질",
+          "DESCRIPTION": "검사 결과, 손실 및 로트"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "재무 관리",
+          "DESCRIPTION": "전표, 평가, 매출원가 및 수익성"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "세부 공정까지 빈틈없는",
+      "TITLE_LINE_2": "생산 관리",
+      "SUBTITLE": "생산계획(PPIC), 생산, 창고, 품질 및 원가 회계 업무를 지원하는 12가지 핵심 역량입니다.",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM 및\n라우팅 관리",
+          "DESCRIPTION": "자재 구조, 공정 단계, 작업장, 설비, 표준 시간 및 표준 원가를 설정합니다."
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "버전 및\n대체 자재 관리",
+          "DESCRIPTION": "BOM 버전, 유효 일자, 단위 환산 및 대체 자재 옵션을 체계적으로 관리합니다."
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "미계획 수주 및\n계획 마법사",
+          "DESCRIPTION": "미배정 수요를 묶어 생산 계획 및 제조 지시서(MO)로 신속하게 전환합니다."
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "설비 능력 및\n일일 스케줄링",
+          "DESCRIPTION": "가용 능력, 캘린더, 교대조, 설비, 일일 수량 및 납기일을 유연하게 조정합니다."
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "실시간 자재\n가용성 확인",
+          "DESCRIPTION": "가용 재고, 예약, 입고 예정, 부족분 및 대체 자재 정보를 바탕으로 BOM 소요량을 점검합니다."
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "자재 예약 및\n구매 연계",
+          "DESCRIPTION": "MO별로 소요 자재를 예약하고 부족분을 바로 구매 프로세스로 전달합니다."
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "제조 지시서(MO)\n통제",
+          "DESCRIPTION": "생산 오더, 공정, 진행률, 계획 대비 실적 및 완료 상태를 실시간으로 추적합니다."
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "현장 작업 및\n재공품(WIP) 추적",
+          "DESCRIPTION": "자재 불출 및 반납, 작업 시간, 산출량, 공정 간 재공품 이동을 기록합니다."
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "품질 및\n생산 손실 관리",
+          "DESCRIPTION": "양품 산출, 불량(NG), 재작업, 스크랩 및 생산 공정 중 손실을 모니터링합니다."
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "로트 및\n생산 이력 추적",
+          "DESCRIPTION": "원자재, 재공품, 완제품 및 생산 로트 간의 연결 관계를 정밀하게 추적합니다."
+        },
+        "STANDARD_COST": {
+          "TITLE": "표준 원가 및\n자동 전표",
+          "DESCRIPTION": "자재비, 노무비 및 경비를 재공품과 완제품으로 집계하고 관련 회계 전표를 자동 생성합니다."
+        },
+        "ACTUAL_COST": {
+          "TITLE": "실제 원가 및\n차이 분석",
+          "DESCRIPTION": "실제 원가와 표준 원가를 비교하여 원가 차이, 매출원가 및 수익성을 평가합니다."
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "생산 계획부터 수익성까지\n제조 공정의 통합과 통제",
+      "DESCRIPTION": "SOFICloud는 생산 계획부터 품질 및 원가 관리까지 제조 전 과정을 통합하여\n생산 성과와 비즈니스 수익성을 실시간으로 파악할 수 있습니다.",
+      "CTA_LEARN_MORE": "자세히 보기"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "모든 부서에 명확한 통제력을\n전체 팀에 하나의 기준을",
+      "SUBTITLE": "생산 기준 정보부터 원가 평가까지 살펴보고 싶은 영역을 선택하세요",
+      "TABS_ARIA_LABEL": "제조 통제 영역",
+      "PLACEHOLDER_NOTE": "이 영역의 상세 콘텐츠는 준비 중입니다.",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "일관된 생산 기준 정보 구축"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "수요를 실행 가능한 생산 계획으로 전환"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "준비된 자재를 파악하고 부족분에 즉시 대응"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "생산 현장의 실제 진행 상황을 실시간 모니터링"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "양품 산출, 손실 및 제품 이력을 체계적으로 통제"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "제조 원가부터 손익 영향까지 끝까지 추적"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "일관된 생산 기준 정보 구축",
+        "DESCRIPTION": "BOM과 라우팅은 자재 소요량, 작업 순서, 표준 시간 및 원가 계산의 공통 기준이 됩니다.\n제품 구조 변경 사항은 버전과 유효 기간으로 투명하게 추적할 수 있습니다.",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "제품 구조 예시",
+        "FG_TITLE": "원목 테이블 – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "목재 상판",
+            "TYPE": "원자재"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "테이블 다리",
+            "TYPE": "원자재"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "도료 및 포장재",
+            "TYPE": "공정 자재"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "조립 (Assembly)",
+          "PAINTING": "도장 (Painting)",
+          "PACKAGING": "포장 (Packaging)"
+        },
+        "FOOTNOTE": "BOM + 라우팅 + 작업장 + 표준 시간이 생산 계획과 원가 계산의 기준이 됩니다",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "구조 및 공정",
+            "DESCRIPTION": "원자재(RM), 재공품(WIP), 반제품(SFG), 완제품(FG)을 구성하고 라우팅, 작업장, 설비 및 표준 시간을 정의합니다."
+          },
+          "VERSION_UOM": {
+            "TITLE": "버전 및 단위",
+            "DESCRIPTION": "버전 관리, 유효 일자 및 pcs, kg, meter, roll, pack, carton 환산 단위를 관리하여 정확한 소요량과 사용량을 유지합니다."
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "대체 자재 및 원가",
+            "DESCRIPTION": "대체 자재와 기본 원가 파라미터를 설정하여 생산 계획과 표준 원가 산정을 지원합니다."
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "수요를 실행 가능한 생산 계획으로 전환",
+        "DESCRIPTION": "PPIC가 미배정 수요를 검토하고 설비 및 교대조별 작업으로 편성합니다.\n가동 능력, 캘린더, 납기일을 기반으로 실행 가능한 계획을 수립합니다.",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "일정 예시 / 1교대",
+        "MACHINE_HEADER": "설비 / MO",
+        "DAYS": {
+          "MON": "월",
+          "TUE": "화",
+          "WED": "수",
+          "THU": "목",
+          "FRI": "금"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "생산",
+            "SR_RANGE": "월요일부터 화요일"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "생산",
+            "SR_RANGE": "화요일부터 수요일"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "계획",
+            "SR_RANGE": "목요일부터 금요일"
+          }
+        },
+        "FOOTNOTE": "MO-01 및 MO-02: 자재 준비 완료. MO-03: 입고 예정, 릴리스 전 입고 및 검사 대기",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "수요 및 마법사",
+            "DESCRIPTION": "SO Unplanned에서 미배정 수요를 수집한 뒤 Review Demand, Planning Setup, Daily Planning, Confirm & Create MO 순으로 진행합니다."
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "능력 및 일정",
+            "DESCRIPTION": "캘린더, 교대조, 작업 시간, 설비 및 계획 수량을 설정합니다. 다중 MO 간트 차트로 부하와 잠재적 능력 충돌을 파악할 수 있습니다."
+          },
+          "RELEASE_MO": {
+            "TITLE": "MO 릴리스",
+            "DESCRIPTION": "제조 오더(MO)를 릴리스하기 전에 자재 준비 상태와 생산 능력을 검토하여 초안 계획과 실행 준비 작업을 명확히 구분합니다."
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "준비된 자재를 파악하고 부족분에 즉시 대응.",
+        "DESCRIPTION": "자재 준비 상태는 생산 소요량 기준으로 판단합니다. 창고 재고, 타 오더 배정 수량,\n입고 예정 자재를 생산 시작 전에 함께 확인해야 합니다.",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "준비 현황 예시 / 단일 자재",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "필요 수량",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "보유 재고",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "예약 수량",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "가용 수량",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "입고 예정",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "현재 부족량",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg. 입고 예정 25 kg이 입고되어 사용 가능해진 후 잔여 필요량 15 kg은 구매 부서로 후속 처리됩니다.",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "BOM 기반\n소요량 산출",
+            "DESCRIPTION": "Sales Order를 먼저 생성하지 않고도 필요 수량을 산출하고 즉시 자재 가용성 점검을 수행할 수 있습니다."
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "명확한\n가용성 구분",
+            "DESCRIPTION": "보유 재고, 예약, 가용, 입고 예정, 부족량, 준비 완료일을 구분합니다. 입고 예정 자재는 아직 즉시 사용 가능한 재고가 아닙니다."
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "예약 및\n구매 연계",
+            "DESCRIPTION": "MO별로 자재를 예약하고 적합한 대체 자재를 검토한 뒤, 부족 수량을 Purchase Requisition 및 Purchase Order로 전달합니다."
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "생산 현장의 실제 진행 상황을 실시간 모니터링",
+        "DESCRIPTION": "Manufacturing Order는 작업 계획을 생산 현장으로 전달합니다. 공정별 기록은\n자재 사용량, 작업 시간, 산출량, 작업 위치를 완제품 단계까지 하나로 연결합니다.",
+        "BANNER_TITLE": "생산 현장의 실제 진행\n상황을 실시간 모니터링",
+        "PROGRESS_EYEBROW": "일정 예시 / 1교대",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "계획 대비 실적을 비교하고 MO 상태를 검토합니다. Production complete는 출고 및 청구와 분리되어 모든 상태를 명확하게 파악할 수 있습니다.",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "실제 자재",
+            "DESCRIPTION": "실적에 따라 자재 불출(issue) 및 반납(return)을 기록합니다. 자재 사용 내역은 생산 소요량과 재고 거래까지 추적할 수 있습니다."
+          },
+          "ROUTING_WIP": {
+            "TITLE": "라우팅 및 WIP",
+            "DESCRIPTION": "워크센터, 설비, 교대조별 활동을 추적하고 공정 간 WIP 이동, 실제 산출량, 실제 작업 시간을 모니터링합니다."
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "진척 및\n완료 관리",
+            "DESCRIPTION": "계획 대비 실적을 비교하고 MO 상태를 검토합니다. Production complete는 출고 및 청구와 분리되어 모든 상태를 명확하게 파악할 수 있습니다."
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "양품 산출, 손실 및 제품 이력을 체계적으로 통제",
+        "DESCRIPTION": "품질은 생산 기록의 일부로 관리됩니다. 검사 결과와 로트 이력을 통해\n투입 자재, 거친 공정, 최종 산출 결과까지 일관되게 추적할 수 있습니다.",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "검사 결과 예시 / 100단위",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "양품（Good output）",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "불량（NG）",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → 재작업（Rework）",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → 폐기（Scrap）",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01 및 MO-02: 자재 준비 완료. MO-03: 입고 예정, 릴리스 전 입고 및 검사 대기",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "산출 및 손실",
+            "DESCRIPTION": "good output, NG, rework, scrap, production loss를 모니터링하고 설비, 교대조 또는 Manufacturing Order별로 결과를 검토합니다."
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "품질 점검 포인트",
+            "DESCRIPTION": "적절한 공정 단계에서 검사를 기록하여 양품 결과와 후속 조치가 필요한 작업을 명확히 구분합니다."
+          },
+          "LOT_BATCH": {
+            "TITLE": "로트 및 배치",
+            "DESCRIPTION": "원자재 로트, WIP, 완제품 간의 연관 이력을 추적하여 품질 문제가 발생했을 때 신속하게 원인을 역추적할 수 있습니다."
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "제조 원가부터 손익 영향까지 끝까지 추적",
+        "DESCRIPTION": "생산 원가는 표준 원가에서 실제 원가로 이어집니다. 자재비, 직접 노무비, 제조 간접비가\n공정 경로를 따라 누적되어 WIP 및 완제품 재고 가치를 형성합니다.",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "원가 계산 예시 / 1단위",
+        "COLUMNS": {
+          "COMPONENT": "원가 항목",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "합계 (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "불리한 차이（Unfavourable variance）",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "실제 매출총이익",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "계획 대비 실적을 비교하고 MO 상태를 검토합니다. Production complete는 출고 및 청구와 분리되어 모든 상태를 명확하게 파악할 수 있습니다.",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "표준 원가 및\n원가 롤업",
+            "DESCRIPTION": "표준 원자재비, 직접 노무비, 제조 간접비를 설정합니다. 현재 공정 원가는 누적 값을 다시 계산하지 않고 이전 공정 가치에 순차적으로 합산됩니다."
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "실적 및 회계 분개",
+            "DESCRIPTION": "실제 자재비는 재고 거래를 따르며 노무비와 간접비는 실적 입력 또는 배부에서 반영됩니다. 관련 생산 거래는 회계 전표로 자동 연결됩니다."
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "원가 차이 및\n수익성 분석",
+            "DESCRIPTION": "동일한 산출량 기준으로 표준과 실적을 비교하고, 기간 정산을 통해 원가 차이와 매출원가 및 제품 수익성에 미친 영향을 명확히 분석합니다."
+          }
+        }
+      }
+    }
   }
 }

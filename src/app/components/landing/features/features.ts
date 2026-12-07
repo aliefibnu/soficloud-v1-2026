@@ -271,6 +271,7 @@
         id: 5,
         titleKey: 'FEATURES.CARDS.MANUFACTURING.TITLE',
         descKey: 'FEATURES.CARDS.MANUFACTURING.DESC',
+        route: '/fitur/kontrol-manufaktur',
         topBg: 'linear-gradient(180deg, #FDF1F1 -5.61%, #F7BABB 111.68%)',
         domeBg: '#FBDADB',
         layers: [

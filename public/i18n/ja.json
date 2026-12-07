@@ -2463,5 +2463,403 @@
         }
       }
     }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "製品構成から",
+      "TITLE_LINE_2": "実際原価まで",
+      "TITLE_LINE_3": "生産プロセスを",
+      "TITLE_LINE_4": "一元管理",
+      "DESCRIPTION": "資材計画や設備能力から品質・製造原価まで、生産プロセス全体をひとつの統合システムで管理し、各部門がデータをリアルタイムに把握・追跡できます。",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "製造・生産管理",
+      "ILLUSTRATION_ALT": "SOFICloudの産業用ロボットアーム、製品箱が載ったコンベアベルト、製造歯車のイラスト"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "生産データが財務諸表まで\nシームレスに連動します",
+      "SUBTITLE": "需要、資材、生産実績、在庫評価額、原価は部門間の取引を通じて常に連携します。",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "販売",
+          "DESCRIPTION": "需要と出荷充足の要件"
+        },
+        "PROCUREMENT": {
+          "TITLE": "購買",
+          "DESCRIPTION": "不足資材と購買手配"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "在庫・倉庫",
+          "DESCRIPTION": "出庫、返品、仕掛品、完成品"
+        },
+        "QUALITY": {
+          "TITLE": "品質",
+          "DESCRIPTION": "検査結果、ロス、ロット管理"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "財務管理",
+          "DESCRIPTION": "仕訳、評価、売上原価、収益性"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "細部まで行き届く",
+      "TITLE_LINE_2": "生産コントロール",
+      "SUBTITLE": "生産管理（PPIC）、製造現場、倉庫、品質、原価計算を支える12の主要機能です。",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM・工程\n（ルーティング）管理",
+          "DESCRIPTION": "資材構成、工程段階、ワークセンター、設備、標準時間、標準原価を設定します。"
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "バージョン・\n代替資材管理",
+          "DESCRIPTION": "BOMバージョン、適用開始日、単位換算、代替資材の選択肢を一元管理します。"
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "未計画SO・\n生産計画ウィザード",
+          "DESCRIPTION": "未手配の受注需要を集約し、生産計画および製造指図書（MO）へ変換します。"
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "設備能力・\n日次スケジューリング",
+          "DESCRIPTION": "稼働能力、カレンダー、シフト、設備、日次生産数量、納期を柔軟に調整します。"
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "リアルタイム\n資材在庫確認",
+          "DESCRIPTION": "有効在庫、引当済、入荷予定、不足数、代替資材の状況からBOM所要量を即座に確認します。"
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "資材引当・\n購買連携",
+          "DESCRIPTION": "MOごとに所要資材を引き当て、不足分をそのまま購買依頼・発注プロセスへ引き継ぎます。"
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "製造指図書（MO）\nコントロール",
+          "DESCRIPTION": "製造指図、工程進捗、予定対実績、完了ステータスをリアルタイムに把握します。"
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "製造現場・\n仕掛品（WIP）追跡",
+          "DESCRIPTION": "資材出庫・返却、作業時間、出来高、工程間の仕掛品移動を正確に記録します。"
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "品質・\n製造ロス管理",
+          "DESCRIPTION": "良品数、不良（NG）、手直し、スクラップ、製造工程内のロスを継続的に監視します。"
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "ロット・生産\nトレーサビリティ",
+          "DESCRIPTION": "原材料、仕掛品、完成品、製造ロット間の紐づきを前後方向に追跡します。"
+        },
+        "STANDARD_COST": {
+          "TITLE": "標準原価・\n自動仕訳",
+          "DESCRIPTION": "材料費・労務費・製造間接費を仕掛品・完成品へ集計し、関連仕訳を自動生成します。"
+        },
+        "ACTUAL_COST": {
+          "TITLE": "実際原価・\n差異分析",
+          "DESCRIPTION": "実際原価と標準原価を比較し、原価差異、売上原価（COGS）、収益性を評価します。"
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "生産計画から収益性分析まで\n製造プロセスを一元統合",
+      "DESCRIPTION": "SOFICloudは生産計画から品質・原価管理までの製造プロセスを統合し、\n生産実績と事業の収益性を可視化します。",
+      "CTA_LEARN_MORE": "詳しく見る"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "各部門に確かな統制を\n全チームに共通の基準を",
+      "SUBTITLE": "生産マスターデータから原価評価まで、確認したい領域を選択してください",
+      "TABS_ARIA_LABEL": "製造コントロール領域",
+      "PLACEHOLDER_NOTE": "この領域の詳細コンテンツは現在準備中です。",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "一貫性のある生産基盤を構築"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "需要を実行可能な生産計画へ変換"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "準備済みの資材を把握し、不足へ迅速対応"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "製造現場のリアルな進捗を把握"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "良品数、ロス、製品履歴を管理"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "原価から利益への影響まで追跡"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "一貫性のある生産基盤を構築",
+        "DESCRIPTION": "BOMと工程（ルーティング）が資材所要量、作業順序、標準時間、原価計算の共通基準となります。\n製品構成の変更もバージョンと適用期間で追跡できます。",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "製品構成の例",
+        "FG_TITLE": "木製テーブル – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "木材板",
+            "TYPE": "原材料"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "テーブル脚",
+            "TYPE": "原材料"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "塗料・梱包材",
+            "TYPE": "工程資材"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "組立（Assembly）",
+          "PAINTING": "塗装（Painting）",
+          "PACKAGING": "梱包（Packaging）"
+        },
+        "FOOTNOTE": "BOM + 工程 + ワークセンター + 標準時間が生産計画と原価計算の基盤となります",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "構成とプロセス",
+            "DESCRIPTION": "原材料（RM）、仕掛品（WIP）、半製品（SFG）、完成品（FG）を整理し、工程、ワークセンター、設備、標準時間を設定します。"
+          },
+          "VERSION_UOM": {
+            "TITLE": "バージョンと単位",
+            "DESCRIPTION": "バージョン管理、適用開始日、pcs・kg・m・roll・pack・cartonの単位換算を一元管理し、正確な所要量算出を支えます。"
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "代替資材と原価",
+            "DESCRIPTION": "代替資材と基礎原価パラメータを定義し、生産計画と標準原価計算をサポートします。"
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "需要を実行可能な生産計画へ変換",
+        "DESCRIPTION": "PPICが未計画の需要を確認し、設備およびシフト単位の作業へと整理します。\n稼働能力、カレンダー、納期を踏まえ、実行可能な計画を策定できます。",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "スケジュール例 / シフト1",
+        "MACHINE_HEADER": "設備 / MO",
+        "DAYS": {
+          "MON": "月",
+          "TUE": "火",
+          "WED": "水",
+          "THU": "木",
+          "FRI": "金"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "生産中",
+            "SR_RANGE": "月曜から火曜"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "生産中",
+            "SR_RANGE": "火曜から水曜"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "計画中",
+            "SR_RANGE": "木曜から金曜"
+          }
+        },
+        "FOOTNOTE": "MO-01・MO-02：資材準備完了。MO-03：入荷予定（リリース前に受入・検査待ち）",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "需要とウィザード",
+            "DESCRIPTION": "SO Unplannedで未計画の需要を集約し、Review Demand、Planning Setup、Daily Planning、Confirm & Create MOの順で進めます。"
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "能力とスケジュール",
+            "DESCRIPTION": "カレンダー、シフト、稼働時間、設備、計画数量を設定。複数MOのガントチャートで負荷や能力競合を把握できます。"
+          },
+          "RELEASE_MO": {
+            "TITLE": "MOリリース",
+            "DESCRIPTION": "製造オーダー（MO）のリリース前に資材準備状況と稼働能力を確認し、下書き計画と実行可能作業を明確に区別します。"
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "準備済みの資材を把握し、不足へ迅速対応。",
+        "DESCRIPTION": "資材の準備状況は生産必要量に対して評価されます。倉庫在庫、他オーダーへの引当、\n入荷予定の資材を生産開始前にあわせて確認する必要があります。",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "準備状況の例 / 1資材あたり",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "必要量",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "手持ち在庫",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "引当済み",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "利用可能",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "入荷予定",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "現在の不足量",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg。入荷予定の25 kgが受入・使用可能になった後、残りの必要量15 kgは購買へ引き継がれます。",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "BOMに基づく\n必要量算出",
+            "DESCRIPTION": "Sales Orderを先に作成しなくても、必要数量を算出し、即座に資材在庫の引当可否チェックを実行できます。"
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "明確な\n在庫区分",
+            "DESCRIPTION": "手持ち、引当済み、利用可能、入荷予定、不足量、準備完了日を明確に区分。入荷予定資材はまだ使用可能在庫ではありません。"
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "引当と\n購買連携",
+            "DESCRIPTION": "MOごとに資材を引当予約し、適切な代替品を確認したうえで、不足分をPurchase RequisitionおよびPurchase Orderへ連携します。"
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "製造現場のリアルな進捗を把握",
+        "DESCRIPTION": "Manufacturing Orderにより作業計画が製造現場へ展開されます。工程ごとの実績記録が\n資材使用量、作業時間、出来高、仕掛状況を完成品まで一貫して結び付けます。",
+        "BANNER_TITLE": "製造現場のリアルな\n進捗を把握",
+        "PROGRESS_EYEBROW": "スケジュール例 / シフト1",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "計画と実績を比較してMOステータスを確認します。Production completeは出荷・請求と分離して管理されるため、各ステータスが明確に把握できます。",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "実績資材",
+            "DESCRIPTION": "実績に応じて資材の出庫（issue）および返却（return）を記録。使用量は生産所要量および在庫取引まで遡って追跡できます。"
+          },
+          "ROUTING_WIP": {
+            "TITLE": "工程とWIP",
+            "DESCRIPTION": "ワークセンター、設備、シフトごとの作業実績を追跡し、工程間のWIP移動、実績出来高、実績作業時間を把握します。"
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "進捗と\n完了管理",
+            "DESCRIPTION": "計画と実績を比較してMOステータスを確認します。Production completeは出荷・請求と分離して管理されるため、各ステータスが明確に把握できます。"
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "良品数、ロス、製品履歴を管理",
+        "DESCRIPTION": "品質検査は生産記録の一部として記録されます。検査結果とロット履歴により、\n使用資材、通過工程、最終成果まで一貫して追跡できます。",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "検査結果の例 / 100ユニットあたり",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "良品（Good output）",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "不良（NG）",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → 手直し（Rework）",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → 廃棄（Scrap）",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01・MO-02：資材準備完了。MO-03：入荷予定（リリース前に受入・検査待ち）",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "出来高とロス",
+            "DESCRIPTION": "good output、NG、rework、scrap、production lossを把握し、設備、シフト、Manufacturing Order単位で結果を確認できます。"
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "品質チェックポイント",
+            "DESCRIPTION": "関連する工程で検査結果を記録し、合格品と是正対応が必要な作業を明確に切り分けます。"
+          },
+          "LOT_BATCH": {
+            "TITLE": "ロットとバッチ",
+            "DESCRIPTION": "原材料ロット、WIP、完成品の関連性を追跡し、品質問題発生時の原因特定と影響範囲の特定に役立てます。"
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "原価から利益への影響まで追跡",
+        "DESCRIPTION": "製造原価は標準原価から実績原価へと推移します。材料費、直接労務費、製造間接費が\n工程（routing）に沿って累積され、WIPおよび完成品評価額を形成します。",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "原価計算の例 / 1ユニットあたり",
+        "COLUMNS": {
+          "COMPONENT": "原価要素",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "合計 (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "不利差異（Unfavourable variance）",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "実績売上総利益",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "計画と実績を比較してMOステータスを確認します。Production completeは出荷・請求と分離して管理されるため、各ステータスが明確に把握できます。",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "標準原価と\nコストロールアップ",
+            "DESCRIPTION": "標準原材料費、直接労務費、工場間接費を設定。当工程の原価は累積合計を再計算することなく前工程の評価額へ積み上げられます。"
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "実績と仕訳計上",
+            "DESCRIPTION": "実績材料費は在庫取引に連動し、労務費・間接費は実績入力や配賦計算から算出。関連する生産トランザクションから会計仕訳が生成されます。"
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "原価差異と\n収益性分析",
+            "DESCRIPTION": "同一出来高基準で標準と実績を比較し、期間調整（reconciliation）により差異の要因と売上原価（COGS）・製品利益への影響を明らかにします。"
+          }
+        }
+      }
+    }
   }
 }

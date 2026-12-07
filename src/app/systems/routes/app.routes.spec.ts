@@ -195,6 +195,19 @@ describe('app.routes', () => {
     expect(loadedComponent).toBeDefined();
   });
 
+  it('should include and lazy load the fitur/kontrol-manufaktur route', async () => {
+    const manufacturingControlRoute = routes.find(
+      (r: Route) => r.path === 'fitur/kontrol-manufaktur',
+    );
+    expect(manufacturingControlRoute).toBeDefined();
+    expect(manufacturingControlRoute?.loadComponent).toBeDefined();
+
+    const loadedComponent = await (
+      manufacturingControlRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
+
   it('should include the fitur/manajemen-pengadaan/lanjutan route', () => {
     const procurementSubpageRoute = routes.find(
       (r: Route) => r.path === 'fitur/manajemen-pengadaan/lanjutan',
@@ -222,6 +235,19 @@ describe('app.routes', () => {
 
     const loadedComponent = await (
       inventorySubpageRoute?.loadComponent as () => Promise<unknown>
+    )();
+    expect(loadedComponent).toBeDefined();
+  });
+
+  it('should include and lazy load the fitur/kontrol-manufaktur/lanjutan route', async () => {
+    const manufacturingSubpageRoute = routes.find(
+      (r: Route) => r.path === 'fitur/kontrol-manufaktur/lanjutan',
+    );
+    expect(manufacturingSubpageRoute).toBeDefined();
+    expect(manufacturingSubpageRoute?.loadComponent).toBeDefined();
+
+    const loadedComponent = await (
+      manufacturingSubpageRoute?.loadComponent as () => Promise<unknown>
     )();
     expect(loadedComponent).toBeDefined();
   });

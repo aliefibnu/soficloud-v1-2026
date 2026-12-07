@@ -20,6 +20,7 @@ describe('Features', () => {
           { path: 'fitur/manajemen-penjualan', component: Features },
           { path: 'fitur/manajemen-pengadaan', component: Features },
           { path: 'fitur/manajemen-persediaan', component: Features },
+          { path: 'fitur/kontrol-manufaktur', component: Features },
         ]),
         provideTranslateService({
           fallbackLang: 'id',
@@ -96,7 +97,7 @@ describe('Features', () => {
     expect(cardParagraphs.length).toBe(0);
   });
 
-  it('should link the first four feature cards to their pages and keep #contact anchor behavior for remaining cards', async () => {
+  it('should link the first five feature cards to their pages and keep #contact anchor behavior for remaining cards', async () => {
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
     const links = Array.from(compiled.querySelectorAll('article a')) as HTMLAnchorElement[];
@@ -130,12 +131,18 @@ describe('Features', () => {
     expect(router.url).toBe('/fitur/manajemen-persediaan');
     expect(anchorSpy).not.toHaveBeenCalled();
 
-    for (const link of links.slice(4)) {
+    expect(links[4].getAttribute('href')).toBe('/fitur/kontrol-manufaktur');
+    links[4].click();
+    await fixture.whenStable();
+    expect(router.url).toBe('/fitur/kontrol-manufaktur');
+    expect(anchorSpy).not.toHaveBeenCalled();
+
+    for (const link of links.slice(5)) {
       expect(link.getAttribute('href')).toBe('#contact');
     }
 
     const clickEvent = new MouseEvent('click', { bubbles: true, cancelable: true });
-    links[4].dispatchEvent(clickEvent);
+    links[5].dispatchEvent(clickEvent);
     expect(anchorSpy).toHaveBeenCalledWith('contact', clickEvent, true, true);
   });
 
