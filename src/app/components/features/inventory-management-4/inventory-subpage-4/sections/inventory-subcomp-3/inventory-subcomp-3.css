@@ -1,0 +1,87 @@
+.inventory-dashboard-header {
+  background-color: #ffffff;
+  border-block-end: 1px solid #eef1f7;
+  box-shadow: 0 10px 22px -12px rgba(35, 36, 78, 0.14);
+}
+
+.inventory-workload-card {
+  container: inventory-workload / inline-size;
+}
+
+.inventory-workload-row {
+  display: grid;
+  grid-template-columns: minmax(96px, 128px) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@container inventory-workload (inline-size < 260px) {
+  .inventory-workload-row {
+    grid-template-columns: 1fr;
+    row-gap: 0.375rem;
+  }
+}
+
+.workload-progress {
+  --progress-bar-radius: 1e5px;
+  --progress-bar-track: #e5e7eb;
+  --progress-bar-fill: linear-gradient(90deg, #0d9596 0%, #10bfc1 100%);
+
+  appearance: none;
+  display: block;
+  inline-size: 100%;
+  block-size: 0.5rem;
+  border: 0 solid;
+  border-radius: var(--progress-bar-radius);
+  background: var(--progress-bar-track);
+  overflow: clip;
+}
+
+.workload-progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+.workload-progress::-webkit-progress-value {
+  background: var(--progress-bar-fill);
+  border-radius: var(--progress-bar-radius);
+  transition: inline-size 0.3s ease;
+}
+
+.workload-progress::-moz-progress-bar {
+  background: var(--progress-bar-fill);
+  border-radius: var(--progress-bar-radius);
+  transition: inline-size 0.3s ease;
+}
+
+.exception-status-bar {
+  inline-size: 0.375rem;
+  min-block-size: 2rem;
+  border-radius: 9999px;
+  background-color: #1c73e8;
+}
+
+@media (forced-colors: active) {
+  .inventory-dashboard-board,
+  .inventory-kpi-card,
+  .inventory-workload-card,
+  .inventory-exception-card {
+    border: 1px solid CanvasText;
+  }
+
+  .workload-progress {
+    border: 1px solid CanvasText;
+    background: Canvas;
+  }
+
+  .workload-progress::-webkit-progress-value {
+    background: Highlight;
+  }
+
+  .workload-progress::-moz-progress-bar {
+    background: Highlight;
+  }
+
+  .exception-status-bar {
+    background-color: Highlight;
+  }
+}

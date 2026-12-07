@@ -1,0 +1,54 @@
+<section
+  id="further-control"
+  tabindex="-1"
+  aria-labelledby="further-control-heading"
+  class="mx-auto w-full max-w-7xl scroll-mt-12 px-4 py-8 focus:outline-none sm:scroll-mt-14 sm:px-6 sm:py-10 lg:scroll-mt-12 lg:px-8 lg:py-12"
+>
+  <header class="mx-auto max-w-4xl text-center">
+    <h2
+      id="further-control-heading"
+      class="font-inter text-[26px] leading-[1.2] font-bold tracking-[-0.02em] text-[#23244E] sm:text-[34px] lg:text-[42px]"
+    >
+      {{ 'INVENTORY_MANAGEMENT_4.FURTHER_CONTROL.TITLE' | translate }}
+    </h2>
+    <p
+      class="mx-auto mt-2.5 max-w-3xl font-dm-sans text-[14px] leading-[1.55] text-[#23244E] sm:mt-3 sm:text-[15.5px]"
+    >
+      {{ 'INVENTORY_MANAGEMENT_4.FURTHER_CONTROL.SUBTITLE' | translate }}
+    </p>
+  </header>
+
+  <div class="mt-8 grid grid-cols-1 gap-5 sm:mt-10 sm:gap-6 lg:mt-11 lg:grid-cols-2">
+    @for (item of capabilities; track item.id) {
+      <article
+        [attr.data-capability]="item.id"
+        class="further-control-card rounded-lg shadow-[0_3px_15px_rgba(0,0,0,0.08)]"
+      >
+        <div class="further-control-card-copy">
+          <h3
+            class="font-inter text-[21px] leading-[1.18] font-bold tracking-[-0.02em] whitespace-pre-line text-[#23244E] sm:text-[24px] xl:text-[26px]"
+          >
+            {{ translationKey(item.titleKey) | translate }}
+          </h3>
+          <p class="mt-2.5 text-[12px] leading-[1.45] text-[#23244E] sm:text-[12.5px]">
+            {{ translationKey(item.descriptionKey) | translate }}
+          </p>
+        </div>
+
+        <img
+          [ngSrc]="item.imageSrc"
+          [width]="item.imageWidth"
+          [height]="item.imageHeight"
+          [alt]="''"
+          aria-hidden="true"
+          draggable="false"
+          loading="lazy"
+          [style.--further-control-image-width]="item.illustrationWidth"
+          [style.--further-control-image-x]="item.offsetX"
+          [style.--further-control-image-y]="item.offsetY"
+          class="further-control-card-illustration pointer-events-none select-none"
+        />
+      </article>
+    }
+  </div>
+</section>

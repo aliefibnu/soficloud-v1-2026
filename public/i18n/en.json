@@ -856,21 +856,12 @@
       "COLUMN_2": {
         "TITLE": "COA Mapping & Posting",
         "SUBTITLE": "Transactions remain fully auditable back to source documents. Adjustments follow formal correction protocols with change trails and authorization.",
-        "ITEMS": [
-          "Journal",
-          "Trial Balance",
-          "General Ledger"
-        ]
+        "ITEMS": ["Journal", "Trial Balance", "General Ledger"]
       },
       "COLUMN_3": {
         "TITLE": "Financial Statements",
         "SUBTITLE": "Positive financial performance through revenue growth and operational cost efficiency.",
-        "ITEMS": [
-          "Profit & Loss",
-          "Balance Sheet",
-          "Cash Flow",
-          "Subledger AP / AR"
-        ]
+        "ITEMS": ["Profit & Loss", "Balance Sheet", "Cash Flow", "Subledger AP / AR"]
       },
       "DISCLAIMER_LABEL": "Important:",
       "DISCLAIMER_TEXT": "This workflow illustrates process and data relationships. Journal types, posting triggers, revenue/expense recognition milestones, and report formats are configured according to company accounting policies and implementation requirements."
@@ -883,34 +874,19 @@
           "TITLE": "OPERATIONAL",
           "SUBTITLE": "In Motion",
           "DESCRIPTION": "Open orders, outstanding procurement, goods receipts, inventory positions, material readiness, production progress, and project statuses.",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "FINANCIAL",
           "SUBTITLE": "Recorded",
           "DESCRIPTION": "Accounts receivable, payable, cash & bank, General Ledger, Trial Balance, Profit & Loss, Balance Sheet, and cash flow statements.",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "MANAGEMENT",
           "SUBTITLE": "Actionable Decisions",
           "DESCRIPTION": "Dashboards and analytics help interpret sales trends, manufacturing costs, budget vs. actual project performance, and transactions requiring management action.",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -1553,11 +1529,26 @@
         "HEADING": "Build selling prices with clearer cost and margin foundations",
         "DESCRIPTION": "Estimates connect directly with BOM and Routing so materials, production processes, and estimated COGS form the pricing basis before a quotation is issued.",
         "STEPS": {
-          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
-          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
-          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
-          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
-          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+          "INQUIRY": {
+            "TITLE": "Inquiry",
+            "SUBTITLE": "Requirement"
+          },
+          "BOM_ROUTING": {
+            "TITLE": "BOM & Routing",
+            "SUBTITLE": "Cost driver"
+          },
+          "ESTIMATED_COGS": {
+            "TITLE": "Estimated COGS",
+            "SUBTITLE": "Cost basis"
+          },
+          "SELLING_PRICE": {
+            "TITLE": "Selling Price",
+            "SUBTITLE": "Margin review"
+          },
+          "QUOTATION": {
+            "TITLE": "Quotation",
+            "SUBTITLE": "Customer offer"
+          }
         }
       },
       "FULFILLMENT": {
@@ -1566,11 +1557,26 @@
         "HEADING": "Customer demand becomes actionable input for inventory and production",
         "DESCRIPTION": "Available Finished Goods can be reserved right away. Shortages flow into SO Unplanned and continue to Production Planning and Manufacturing.",
         "STAGES": {
-          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
-          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
-          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
-          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
-          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+          "SALES_ORDER": {
+            "TITLE": "Sales Order",
+            "SUBTITLE": "Customer demand"
+          },
+          "FG_AVAILABLE": {
+            "TITLE": "FG Availability",
+            "SUBTITLE": "Stock check"
+          },
+          "RESERVE_FG": {
+            "TITLE": "Reserve FG",
+            "SUBTITLE": "Available"
+          },
+          "SO_UNPLANNED": {
+            "TITLE": "SO Unplanned",
+            "SUBTITLE": "Shortage"
+          },
+          "PRODUCTION": {
+            "TITLE": "Production",
+            "SUBTITLE": "Fulfill"
+          }
         }
       },
       "VISIBILITY": {
@@ -1582,9 +1588,18 @@
         "BOARD_ORDER_CODE": "SO-2609-0182",
         "BOARD_BADGE": "67% complete",
         "ROWS": {
-          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
-          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
-          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+          "ORDER": {
+            "LABEL": "Order",
+            "VALUE": "Confirmed"
+          },
+          "FULFILLMENT": {
+            "LABEL": "Fulfillment",
+            "VALUE": "In Production"
+          },
+          "FINANCIAL": {
+            "LABEL": "Financial",
+            "VALUE": "Not Invoiced"
+          }
         }
       }
     },
@@ -1597,19 +1612,71 @@
       "PREV_ARIA": "Previous pipeline stage",
       "NEXT_ARIA": "Next pipeline stage",
       "STAGES": {
-        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
-        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
-        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
-        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
-        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
-        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
-        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
-        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
-        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
-        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
-        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
-        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
-        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+        "STAGE_01": {
+          "NUMBER": "01",
+          "TITLE": "Customer Inquiry",
+          "SUBTITLE": "RFQ"
+        },
+        "STAGE_02": {
+          "NUMBER": "02",
+          "TITLE": "Cost Estimate",
+          "SUBTITLE": "COGS"
+        },
+        "STAGE_03": {
+          "NUMBER": "03",
+          "TITLE": "Quotation",
+          "SUBTITLE": "Offer"
+        },
+        "STAGE_04": {
+          "NUMBER": "04",
+          "TITLE": "Sales Order",
+          "SUBTITLE": "Demand"
+        },
+        "STAGE_05": {
+          "NUMBER": "05",
+          "TITLE": "Credit & Pricing",
+          "SUBTITLE": "Control"
+        },
+        "STAGE_06": {
+          "NUMBER": "06",
+          "TITLE": "FG Reservation",
+          "SUBTITLE": "Fulfill"
+        },
+        "STAGE_07": {
+          "NUMBER": "07",
+          "TITLE": "Production",
+          "SUBTITLE": "Shortage"
+        },
+        "STAGE_08": {
+          "NUMBER": "08",
+          "TITLE": "Logistics",
+          "SUBTITLE": "Container"
+        },
+        "STAGE_09": {
+          "NUMBER": "09",
+          "TITLE": "Packing List",
+          "SUBTITLE": "Shipment"
+        },
+        "STAGE_10": {
+          "NUMBER": "10",
+          "TITLE": "Delivery Order",
+          "SUBTITLE": "Delivery"
+        },
+        "STAGE_11": {
+          "NUMBER": "11",
+          "TITLE": "Sales Invoice",
+          "SUBTITLE": "Billing"
+        },
+        "STAGE_12": {
+          "NUMBER": "12",
+          "TITLE": "Receivable",
+          "SUBTITLE": "AR"
+        },
+        "STAGE_13": {
+          "NUMBER": "13",
+          "TITLE": "Payment",
+          "SUBTITLE": "Collected"
+        }
       }
     },
     "FUNCTIONAL_DEPTH": {
@@ -1668,22 +1735,52 @@
           "HEADING": "Customer demand flows directly into production planning.",
           "DESCRIPTION": "Available stock is reserved. Any shortage becomes an SO Unplanned order for Planning review before continuing to Manufacturing.",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Sales Order"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "FG Reservation"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "SO Unplanned"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         },
         "PACKING_TO_DELIVERY": {
           "HEADING": "Packing becomes the operational layer ahead of Delivery Order.",
           "DESCRIPTION": "Available stock is reserved. Any shortage becomes an SO Unplanned order for Planning review before continuing to Manufacturing.",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Logistics"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "Container"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "Packing List"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         }
       }
@@ -1702,40 +1799,88 @@
           "TAG": "ORDER",
           "TITLE": "Commercial",
           "METRICS": {
-            "M1": { "LABEL": "Order value", "VALUE": "Rp428 Jt" },
-            "M2": { "LABEL": "Price category", "VALUE": "Industrial A" },
-            "M3": { "LABEL": "Est. margin", "VALUE": "24.8%" },
-            "M4": { "LABEL": "Requested date", "VALUE": "18 Sep" }
+            "M1": {
+              "LABEL": "Order value",
+              "VALUE": "Rp428 Jt"
+            },
+            "M2": {
+              "LABEL": "Price category",
+              "VALUE": "Industrial A"
+            },
+            "M3": {
+              "LABEL": "Est. margin",
+              "VALUE": "24.8%"
+            },
+            "M4": {
+              "LABEL": "Requested date",
+              "VALUE": "18 Sep"
+            }
           }
         },
         "FULFILLMENT": {
           "TAG": "FULFILLMENT",
           "TITLE": "Inventory & Production",
           "METRICS": {
-            "M1": { "LABEL": "FG available", "VALUE": "18 unit" },
-            "M2": { "LABEL": "Reserved", "VALUE": "18 unit" },
-            "M3": { "LABEL": "Outstanding", "VALUE": "7 unit" },
-            "M4": { "LABEL": "Production", "VALUE": "In planning" }
+            "M1": {
+              "LABEL": "FG available",
+              "VALUE": "18 unit"
+            },
+            "M2": {
+              "LABEL": "Reserved",
+              "VALUE": "18 unit"
+            },
+            "M3": {
+              "LABEL": "Outstanding",
+              "VALUE": "7 unit"
+            },
+            "M4": {
+              "LABEL": "Production",
+              "VALUE": "In planning"
+            }
           }
         },
         "LOGISTICS": {
           "TAG": "LOGISTICS",
           "TITLE": "Shipment & Delivery",
           "METRICS": {
-            "M1": { "LABEL": "Packing", "VALUE": "Draft" },
-            "M2": { "LABEL": "Container", "VALUE": "1 × 20 FT" },
-            "M3": { "LABEL": "Shipment ref.", "VALUE": "Pending" },
-            "M4": { "LABEL": "Delivery", "VALUE": "Scheduled" }
+            "M1": {
+              "LABEL": "Packing",
+              "VALUE": "Draft"
+            },
+            "M2": {
+              "LABEL": "Container",
+              "VALUE": "1 × 20 FT"
+            },
+            "M3": {
+              "LABEL": "Shipment ref.",
+              "VALUE": "Pending"
+            },
+            "M4": {
+              "LABEL": "Delivery",
+              "VALUE": "Scheduled"
+            }
           }
         },
         "FINANCIAL": {
           "TAG": "FINANCIAL",
           "TITLE": "Billing & Collection",
           "METRICS": {
-            "M1": { "LABEL": "Invoice", "VALUE": "Not issued" },
-            "M2": { "LABEL": "Outstanding AR", "VALUE": "Rp0" },
-            "M3": { "LABEL": "Amount paid", "VALUE": "Prepaid 20%" },
-            "M4": { "LABEL": "Credit exposure", "VALUE": "Within limit" }
+            "M1": {
+              "LABEL": "Invoice",
+              "VALUE": "Not issued"
+            },
+            "M2": {
+              "LABEL": "Outstanding AR",
+              "VALUE": "Rp0"
+            },
+            "M3": {
+              "LABEL": "Amount paid",
+              "VALUE": "Prepaid 20%"
+            },
+            "M4": {
+              "LABEL": "Credit exposure",
+              "VALUE": "Within limit"
+            }
           }
         }
       }
@@ -2039,12 +2184,671 @@
           "DESCRIPTION": "Detects late entries in goods receipts and supplier documents."
         },
         "CARD_2": {
-          "TITLE": "Receivable & Payable",
-          "DESCRIPTION": "AR/AP Aging, Customer/Supplier Statements, and Due Date Analysis."
+          "DESCRIPTION": "Distinguishes operational delays from administrative delays."
         },
         "CARD_3": {
-          "TITLE": "Accounting Reports",
-          "DESCRIPTION": "General Ledger, Trial Balance, Journal Listing, and Account Movement."
+          "DESCRIPTION": "Provides objective data to evaluate process discipline and team workload."
+        }
+      }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "See how company purchasing is controlled from demand through payment.",
+      "DESCRIPTION": "Discuss MRP workflows, supplier sourcing, approvals, receiving, invoicing, and Procure-to-Pay Tracking with the SOFICloud team."
+    }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "Intelligent",
+      "TITLE_LINE_2": "Inventory Smarter",
+      "TITLE_LINE_3": "Warehouse",
+      "TITLE_LINE_4": "Full Stock Visibility",
+      "DESCRIPTION": "SOFICloud connects receiving, storage locations, stock availability, internal movements, picking, and shipments in one integrated, accurate, and traceable Inventory & Warehouse process.",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "Inventory & Warehouse Management",
+      "ILLUSTRATION_ALT": "SOFICloud inventory clipboard with stock boxes and a pencil"
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Inventory Visibility and Control in\nOne Integrated View",
+      "DESCRIPTION": "SOFICloud connects inventory processes from Receiving to Shipment, with visibility into\nitem locations, stock positions, workloads, and bottlenecks in one integrated view.",
+      "CTA_LEARN_MORE": "Learn More",
+      "CTA_SR_CONTEXT": "the inventory journey from receiving to shipment"
+    },
+    "SUBPAGE_4_SUBFOOTER": {
+      "TITLE": "See stock on hand, available, allocated,\nand its physical location in one system.",
+      "DESCRIPTION": "Discuss multi-warehouse, storage locations, barcode operations, allocation, transfers, stock counts,\nreplenishment, and movement tracking with the SOFICloud team."
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "Trace one item's journey from receiving\nthrough shipment",
+      "SUBTITLE": "Every movement carries its document reference, quantity, source location, destination location, and latest status.",
+      "JOURNEY_EYEBROW": "ITEM JOURNEY",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "Item journey steps from receiving through shipment",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "PO / Production", "DETAIL": "Source" },
+        "GOODS_RECEIPT": { "TITLE": "Goods Receipt", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "Warehouse", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "Storage", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "Internal Transfer", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "Allocation", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "Picking", "DETAIL": "Pending" },
+        "SHIPMENT_ISSUE": { "TITLE": "Shipment / Issue", "DETAIL": "Next" }
+      },
+      "SUMMARY_ARIA_LABEL": "Purchase, receipt, and payment summary",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "Purchase Requisition" },
+        "PO_VALUE": { "LABEL": "PO VALUE", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "RECEIVED", "VALUE": "100%" },
+        "PAID": { "LABEL": "PAID", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "Know exactly where every item is",
+      "SUBTITLE": "A tiered location structure helps warehouse teams understand item positions, quantity, availability, and the correct storage reference.",
+      "HEALTH_EYEBROW": "INVENTORY HEALTH",
+      "PERIOD": "September 2026",
+      "ACCURACY": "98.6% ACCURACY",
+      "TABLE_CAPTION": "Inventory health summary for September 2026",
+      "TABLE_COLUMNS": { "METRIC": "Metric", "VALUE": "Value" },
+      "METRICS": {
+        "ITEM": { "LABEL": "Item", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "On Hand", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "Allocated", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "Available", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "Last Movement", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "Reference", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "Item location path: Batam Main, Zone A, Rack R03, Level 02, Column 04, Shelf S02",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "Zone A",
+        "RACK_R03": "Rack R03",
+        "LEVEL_02": "Level 02",
+        "COLUMN_04": "Column 04",
+        "SHELF_S02": "Shelf S02"
+      }
+    },
+    "INVENTORY_SUBCOMP_3": {
+      "TITLE": "Stock position, workload, and exceptions in\none management view",
+      "SUBTITLE": "Management can review accuracy, incoming activity, pending picking, open transfers, and replenishment needs at a glance.",
+      "DASHBOARD_EYEBROW": "INVENTORY DASHBOARD",
+      "DASHBOARD_TITLE": "All Warehouse – July 2026",
+      "UPDATED_AT": "Update 08.30",
+      "KPIS_ARIA_LABEL": "Consolidated warehouse stock position and accuracy summary",
+      "KPIS": {
+        "TOTAL_STOCK_UNITS": {
+          "LABEL": "TOTAL STOCK UNITS",
+          "VALUE": "12,480",
+          "CAPTION": "Consolidated"
+        },
+        "ALLOCATED": {
+          "LABEL": "ALLOCATED",
+          "VALUE": "1,240",
+          "CAPTION": "Reserved demand"
+        },
+        "INCOMING": {
+          "LABEL": "INCOMING",
+          "VALUE": "860",
+          "CAPTION": "Open inbound"
+        },
+        "BELOW_MIN_STOCK": {
+          "LABEL": "BELOW MIN STOCK",
+          "VALUE": "320",
+          "CAPTION": "Action required"
+        },
+        "STOCK_ACCURACY": {
+          "LABEL": "STOCK ACCURACY",
+          "VALUE": "98.6%",
+          "CAPTION": "Latest count"
+        }
+      },
+      "WORKLOAD": {
+        "EYEBROW": "WAREHOUSE ACTIVITY",
+        "TITLE": "Current workload",
+        "LIST_ARIA_LABEL": "Current warehouse activity workload",
+        "ITEMS": {
+          "PENDING_RECEIVING": "Pending Receiving",
+          "PENDING_PICKING": "Pending Picking",
+          "OPEN_TRANSFER": "Open Transfer"
+        }
+      },
+      "EXCEPTIONS": {
+        "EYEBROW": "ATTENTION REQUIRED",
+        "TITLE": "Inventory exception",
+        "LIST_ARIA_LABEL": "Inventory exceptions requiring attention",
+        "ITEMS": {
+          "BELOW_MIN_STOCK": {
+            "TITLE": "320 items below minimum stock",
+            "ACTION": "Review replenishment"
+          },
+          "OPEN_ADJUSTMENT": {
+            "TITLE": "9 adjustment document open",
+            "ACTION": "Complete approval"
+          },
+          "SLOW_MOVING_ITEMS": {
+            "TITLE": "184 slow-moving items",
+            "ACTION": "Review analysis"
+          }
+        }
+      }
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "Four core strengths for controlling stock and warehouse operations",
+      "SUBTITLE": "Each capability shows stock position, physical location, warehouse activity, and the actions to take.",
+      "STOCK": {
+        "RIBBON_TITLE": "REAL-TIME INVENTORY VISIBILITY & CONTROL",
+        "RIBBON_TAG": "SEE",
+        "HEADING": "See actual stock before making operational decisions",
+        "DESCRIPTION": "Read stock position by warehouse, location, availability status, and incoming or outgoing requirements.",
+        "BOARD_EYEBROW": "STOCK POSITION",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "On Hand",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "Available",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "Allocated",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "Incoming",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "INTELLIGENT WAREHOUSE LOCATION MANAGEMENT",
+        "RIBBON_TAG": "LOCATED",
+        "HEADING": "Know an item's physical position down to its storage location",
+        "DESCRIPTION": "Warehouse structure can follow operational needs and support put-away, transfer, and picking.",
+        "FLOW_LABEL": "Warehouse location hierarchy",
+        "STEPS": {
+          "WAREHOUSE": "Warehouse",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "Rack",
+          "RACK_VALUE": "R03",
+          "LEVEL": "Level",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "Column",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "Shelf / Bin",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "TRACEABLE RECEIVING, PICKING & DELIVERY",
+        "RIBBON_TAG": "MOVE",
+        "HEADING": "Receiving, put-away, picking, and shipment move through one connected flow",
+        "DESCRIPTION": "Item barcodes, serial numbers, and storage locations help keep goods, quantities, and locations accurate.",
+        "FLOW_LABEL": "Warehouse goods movement flow",
+        "STAGES": {
+          "RECEIVING": "Receiving",
+          "RECEIVING_DETAIL": "Inbound",
+          "SCAN": "Scan",
+          "SCAN_DETAIL": "Identify",
+          "PUT_AWAY": "Put-away",
+          "PUT_AWAY_DETAIL": "Store",
+          "PICKING": "Picking",
+          "PICKING_DETAIL": "Prepare",
+          "SHIPMENT": "Shipment",
+          "SHIPMENT_DETAIL": "Outbound"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "TRACEABLE RECEIVING, PICKING & DELIVERY",
+        "RIBBON_TAG": "MOVE",
+        "HEADING": "Receiving, put-away, picking, and shipment move through one connected flow",
+        "DESCRIPTION": "Item barcodes, serial numbers, and storage locations help keep goods, quantities, and locations accurate.",
+        "BOARD_EYEBROW": "INVENTORY HEALTH",
+        "PERIOD": "September 2026",
+        "ACCURACY": "98.6% ACCURACY",
+        "METRICS": {
+          "BELOW_MINIMUM": "Below minimum stock",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "Slow-moving item",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "Open adjustment",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
+        }
+      }
+    },
+    "FURTHER_CONTROL": {
+      "TITLE": "Deeper Control for Every Item and Its Movement",
+      "SUBTITLE": "These ten capabilities answer four key questions: stock quantity, physical position, availability, and the transactions that change them.",
+      "CARDS": {
+        "MULTI_WAREHOUSE": {
+          "TITLE": "Multi-Warehouse & Multi-Location Inventory",
+          "DESCRIPTION": "Monitor stock by site, warehouse, and location in one consolidated stock position."
+        },
+        "ADVANCED_BIN": {
+          "TITLE": "Advanced Bin / Rack Location Management",
+          "DESCRIPTION": "Rack, level, column, and shelf/bin structures show each item's position precisely."
+        },
+        "BARCODE_DRIVEN": {
+          "TITLE": "Barcode-Driven Receiving, Put-Away & Picking",
+          "DESCRIPTION": "Scan items and storage locations to reduce errors in item, quantity, and location."
+        },
+        "SERIAL_NUMBER": {
+          "TITLE": "Serial Number Traceability",
+          "DESCRIPTION": "Record serial numbers to trace each unit from receiving through issue."
+        },
+        "AVAILABILITY": {
+          "TITLE": "Inventory Availability & Allocation Control",
+          "DESCRIPTION": "Clearly distinguish On Hand, Available, Reserved, Incoming, and Outstanding stock."
+        },
+        "MINIMUM_STOCK": {
+          "TITLE": "Minimum Stock & Replenishment Planning",
+          "DESCRIPTION": "Minimum stock highlights replenishment needs for follow-up by Procurement."
+        },
+        "STOCK_TRANSFER": {
+          "TITLE": "Stock Transfer & Internal Movement Control",
+          "DESCRIPTION": "Transfers between warehouses and storage locations have a clear document trail."
+        },
+        "CYCLE_COUNT": {
+          "TITLE": "Cycle Count, Stock Opname & Adjustment",
+          "DESCRIPTION": "Physical counts, variances, and adjustments preserve stock accuracy and correction history."
+        },
+        "INVENTORY_AGING": {
+          "TITLE": "Inventory Aging, Movement & Stock Analysis",
+          "DESCRIPTION": "Identify fast-, slow-, and non-moving stock, excess inventory, and actions to take."
+        },
+        "END_TO_END": {
+          "TITLE": "End-to-End Tracking & Warehouse Dashboard",
+          "DESCRIPTION": "Connect receiving, storage, transfer, allocation, picking, and shipment in one view."
+        }
+      }
+    }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "Control Production",
+      "TITLE_LINE_2": "From Product Structure",
+      "TITLE_LINE_3": "To Actual Costs",
+      "TITLE_LINE_4": "",
+      "DESCRIPTION": "Manage the entire production process, from material planning and machine capacity to production quality and costs, in one integrated system with data that can be monitored and traced by every division.",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "MANUFACTURING & PRODUCTION CONTROL",
+      "ILLUSTRATION_ALT": "Illustration of SOFICloud industrial robot arm, conveyor belt with production boxes, and manufacturing gears"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "Production data carries\nimpact through to financial reports",
+      "SUBTITLE": "Demand, materials, production activities, inventory values, and costs stay connected through cross-departmental transactions.",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "Sales",
+          "DESCRIPTION": "Demand and fulfillment requirements"
+        },
+        "PROCUREMENT": {
+          "TITLE": "Procurement",
+          "DESCRIPTION": "Shortages and material purchasing"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "Inventory & Warehouse",
+          "DESCRIPTION": "Issue, return, WIP, and finished goods"
+        },
+        "QUALITY": {
+          "TITLE": "Quality",
+          "DESCRIPTION": "Inspection results, loss, and lots"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "Financial Management",
+          "DESCRIPTION": "Journals, valuation, COGS, and profitability"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "Production Control",
+      "TITLE_LINE_2": "Down to Every Detail",
+      "SUBTITLE": "Twelve core capabilities supporting PPIC, production, warehouse, quality, and cost accounting.",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM & Routing\nManagement",
+          "DESCRIPTION": "Define material structures, process stages, work centres, machines, times, and standard costs."
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "Version & Material\nSubstitution",
+          "DESCRIPTION": "Manage BOM versions, effective dates, unit conversions, and substitute material options."
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "SO Unplanned & Planning\nWizard",
+          "DESCRIPTION": "Group unscheduled demand and convert it into production plans and Manufacturing Orders."
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "Machine Capacity & Daily\nScheduling",
+          "DESCRIPTION": "Configure capacities, calendars, shifts, machines, daily quantities, and due dates."
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "Instant Material\nAvailability",
+          "DESCRIPTION": "Check BOM requirements with available, reserved, incoming, shortage, and substitute details."
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "Material Booking &\nProcurement",
+          "DESCRIPTION": "Reserve material needs per MO and route shortages directly into purchasing."
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "Manufacturing Order\nControl",
+          "DESCRIPTION": "Monitor production orders, routings, progress, planned versus actuals, and completion status."
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "Shop Floor & WIP\nTracking",
+          "DESCRIPTION": "Record material issues and returns, labor hours, output, and inter-process WIP movements."
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "Quality & Production Loss\nControl",
+          "DESCRIPTION": "Track good output, NG, rework, scrap, and losses throughout production."
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "Lot & Production\nTraceability",
+          "DESCRIPTION": "Trace relationships across raw materials, WIP, finished goods, and production lots."
+        },
+        "STANDARD_COST": {
+          "TITLE": "Standard Cost & Automatic\nJournal",
+          "DESCRIPTION": "Accumulate material, labor, and overhead into WIP and finished goods with automated journals."
+        },
+        "ACTUAL_COST": {
+          "TITLE": "Actual Cost & Variance\nAnalysis",
+          "DESCRIPTION": "Compare actual costs against standards and evaluate variances, COGS, and profitability."
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "Production Integration and Control from\nPlanning to Profitability",
+      "DESCRIPTION": "SOFICloud integrates production processes from planning through quality and\ncost control to monitor outcomes and business profitability.",
+      "CTA_LEARN_MORE": "Learn More"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "Every Function Has Control\nEvery Team Shares One Reference",
+      "SUBTITLE": "From production master data to cost evaluation, choose the area you want to explore",
+      "TABS_ARIA_LABEL": "Manufacturing control areas",
+      "PLACEHOLDER_NOTE": "Detailed content for this area is coming soon.",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "Build a consistent production foundation"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "Turn demand into actionable production plans"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "Know what is ready and act on shortages"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "Track what truly happens on the shop floor"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "Control good output, loss, and product lineage"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "Trace costs through to profit impact"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "Build a Consistent Production Foundation",
+        "DESCRIPTION": "BOM and routing serve as a shared reference for material needs, work sequences, standard times, and\ncosting. Product structure changes remain traceable through versions and effective dates.",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "PRODUCT STRUCTURE EXAMPLE",
+        "FG_TITLE": "Wooden Table – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "Wood Plank",
+            "TYPE": "Raw Material"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "Table Legs",
+            "TYPE": "Raw Material"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "Paint & Packaging",
+            "TYPE": "Process Material"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "BOM + Routing + Work Centre + Standard Time form the basis for planning and costing",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "Structure & process",
+            "DESCRIPTION": "Organize raw materials (RM), work-in-process (WIP), semi-finished goods (SFG), and finished goods (FG). Define routing, work centres, machines, and standard times."
+          },
+          "VERSION_UOM": {
+            "TITLE": "Versions & units",
+            "DESCRIPTION": "Manage versioning, effective dates, and pcs, kg, meter, roll, pack, or carton conversions so requirements and usage follow the right basis."
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "Substitutes & costing",
+            "DESCRIPTION": "Define substitute materials and base cost parameters to support production planning and standard costing."
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "Turn Demand Into Actionable Production Plans",
+        "DESCRIPTION": "PPIC reviews unscheduled demand and organizes it into jobs per machine and\nshift. Capacity, calendars, and due dates help teams commit to executable plans.",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "SCHEDULE ILLUSTRATION / SHIFT 1",
+        "MACHINE_HEADER": "Machine / MO",
+        "DAYS": {
+          "MON": "Mon",
+          "TUE": "Tue",
+          "WED": "Wed",
+          "THU": "Thu",
+          "FRI": "Fri"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "Production",
+            "SR_RANGE": "Monday to Tuesday"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "Production",
+            "SR_RANGE": "Tuesday to Wednesday"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "Planned",
+            "SR_RANGE": "Thursday to Friday"
+          }
+        },
+        "FOOTNOTE": "MO-01 and MO-02: materials ready. MO-03: incoming, awaiting receipt and inspection before release",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "Demand & wizard",
+            "DESCRIPTION": "SO Unplanned gathers demand not yet scheduled. Proceed through Review Demand, Planning Setup, Daily Planning, then Confirm & Create MO."
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "Capacity & schedule",
+            "DESCRIPTION": "Set calendars, shifts, working hours, machines, and planned quantities. Multi-MO Gantt views highlight load and potential capacity clashes."
+          },
+          "RELEASE_MO": {
+            "TITLE": "Release MO",
+            "DESCRIPTION": "Review material readiness and capacity before releasing Manufacturing Orders. Distinguish draft plans from jobs ready for shop-floor execution."
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "Know What Is Ready. Act on Shortages.",
+        "DESCRIPTION": "Material readiness is evaluated against production needs. Warehouse balance, allocations for other orders, and\nincoming materials must be reviewed together before production begins.",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "READINESS EXAMPLE / ONE MATERIAL",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "Required",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "On hand",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "Reserved",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "Available",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "Incoming",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "Current shortage",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg. Once the incoming 25 kg is received and ready for use, the remaining 15 kg requirement is routed to procurement.",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "BOM-based\nrequirements",
+            "DESCRIPTION": "Calculate required quantities and run an instant material availability check without having to create a Sales Order first."
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "Clear\navailability",
+            "DESCRIPTION": "Distinguish on hand, reserved, available, incoming, shortage, and ready date. Incoming material is not yet stock ready for use."
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "Booking &\nprocurement",
+            "DESCRIPTION": "Reserve materials per MO, review suitable substitutes, and forward shortages to Purchase Requisitions and Purchase Orders."
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "Track What Truly Happens on the Shop Floor",
+        "DESCRIPTION": "Manufacturing Orders bring work plans onto the production floor. Per-process records connect\nmaterial usage, time, output, and job position through to finished goods.",
+        "BANNER_TITLE": "Track What Truly Happens\non the Shop Floor",
+        "PROGRESS_EYEBROW": "SCHEDULE ILLUSTRATION / SHIFT 1",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "Compare planned against actual and review MO status. Production complete is separated from delivery and billing so every status remains clear.",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "Actual material",
+            "DESCRIPTION": "Record material issues and returns as realized. Usage remains traceable back to production requirements and inventory transactions."
+          },
+          "ROUTING_WIP": {
+            "TITLE": "Routing & WIP",
+            "DESCRIPTION": "Follow activities by work centre, machine, and shift. Monitor WIP movement between processes, actual output, and actual time."
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "Progress &\ncompletion",
+            "DESCRIPTION": "Compare planned against actual and review MO status. Production complete is separated from delivery and billing so every status remains clear."
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "Control Good Output, Loss, and Product Lineage",
+        "DESCRIPTION": "Quality becomes part of every production record. Inspection results and lot history help teams\ntrace the materials used, the processes passed through, and the final output.",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "INSPECTION EXAMPLE / 100 UNITS",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "Good output",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "NG",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → Rework",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → Scrap",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01 and MO-02: materials ready. MO-03: incoming, awaiting receipt and inspection before release",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "Output & loss",
+            "DESCRIPTION": "Monitor good output, NG, rework, scrap, and production loss. Review results per machine, shift, or Manufacturing Order."
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "Quality checkpoint",
+            "DESCRIPTION": "Record inspections at relevant process stages so conforming output and jobs needing follow-up are clearly separated."
+          },
+          "LOT_BATCH": {
+            "TITLE": "Lot & batch",
+            "DESCRIPTION": "Trace relationships across raw material lots, WIP, and finished goods. This history supports root-cause tracking when quality issues arise."
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "Trace Costs Through to Profit Impact",
+        "DESCRIPTION": "Production costs move from standard to realized. Material, direct labour, and overhead\nare accumulated along the routing to form WIP and finished goods value.",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "COSTING EXAMPLE / ONE UNIT",
+        "COLUMNS": {
+          "COMPONENT": "Component",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "Total (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "Unfavourable variance",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "Actual gross profit",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "Compare planned against actual and review MO status. Production complete is separated from delivery and billing so every status remains clear.",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "Standard & cost\nroll-up",
+            "DESCRIPTION": "Define standard raw material, direct labour, and factory overhead. Current-stage costs add onto prior process value without recalculating cumulative totals."
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "Actual & journal",
+            "DESCRIPTION": "Actual material follows inventory transactions; labour and overhead come from direct entries or cost allocations. Production events automatically generate accounting journals."
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "Variance &\nprofitability",
+            "DESCRIPTION": "Compare standard against actual on the same output basis. Period reconciliation explains variances and their impact on COGS and product profit."
+          }
         }
       }
     }

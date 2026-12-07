@@ -865,12 +865,7 @@
       "COLUMN_3": {
         "TITLE": "재무 성과",
         "SUBTITLE": "매출 성장과 비용 효율화를 통한 건전한 재무 성과.",
-        "ITEMS": [
-          "손익계산서 (P&L)",
-          "재무상태표 (B/S)",
-          "현금흐름표",
-          "보조원장 (AP / AR)"
-        ]
+        "ITEMS": ["손익계산서 (P&L)", "재무상태표 (B/S)", "현금흐름표", "보조원장 (AP / AR)"]
       },
       "DISCLAIMER_LABEL": "중요 안내:",
       "DISCLAIMER_TEXT": "이 흐름은 비즈니스 프로세스와 데이터의 연계 구조를 나타냅니다. 분개 유형, 전기 시점, 수익/비용 인식 기준 및 보고서 양식은 기업의 회계 정책 및 도입 환경에 따라 맞춤 설정됩니다."
@@ -883,34 +878,19 @@
           "TITLE": "운영 부서",
           "SUBTITLE": "진행 중인 업무",
           "DESCRIPTION": "미결 주문, 미납 발주, 입고 현황, 재고 수량, 자재 준비율, 생산 진행률 및 프로젝트 상태를 신속히 파악.",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "재무 및 회계 부서",
           "SUBTITLE": "전기 완료된 내역",
           "DESCRIPTION": "매출채권, 매입채무, 현금 및 예금, 총계정원장, 시산표, 손익계산서, 재무상태표 및 현금흐름표 집계.",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "경영진",
           "SUBTITLE": "의사결정 필요 항목",
           "DESCRIPTION": "대시보드와 정밀 분석으로 매출 추이, 제조 원가, 프로젝트 예산 대비 실적, 집중 관리가 필요한 거래를 파악.",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -1553,11 +1533,26 @@
         "HEADING": "더 명확한 원가와 마진 근거로 판매 가격 수립",
         "DESCRIPTION": "견적은 BOM 및 Routing과 연결되어 자재, 생산 공정 및 추정 COGS를 기반으로 견적서 작성 전 가격 산정의 근거를 제공합니다.",
         "STEPS": {
-          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
-          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
-          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
-          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
-          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+          "INQUIRY": {
+            "TITLE": "Inquiry",
+            "SUBTITLE": "Requirement"
+          },
+          "BOM_ROUTING": {
+            "TITLE": "BOM & Routing",
+            "SUBTITLE": "Cost driver"
+          },
+          "ESTIMATED_COGS": {
+            "TITLE": "Estimated COGS",
+            "SUBTITLE": "Cost basis"
+          },
+          "SELLING_PRICE": {
+            "TITLE": "Selling Price",
+            "SUBTITLE": "Margin review"
+          },
+          "QUOTATION": {
+            "TITLE": "Quotation",
+            "SUBTITLE": "Customer offer"
+          }
         }
       },
       "FULFILLMENT": {
@@ -1566,11 +1561,26 @@
         "HEADING": "고객 수요가 재고와 생산을 위한 실질적 입력값으로 전환",
         "DESCRIPTION": "가용 완제품(Finished Goods)은 즉시 예약할 수 있습니다. 부족분은 SO Unplanned로 이동한 뒤 생산 계획 및 제조로 전달됩니다.",
         "STAGES": {
-          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
-          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
-          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
-          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
-          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+          "SALES_ORDER": {
+            "TITLE": "Sales Order",
+            "SUBTITLE": "Customer demand"
+          },
+          "FG_AVAILABLE": {
+            "TITLE": "FG Availability",
+            "SUBTITLE": "Stock check"
+          },
+          "RESERVE_FG": {
+            "TITLE": "Reserve FG",
+            "SUBTITLE": "Available"
+          },
+          "SO_UNPLANNED": {
+            "TITLE": "SO Unplanned",
+            "SUBTITLE": "Shortage"
+          },
+          "PRODUCTION": {
+            "TITLE": "Production",
+            "SUBTITLE": "Fulfill"
+          }
         }
       },
       "VISIBILITY": {
@@ -1582,9 +1592,18 @@
         "BOARD_ORDER_CODE": "SO-2609-0182",
         "BOARD_BADGE": "67% complete",
         "ROWS": {
-          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
-          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
-          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+          "ORDER": {
+            "LABEL": "Order",
+            "VALUE": "Confirmed"
+          },
+          "FULFILLMENT": {
+            "LABEL": "Fulfillment",
+            "VALUE": "In Production"
+          },
+          "FINANCIAL": {
+            "LABEL": "Financial",
+            "VALUE": "Not Invoiced"
+          }
         }
       }
     },
@@ -1597,19 +1616,71 @@
       "PREV_ARIA": "이전 파이프라인 단계",
       "NEXT_ARIA": "다음 파이프라인 단계",
       "STAGES": {
-        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
-        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
-        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
-        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
-        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
-        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
-        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
-        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
-        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
-        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
-        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
-        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
-        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+        "STAGE_01": {
+          "NUMBER": "01",
+          "TITLE": "Customer Inquiry",
+          "SUBTITLE": "RFQ"
+        },
+        "STAGE_02": {
+          "NUMBER": "02",
+          "TITLE": "Cost Estimate",
+          "SUBTITLE": "COGS"
+        },
+        "STAGE_03": {
+          "NUMBER": "03",
+          "TITLE": "Quotation",
+          "SUBTITLE": "Offer"
+        },
+        "STAGE_04": {
+          "NUMBER": "04",
+          "TITLE": "Sales Order",
+          "SUBTITLE": "Demand"
+        },
+        "STAGE_05": {
+          "NUMBER": "05",
+          "TITLE": "Credit & Pricing",
+          "SUBTITLE": "Control"
+        },
+        "STAGE_06": {
+          "NUMBER": "06",
+          "TITLE": "FG Reservation",
+          "SUBTITLE": "Fulfill"
+        },
+        "STAGE_07": {
+          "NUMBER": "07",
+          "TITLE": "Production",
+          "SUBTITLE": "Shortage"
+        },
+        "STAGE_08": {
+          "NUMBER": "08",
+          "TITLE": "Logistics",
+          "SUBTITLE": "Container"
+        },
+        "STAGE_09": {
+          "NUMBER": "09",
+          "TITLE": "Packing List",
+          "SUBTITLE": "Shipment"
+        },
+        "STAGE_10": {
+          "NUMBER": "10",
+          "TITLE": "Delivery Order",
+          "SUBTITLE": "Delivery"
+        },
+        "STAGE_11": {
+          "NUMBER": "11",
+          "TITLE": "Sales Invoice",
+          "SUBTITLE": "Billing"
+        },
+        "STAGE_12": {
+          "NUMBER": "12",
+          "TITLE": "Receivable",
+          "SUBTITLE": "AR"
+        },
+        "STAGE_13": {
+          "NUMBER": "13",
+          "TITLE": "Payment",
+          "SUBTITLE": "Collected"
+        }
       }
     },
     "FUNCTIONAL_DEPTH": {
@@ -1668,22 +1739,52 @@
           "HEADING": "고객 수요가 생산 계획으로 직접 유입됩니다.",
           "DESCRIPTION": "가용 재고는 예약되며, 부족 수량은 SO Unplanned로 전환되어 생산 계획 검토 후 제조로 전달됩니다.",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Sales Order"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "FG Reservation"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "SO Unplanned"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         },
         "PACKING_TO_DELIVERY": {
           "HEADING": "포장이 Delivery Order 이전의 운영 레이어가 됩니다.",
           "DESCRIPTION": "가용 재고는 예약되며, 부족 수량은 SO Unplanned로 전환되어 생산 계획 검토 후 제조로 전달됩니다.",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Logistics"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "Container"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "Packing List"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         }
       }
@@ -1702,40 +1803,88 @@
           "TAG": "ORDER",
           "TITLE": "Commercial",
           "METRICS": {
-            "M1": { "LABEL": "Order value", "VALUE": "Rp428 Jt" },
-            "M2": { "LABEL": "Price category", "VALUE": "Industrial A" },
-            "M3": { "LABEL": "Est. margin", "VALUE": "24.8%" },
-            "M4": { "LABEL": "Requested date", "VALUE": "18 Sep" }
+            "M1": {
+              "LABEL": "Order value",
+              "VALUE": "Rp428 Jt"
+            },
+            "M2": {
+              "LABEL": "Price category",
+              "VALUE": "Industrial A"
+            },
+            "M3": {
+              "LABEL": "Est. margin",
+              "VALUE": "24.8%"
+            },
+            "M4": {
+              "LABEL": "Requested date",
+              "VALUE": "18 Sep"
+            }
           }
         },
         "FULFILLMENT": {
           "TAG": "FULFILLMENT",
           "TITLE": "Inventory & Production",
           "METRICS": {
-            "M1": { "LABEL": "FG available", "VALUE": "18 unit" },
-            "M2": { "LABEL": "Reserved", "VALUE": "18 unit" },
-            "M3": { "LABEL": "Outstanding", "VALUE": "7 unit" },
-            "M4": { "LABEL": "Production", "VALUE": "In planning" }
+            "M1": {
+              "LABEL": "FG available",
+              "VALUE": "18 unit"
+            },
+            "M2": {
+              "LABEL": "Reserved",
+              "VALUE": "18 unit"
+            },
+            "M3": {
+              "LABEL": "Outstanding",
+              "VALUE": "7 unit"
+            },
+            "M4": {
+              "LABEL": "Production",
+              "VALUE": "In planning"
+            }
           }
         },
         "LOGISTICS": {
           "TAG": "LOGISTICS",
           "TITLE": "Shipment & Delivery",
           "METRICS": {
-            "M1": { "LABEL": "Packing", "VALUE": "Draft" },
-            "M2": { "LABEL": "Container", "VALUE": "1 × 20 FT" },
-            "M3": { "LABEL": "Shipment ref.", "VALUE": "Pending" },
-            "M4": { "LABEL": "Delivery", "VALUE": "Scheduled" }
+            "M1": {
+              "LABEL": "Packing",
+              "VALUE": "Draft"
+            },
+            "M2": {
+              "LABEL": "Container",
+              "VALUE": "1 × 20 FT"
+            },
+            "M3": {
+              "LABEL": "Shipment ref.",
+              "VALUE": "Pending"
+            },
+            "M4": {
+              "LABEL": "Delivery",
+              "VALUE": "Scheduled"
+            }
           }
         },
         "FINANCIAL": {
           "TAG": "FINANCIAL",
           "TITLE": "Billing & Collection",
           "METRICS": {
-            "M1": { "LABEL": "Invoice", "VALUE": "Not issued" },
-            "M2": { "LABEL": "Outstanding AR", "VALUE": "Rp0" },
-            "M3": { "LABEL": "Amount paid", "VALUE": "Prepaid 20%" },
-            "M4": { "LABEL": "Credit exposure", "VALUE": "Within limit" }
+            "M1": {
+              "LABEL": "Invoice",
+              "VALUE": "Not issued"
+            },
+            "M2": {
+              "LABEL": "Outstanding AR",
+              "VALUE": "Rp0"
+            },
+            "M3": {
+              "LABEL": "Amount paid",
+              "VALUE": "Prepaid 20%"
+            },
+            "M4": {
+              "LABEL": "Credit exposure",
+              "VALUE": "Within limit"
+            }
           }
         }
       }
@@ -2039,12 +2188,671 @@
           "DESCRIPTION": "입고 검수 및 공급업체 문서의 지연 입력을 감지합니다."
         },
         "CARD_2": {
-          "TITLE": "매출채권 및 매입채무",
-          "DESCRIPTION": "AR/AP 연령 분석, 거래처 명세서 및 만기일 분석을 제공합니다."
+          "DESCRIPTION": "운영 지연과 행정 지연을 구분합니다."
         },
         "CARD_3": {
-          "TITLE": "회계 리포트",
-          "DESCRIPTION": "총계정원장, 시산표, 분개장 및 계정 변동 내역을 지원합니다."
+          "DESCRIPTION": "프로세스 준수와 팀 업무량을 평가할 객관적인 데이터를 제공합니다."
+        }
+      }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "수요부터 결제까지 기업 구매가 어떻게 관리되는지 확인해 보세요.",
+      "DESCRIPTION": "MRP, 공급업체 소싱, 승인, 입고, 송장, Procure-to-Pay Tracking 흐름을 SOFICloud 팀과 논의해 보세요."
+    }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "지능형 재고 관리",
+      "TITLE_LINE_2": "더 스마트한 창고",
+      "TITLE_LINE_3": "전체 재고",
+      "TITLE_LINE_4": "실시간 가시성",
+      "DESCRIPTION": "SOFICloud는 입고, 보관 위치, 재고 현황, 내부 이동, 피킹, 출하를 하나의 통합되고 정확하며 추적 가능한 재고 및 창고 프로세스로 연결합니다.",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "재고 및 창고 관리",
+      "ILLUSTRATION_ALT": "SOFICloud 재고 체크리스트, 재고 상자, 연필 일러스트"
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "하나의 통합 화면에서 확인하는\n재고 가시성과 관리",
+      "DESCRIPTION": "SOFICloud는 입고부터 출하까지 재고 프로세스를 연결해 상품 위치, 재고 현황, 업무량과 문제를 하나의 통합 화면에서 확인할 수 있도록 합니다.",
+      "CTA_LEARN_MORE": "자세히 알아보기",
+      "CTA_SR_CONTEXT": "입고부터 출하까지의 재고 여정"
+    },
+    "SUBPAGE_4_SUBFOOTER": {
+      "TITLE": "보유 재고, 가용 재고, 할당 재고와\n실제 보관 위치를 하나의 시스템에서 확인하세요.",
+      "DESCRIPTION": "다중 창고, 보관 위치, 바코드 운영, 할당, 이동, 재고 실사,\n보충 및 이동 추적을 SOFICloud 팀과 함께 논의해 보세요."
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "입고부터 출하까지\n개별 품목의 이동을 추적하세요",
+      "SUBTITLE": "각 이동의 문서 참조, 수량, 출발 위치, 도착 위치와 최신 상태를 확인할 수 있습니다.",
+      "JOURNEY_EYEBROW": "품목 이동 경로",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "입고부터 출하까지 품목 이동 단계",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "발주 / 생산", "DETAIL": "출처" },
+        "GOODS_RECEIPT": { "TITLE": "입고", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "창고", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "보관 위치", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "창고 내 이동", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "할당", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "피킹", "DETAIL": "대기 중" },
+        "SHIPMENT_ISSUE": { "TITLE": "출하 / 출고", "DETAIL": "다음 단계" }
+      },
+      "SUMMARY_ARIA_LABEL": "발주, 입고 및 결제 요약",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "구매 요청" },
+        "PO_VALUE": { "LABEL": "발주 금액", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "입고 완료", "VALUE": "100%" },
+        "PAID": { "LABEL": "결제 완료", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "모든 품목의 위치를 정확히 확인하세요",
+      "SUBTITLE": "계층형 위치 구조를 통해 창고 팀은 품목 위치, 수량, 가용성 및 정확한 보관 위치를 파악할 수 있습니다.",
+      "HEALTH_EYEBROW": "재고 현황",
+      "PERIOD": "2026년 9월",
+      "ACCURACY": "정확도 98.6%",
+      "TABLE_CAPTION": "2026년 9월 재고 현황 요약",
+      "TABLE_COLUMNS": { "METRIC": "항목", "VALUE": "값" },
+      "METRICS": {
+        "ITEM": { "LABEL": "품목", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "보유 재고", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "할당됨", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "사용 가능", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "최근 이동", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "참조 정보", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "품목 보관 위치 경로: Batam Main, Zone A, Rack R03, Level 02, Column 04, Shelf S02",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "Zone A",
+        "RACK_R03": "Rack R03",
+        "LEVEL_02": "Level 02",
+        "COLUMN_04": "Column 04",
+        "SHELF_S02": "Shelf S02"
+      }
+    },
+    "INVENTORY_SUBCOMP_3": {
+      "TITLE": "재고 현황, 작업량, 예외 사항을\n하나의 관리 뷰에서 확인하세요",
+      "SUBTITLE": "관리자는 재고 정확도, 입고 예정 활동, 피킹 대기, 미완료 이동 및 보충 필요량을 한눈에 파악할 수 있습니다.",
+      "DASHBOARD_EYEBROW": "재고 대시보드",
+      "DASHBOARD_TITLE": "전체 창고 – 2026년 7월",
+      "UPDATED_AT": "업데이트 08:30",
+      "KPIS_ARIA_LABEL": "전체 창고 재고 현황 및 정확도 요약",
+      "KPIS": {
+        "TOTAL_STOCK_UNITS": {
+          "LABEL": "총 재고 수량",
+          "VALUE": "12,480",
+          "CAPTION": "통합 기준"
+        },
+        "ALLOCATED": {
+          "LABEL": "할당됨",
+          "VALUE": "1,240",
+          "CAPTION": "예약 수요"
+        },
+        "INCOMING": {
+          "LABEL": "입고 예정",
+          "VALUE": "860",
+          "CAPTION": "미입고 물량"
+        },
+        "BELOW_MIN_STOCK": {
+          "LABEL": "최소 재고 미만",
+          "VALUE": "320",
+          "CAPTION": "조치 필요"
+        },
+        "STOCK_ACCURACY": {
+          "LABEL": "재고 정확도",
+          "VALUE": "98.6%",
+          "CAPTION": "최근 실사"
+        }
+      },
+      "WORKLOAD": {
+        "EYEBROW": "창고 활동",
+        "TITLE": "현재 작업량",
+        "LIST_ARIA_LABEL": "현재 창고 작업량 목록",
+        "ITEMS": {
+          "PENDING_RECEIVING": "입고 대기",
+          "PENDING_PICKING": "피킹 대기",
+          "OPEN_TRANSFER": "진행 중인 이동"
+        }
+      },
+      "EXCEPTIONS": {
+        "EYEBROW": "확인 필요",
+        "TITLE": "재고 예외 사항",
+        "LIST_ARIA_LABEL": "확인이 필요한 재고 예외 목록",
+        "ITEMS": {
+          "BELOW_MIN_STOCK": {
+            "TITLE": "최소 재고 미만 품목 320건",
+            "ACTION": "보충 검토"
+          },
+          "OPEN_ADJUSTMENT": {
+            "TITLE": "미승인 재고 조정 문서 9건",
+            "ACTION": "승인 완료"
+          },
+          "SLOW_MOVING_ITEMS": {
+            "TITLE": "저회전 품목 184건",
+            "ACTION": "분석 검토"
+          }
+        }
+      }
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "재고와 창고 관리를 위한 네 가지 핵심 강점",
+      "SUBTITLE": "각 기능에서 재고 현황, 실제 보관 위치, 창고 작업 및 필요한 조치를 확인할 수 있습니다.",
+      "STOCK": {
+        "RIBBON_TITLE": "실시간 재고 가시성 및 관리",
+        "RIBBON_TAG": "확인",
+        "HEADING": "운영 결정을 내리기 전에 실제 재고를 확인하세요",
+        "DESCRIPTION": "창고, 위치, 사용 가능 상태, 입고 및 출고 요구사항별 재고 현황을 확인할 수 있습니다.",
+        "BOARD_EYEBROW": "재고 현황",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "보유 재고",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "사용 가능",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "할당됨",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "입고 예정",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "지능형 창고 위치 관리",
+        "RIBBON_TAG": "위치",
+        "HEADING": "보관 위치까지 상품의 실제 위치를 확인하세요",
+        "DESCRIPTION": "창고 구조를 운영에 맞게 설정하여 적치, 이동 및 피킹을 지원합니다.",
+        "FLOW_LABEL": "창고 위치 계층",
+        "STEPS": {
+          "WAREHOUSE": "창고",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "랙",
+          "RACK_VALUE": "R03",
+          "LEVEL": "단",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "열",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "선반 / 빈",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "추적 가능한 입고, 피킹 및 배송",
+        "RIBBON_TAG": "이동",
+        "HEADING": "입고, 적치, 피킹 및 배송을 하나의 흐름으로 관리합니다",
+        "DESCRIPTION": "품목 바코드, 일련번호 및 보관 위치로 상품, 수량, 위치의 정확성을 유지합니다.",
+        "FLOW_LABEL": "창고 상품 이동 흐름",
+        "STAGES": {
+          "RECEIVING": "입고",
+          "RECEIVING_DETAIL": "입고처리",
+          "SCAN": "스캔",
+          "SCAN_DETAIL": "식별",
+          "PUT_AWAY": "적치",
+          "PUT_AWAY_DETAIL": "보관",
+          "PICKING": "피킹",
+          "PICKING_DETAIL": "준비",
+          "SHIPMENT": "배송",
+          "SHIPMENT_DETAIL": "출고"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "추적 가능한 입고, 피킹 및 배송",
+        "RIBBON_TAG": "이동",
+        "HEADING": "입고, 적치, 피킹 및 배송을 하나의 흐름으로 관리합니다",
+        "DESCRIPTION": "품목 바코드, 일련번호 및 보관 위치로 상품, 수량, 위치의 정확성을 유지합니다.",
+        "BOARD_EYEBROW": "재고 건전성",
+        "PERIOD": "2026년 9월",
+        "ACCURACY": "정확도 98.6%",
+        "METRICS": {
+          "BELOW_MINIMUM": "최소 재고 미달",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "저회전 품목",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "미결 조정",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
+        }
+      }
+    },
+    "FURTHER_CONTROL": {
+      "TITLE": "모든 품목과 이동을 더욱 세밀하게 관리",
+      "SUBTITLE": "10가지 기능으로 재고 수량, 실제 위치, 가용성, 그리고 이를 변경하는 거래를 파악합니다.",
+      "CARDS": {
+        "MULTI_WAREHOUSE": {
+          "TITLE": "다중 창고 및 다중 위치 재고",
+          "DESCRIPTION": "사이트, 창고 및 위치별 재고를 통합된 현황으로 모니터링합니다."
+        },
+        "ADVANCED_BIN": {
+          "TITLE": "고급 빈 / 랙 위치 관리",
+          "DESCRIPTION": "랙, 레벨, 열, 선반/빈 구조로 상품의 위치를 정확하게 확인합니다."
+        },
+        "BARCODE_DRIVEN": {
+          "TITLE": "바코드 기반 입고, 적치 및 피킹",
+          "DESCRIPTION": "품목과 보관 위치를 스캔하여 품목, 수량 및 위치 오류를 줄입니다."
+        },
+        "SERIAL_NUMBER": {
+          "TITLE": "일련번호 추적",
+          "DESCRIPTION": "입고부터 출고까지 일련번호를 통해 각 단위의 이력을 추적합니다."
+        },
+        "AVAILABILITY": {
+          "TITLE": "재고 가용성 및 할당 관리",
+          "DESCRIPTION": "보유, 사용 가능, 예약, 입고 예정 및 미처리 재고를 명확히 구분합니다."
+        },
+        "MINIMUM_STOCK": {
+          "TITLE": "최소 재고 및 보충 계획",
+          "DESCRIPTION": "최소 재고 기준으로 보충 필요를 파악해 구매 프로세스로 전달합니다."
+        },
+        "STOCK_TRANSFER": {
+          "TITLE": "재고 이동 및 내부 이동 관리",
+          "DESCRIPTION": "창고와 보관 위치 간 이동 내역을 명확한 문서 기록으로 관리합니다."
+        },
+        "CYCLE_COUNT": {
+          "TITLE": "순환 실사, 재고 조사 및 조정",
+          "DESCRIPTION": "실물 수량, 차이 및 조정 내역으로 재고 정확성과 수정 이력을 유지합니다."
+        },
+        "INVENTORY_AGING": {
+          "TITLE": "재고 에이징, 이동 및 분석",
+          "DESCRIPTION": "빠른 회전, 저회전, 비회전 및 초과 재고와 필요한 조치를 파악합니다."
+        },
+        "END_TO_END": {
+          "TITLE": "엔드투엔드 추적 및 창고 대시보드",
+          "DESCRIPTION": "입고, 보관, 이동, 할당, 피킹 및 배송을 하나의 화면에서 연결합니다."
+        }
+      }
+    }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "제품 구조부터",
+      "TITLE_LINE_2": "실제 원가까지",
+      "TITLE_LINE_3": "생산 공정을",
+      "TITLE_LINE_4": "완벽하게 통제",
+      "DESCRIPTION": "자재 계획과 설비 가동 능력부터 품질 및 제조 원가까지 전체 생산 공정을 하나의 통합 시스템에서 관리하며, 모든 부서가 데이터를 모니터링하고 추적할 수 있습니다.",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "제조 및 생산 관리",
+      "ILLUSTRATION_ALT": "SOFICloud 산업용 로봇 팔, 생산 상자가 놓인 컨베이어 벨트, 제조 톱니바퀴 일러스트"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "생산 데이터가 재무제표까지\n직접적인 영향을 전달합니다",
+      "SUBTITLE": "수요, 자재, 생산 활동, 재고 가치 및 원가는 부서 간 거래를 통해 항상 연결됩니다.",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "영업",
+          "DESCRIPTION": "수요 및 납품 충족 요건"
+        },
+        "PROCUREMENT": {
+          "TITLE": "구매",
+          "DESCRIPTION": "부족 자재 및 자재 구매"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "재고 및 창고",
+          "DESCRIPTION": "불출, 반품, 재공품(WIP), 완제품"
+        },
+        "QUALITY": {
+          "TITLE": "품질",
+          "DESCRIPTION": "검사 결과, 손실 및 로트"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "재무 관리",
+          "DESCRIPTION": "전표, 평가, 매출원가 및 수익성"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "세부 공정까지 빈틈없는",
+      "TITLE_LINE_2": "생산 관리",
+      "SUBTITLE": "생산계획(PPIC), 생산, 창고, 품질 및 원가 회계 업무를 지원하는 12가지 핵심 역량입니다.",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM 및\n라우팅 관리",
+          "DESCRIPTION": "자재 구조, 공정 단계, 작업장, 설비, 표준 시간 및 표준 원가를 설정합니다."
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "버전 및\n대체 자재 관리",
+          "DESCRIPTION": "BOM 버전, 유효 일자, 단위 환산 및 대체 자재 옵션을 체계적으로 관리합니다."
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "미계획 수주 및\n계획 마법사",
+          "DESCRIPTION": "미배정 수요를 묶어 생산 계획 및 제조 지시서(MO)로 신속하게 전환합니다."
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "설비 능력 및\n일일 스케줄링",
+          "DESCRIPTION": "가용 능력, 캘린더, 교대조, 설비, 일일 수량 및 납기일을 유연하게 조정합니다."
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "실시간 자재\n가용성 확인",
+          "DESCRIPTION": "가용 재고, 예약, 입고 예정, 부족분 및 대체 자재 정보를 바탕으로 BOM 소요량을 점검합니다."
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "자재 예약 및\n구매 연계",
+          "DESCRIPTION": "MO별로 소요 자재를 예약하고 부족분을 바로 구매 프로세스로 전달합니다."
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "제조 지시서(MO)\n통제",
+          "DESCRIPTION": "생산 오더, 공정, 진행률, 계획 대비 실적 및 완료 상태를 실시간으로 추적합니다."
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "현장 작업 및\n재공품(WIP) 추적",
+          "DESCRIPTION": "자재 불출 및 반납, 작업 시간, 산출량, 공정 간 재공품 이동을 기록합니다."
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "품질 및\n생산 손실 관리",
+          "DESCRIPTION": "양품 산출, 불량(NG), 재작업, 스크랩 및 생산 공정 중 손실을 모니터링합니다."
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "로트 및\n생산 이력 추적",
+          "DESCRIPTION": "원자재, 재공품, 완제품 및 생산 로트 간의 연결 관계를 정밀하게 추적합니다."
+        },
+        "STANDARD_COST": {
+          "TITLE": "표준 원가 및\n자동 전표",
+          "DESCRIPTION": "자재비, 노무비 및 경비를 재공품과 완제품으로 집계하고 관련 회계 전표를 자동 생성합니다."
+        },
+        "ACTUAL_COST": {
+          "TITLE": "실제 원가 및\n차이 분석",
+          "DESCRIPTION": "실제 원가와 표준 원가를 비교하여 원가 차이, 매출원가 및 수익성을 평가합니다."
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "생산 계획부터 수익성까지\n제조 공정의 통합과 통제",
+      "DESCRIPTION": "SOFICloud는 생산 계획부터 품질 및 원가 관리까지 제조 전 과정을 통합하여\n생산 성과와 비즈니스 수익성을 실시간으로 파악할 수 있습니다.",
+      "CTA_LEARN_MORE": "자세히 보기"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "모든 부서에 명확한 통제력을\n전체 팀에 하나의 기준을",
+      "SUBTITLE": "생산 기준 정보부터 원가 평가까지 살펴보고 싶은 영역을 선택하세요",
+      "TABS_ARIA_LABEL": "제조 통제 영역",
+      "PLACEHOLDER_NOTE": "이 영역의 상세 콘텐츠는 준비 중입니다.",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "일관된 생산 기준 정보 구축"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "수요를 실행 가능한 생산 계획으로 전환"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "준비된 자재를 파악하고 부족분에 즉시 대응"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "생산 현장의 실제 진행 상황을 실시간 모니터링"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "양품 산출, 손실 및 제품 이력을 체계적으로 통제"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "제조 원가부터 손익 영향까지 끝까지 추적"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "일관된 생산 기준 정보 구축",
+        "DESCRIPTION": "BOM과 라우팅은 자재 소요량, 작업 순서, 표준 시간 및 원가 계산의 공통 기준이 됩니다.\n제품 구조 변경 사항은 버전과 유효 기간으로 투명하게 추적할 수 있습니다.",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "제품 구조 예시",
+        "FG_TITLE": "원목 테이블 – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "목재 상판",
+            "TYPE": "원자재"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "테이블 다리",
+            "TYPE": "원자재"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "도료 및 포장재",
+            "TYPE": "공정 자재"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "조립 (Assembly)",
+          "PAINTING": "도장 (Painting)",
+          "PACKAGING": "포장 (Packaging)"
+        },
+        "FOOTNOTE": "BOM + 라우팅 + 작업장 + 표준 시간이 생산 계획과 원가 계산의 기준이 됩니다",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "구조 및 공정",
+            "DESCRIPTION": "원자재(RM), 재공품(WIP), 반제품(SFG), 완제품(FG)을 구성하고 라우팅, 작업장, 설비 및 표준 시간을 정의합니다."
+          },
+          "VERSION_UOM": {
+            "TITLE": "버전 및 단위",
+            "DESCRIPTION": "버전 관리, 유효 일자 및 pcs, kg, meter, roll, pack, carton 환산 단위를 관리하여 정확한 소요량과 사용량을 유지합니다."
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "대체 자재 및 원가",
+            "DESCRIPTION": "대체 자재와 기본 원가 파라미터를 설정하여 생산 계획과 표준 원가 산정을 지원합니다."
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "수요를 실행 가능한 생산 계획으로 전환",
+        "DESCRIPTION": "PPIC가 미배정 수요를 검토하고 설비 및 교대조별 작업으로 편성합니다.\n가동 능력, 캘린더, 납기일을 기반으로 실행 가능한 계획을 수립합니다.",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "일정 예시 / 1교대",
+        "MACHINE_HEADER": "설비 / MO",
+        "DAYS": {
+          "MON": "월",
+          "TUE": "화",
+          "WED": "수",
+          "THU": "목",
+          "FRI": "금"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "생산",
+            "SR_RANGE": "월요일부터 화요일"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "생산",
+            "SR_RANGE": "화요일부터 수요일"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "계획",
+            "SR_RANGE": "목요일부터 금요일"
+          }
+        },
+        "FOOTNOTE": "MO-01 및 MO-02: 자재 준비 완료. MO-03: 입고 예정, 릴리스 전 입고 및 검사 대기",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "수요 및 마법사",
+            "DESCRIPTION": "SO Unplanned에서 미배정 수요를 수집한 뒤 Review Demand, Planning Setup, Daily Planning, Confirm & Create MO 순으로 진행합니다."
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "능력 및 일정",
+            "DESCRIPTION": "캘린더, 교대조, 작업 시간, 설비 및 계획 수량을 설정합니다. 다중 MO 간트 차트로 부하와 잠재적 능력 충돌을 파악할 수 있습니다."
+          },
+          "RELEASE_MO": {
+            "TITLE": "MO 릴리스",
+            "DESCRIPTION": "제조 오더(MO)를 릴리스하기 전에 자재 준비 상태와 생산 능력을 검토하여 초안 계획과 실행 준비 작업을 명확히 구분합니다."
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "준비된 자재를 파악하고 부족분에 즉시 대응.",
+        "DESCRIPTION": "자재 준비 상태는 생산 소요량 기준으로 판단합니다. 창고 재고, 타 오더 배정 수량,\n입고 예정 자재를 생산 시작 전에 함께 확인해야 합니다.",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "준비 현황 예시 / 단일 자재",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "필요 수량",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "보유 재고",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "예약 수량",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "가용 수량",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "입고 예정",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "현재 부족량",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg. 입고 예정 25 kg이 입고되어 사용 가능해진 후 잔여 필요량 15 kg은 구매 부서로 후속 처리됩니다.",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "BOM 기반\n소요량 산출",
+            "DESCRIPTION": "Sales Order를 먼저 생성하지 않고도 필요 수량을 산출하고 즉시 자재 가용성 점검을 수행할 수 있습니다."
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "명확한\n가용성 구분",
+            "DESCRIPTION": "보유 재고, 예약, 가용, 입고 예정, 부족량, 준비 완료일을 구분합니다. 입고 예정 자재는 아직 즉시 사용 가능한 재고가 아닙니다."
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "예약 및\n구매 연계",
+            "DESCRIPTION": "MO별로 자재를 예약하고 적합한 대체 자재를 검토한 뒤, 부족 수량을 Purchase Requisition 및 Purchase Order로 전달합니다."
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "생산 현장의 실제 진행 상황을 실시간 모니터링",
+        "DESCRIPTION": "Manufacturing Order는 작업 계획을 생산 현장으로 전달합니다. 공정별 기록은\n자재 사용량, 작업 시간, 산출량, 작업 위치를 완제품 단계까지 하나로 연결합니다.",
+        "BANNER_TITLE": "생산 현장의 실제 진행\n상황을 실시간 모니터링",
+        "PROGRESS_EYEBROW": "일정 예시 / 1교대",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "계획 대비 실적을 비교하고 MO 상태를 검토합니다. Production complete는 출고 및 청구와 분리되어 모든 상태를 명확하게 파악할 수 있습니다.",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "실제 자재",
+            "DESCRIPTION": "실적에 따라 자재 불출(issue) 및 반납(return)을 기록합니다. 자재 사용 내역은 생산 소요량과 재고 거래까지 추적할 수 있습니다."
+          },
+          "ROUTING_WIP": {
+            "TITLE": "라우팅 및 WIP",
+            "DESCRIPTION": "워크센터, 설비, 교대조별 활동을 추적하고 공정 간 WIP 이동, 실제 산출량, 실제 작업 시간을 모니터링합니다."
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "진척 및\n완료 관리",
+            "DESCRIPTION": "계획 대비 실적을 비교하고 MO 상태를 검토합니다. Production complete는 출고 및 청구와 분리되어 모든 상태를 명확하게 파악할 수 있습니다."
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "양품 산출, 손실 및 제품 이력을 체계적으로 통제",
+        "DESCRIPTION": "품질은 생산 기록의 일부로 관리됩니다. 검사 결과와 로트 이력을 통해\n투입 자재, 거친 공정, 최종 산출 결과까지 일관되게 추적할 수 있습니다.",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "검사 결과 예시 / 100단위",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "양품（Good output）",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "불량（NG）",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → 재작업（Rework）",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → 폐기（Scrap）",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01 및 MO-02: 자재 준비 완료. MO-03: 입고 예정, 릴리스 전 입고 및 검사 대기",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "산출 및 손실",
+            "DESCRIPTION": "good output, NG, rework, scrap, production loss를 모니터링하고 설비, 교대조 또는 Manufacturing Order별로 결과를 검토합니다."
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "품질 점검 포인트",
+            "DESCRIPTION": "적절한 공정 단계에서 검사를 기록하여 양품 결과와 후속 조치가 필요한 작업을 명확히 구분합니다."
+          },
+          "LOT_BATCH": {
+            "TITLE": "로트 및 배치",
+            "DESCRIPTION": "원자재 로트, WIP, 완제품 간의 연관 이력을 추적하여 품질 문제가 발생했을 때 신속하게 원인을 역추적할 수 있습니다."
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "제조 원가부터 손익 영향까지 끝까지 추적",
+        "DESCRIPTION": "생산 원가는 표준 원가에서 실제 원가로 이어집니다. 자재비, 직접 노무비, 제조 간접비가\n공정 경로를 따라 누적되어 WIP 및 완제품 재고 가치를 형성합니다.",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "원가 계산 예시 / 1단위",
+        "COLUMNS": {
+          "COMPONENT": "원가 항목",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "합계 (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "불리한 차이（Unfavourable variance）",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "실제 매출총이익",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "계획 대비 실적을 비교하고 MO 상태를 검토합니다. Production complete는 출고 및 청구와 분리되어 모든 상태를 명확하게 파악할 수 있습니다.",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "표준 원가 및\n원가 롤업",
+            "DESCRIPTION": "표준 원자재비, 직접 노무비, 제조 간접비를 설정합니다. 현재 공정 원가는 누적 값을 다시 계산하지 않고 이전 공정 가치에 순차적으로 합산됩니다."
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "실적 및 회계 분개",
+            "DESCRIPTION": "실제 자재비는 재고 거래를 따르며 노무비와 간접비는 실적 입력 또는 배부에서 반영됩니다. 관련 생산 거래는 회계 전표로 자동 연결됩니다."
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "원가 차이 및\n수익성 분석",
+            "DESCRIPTION": "동일한 산출량 기준으로 표준과 실적을 비교하고, 기간 정산을 통해 원가 차이와 매출원가 및 제품 수익성에 미친 영향을 명확히 분석합니다."
+          }
         }
       }
     }

@@ -71,4 +71,39 @@ export const routes: Routes = [
         (m) => m.ProcurementManagement3,
       ),
   },
+  {
+    path: 'fitur/manajemen-persediaan',
+    loadComponent: () =>
+      import('../../pages/features/inventory-management-4/inventory-management-4').then(
+        (m) => m.InventoryManagement4,
+      ),
+  },
+  {
+    path: 'fitur/kontrol-manufaktur',
+    loadComponent: () =>
+      import('../../pages/features/manufacturing-control-5/manufacturing-control-5').then(
+        (m) => m.ManufacturingControl5,
+      ),
+  },
+  {
+    path: 'fitur/manajemen-pengadaan/lanjutan',
+    loadComponent: () =>
+      import('../../pages/features/procurement-management-3/procurement-subpage-3/procurement-subpage-3').then(
+        (m) => m.ProcurementSubpage3,
+      ),
+  },
+  {
+    path: 'fitur/manajemen-persediaan/lanjutan',
+    loadComponent: () =>
+      import('../../pages/features/inventory-management-4/inventory-subpage-4/inventory-subpage-4').then(
+        (m) => m.InventorySubpage4,
+      ),
+  },
+  {
+    path: 'fitur/kontrol-manufaktur/lanjutan',
+    loadComponent: () =>
+      import('../../pages/features/manufacturing-control-5/manufacturing-subpage-5/manufacturing-subpage-5').then(
+        (m) => m.ManufacturingSubpage5,
+      ),
+  },
 ];

@@ -883,34 +883,19 @@
           "TITLE": "オペレーション部門",
           "SUBTITLE": "進行中の現場状況",
           "DESCRIPTION": "受注残、未納発注、入庫検収、在庫水準、資材準備、生産進捗、プロジェクト進捗を即座に確認。",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "財務・経理部門",
           "SUBTITLE": "計上済みの確定データ",
           "DESCRIPTION": "売掛金、買掛金、資金残高、総勘定元帳、試算表、損益計算書、貸借対照表、資金繰り表を正確に集計。",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "経営・マネジメント層",
           "SUBTITLE": "迅速な意思決定のための指標",
           "DESCRIPTION": "ダッシュボードと多角分析により、売上推移、製造原価、予算実績差異、迅速な判断が必要な案件を特定。",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -1553,11 +1538,26 @@
         "HEADING": "原価と利益率の明確な根拠に基づいた販売価格設定",
         "DESCRIPTION": "見積はBOMおよびRoutingと連携でき、材料費・製造工程・推定COGSを根拠に見積書作成前の価格設計を行えます。",
         "STEPS": {
-          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
-          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
-          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
-          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
-          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+          "INQUIRY": {
+            "TITLE": "Inquiry",
+            "SUBTITLE": "Requirement"
+          },
+          "BOM_ROUTING": {
+            "TITLE": "BOM & Routing",
+            "SUBTITLE": "Cost driver"
+          },
+          "ESTIMATED_COGS": {
+            "TITLE": "Estimated COGS",
+            "SUBTITLE": "Cost basis"
+          },
+          "SELLING_PRICE": {
+            "TITLE": "Selling Price",
+            "SUBTITLE": "Margin review"
+          },
+          "QUOTATION": {
+            "TITLE": "Quotation",
+            "SUBTITLE": "Customer offer"
+          }
         }
       },
       "FULFILLMENT": {
@@ -1566,11 +1566,26 @@
         "HEADING": "顧客需要が在庫と生産計画への実データ入力に直結",
         "DESCRIPTION": "利用可能な完成品（Finished Goods）は即座に引当可能。不足分はSO Unplannedに入り、生産計画および製造へ連携されます。",
         "STAGES": {
-          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
-          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
-          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
-          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
-          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+          "SALES_ORDER": {
+            "TITLE": "Sales Order",
+            "SUBTITLE": "Customer demand"
+          },
+          "FG_AVAILABLE": {
+            "TITLE": "FG Availability",
+            "SUBTITLE": "Stock check"
+          },
+          "RESERVE_FG": {
+            "TITLE": "Reserve FG",
+            "SUBTITLE": "Available"
+          },
+          "SO_UNPLANNED": {
+            "TITLE": "SO Unplanned",
+            "SUBTITLE": "Shortage"
+          },
+          "PRODUCTION": {
+            "TITLE": "Production",
+            "SUBTITLE": "Fulfill"
+          }
         }
       },
       "VISIBILITY": {
@@ -1582,9 +1597,18 @@
         "BOARD_ORDER_CODE": "SO-2609-0182",
         "BOARD_BADGE": "67% complete",
         "ROWS": {
-          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
-          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
-          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+          "ORDER": {
+            "LABEL": "Order",
+            "VALUE": "Confirmed"
+          },
+          "FULFILLMENT": {
+            "LABEL": "Fulfillment",
+            "VALUE": "In Production"
+          },
+          "FINANCIAL": {
+            "LABEL": "Financial",
+            "VALUE": "Not Invoiced"
+          }
         }
       }
     },
@@ -1597,19 +1621,71 @@
       "PREV_ARIA": "前のパイプラインステージ",
       "NEXT_ARIA": "次のパイプラインステージ",
       "STAGES": {
-        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
-        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
-        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
-        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
-        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
-        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
-        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
-        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
-        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
-        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
-        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
-        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
-        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+        "STAGE_01": {
+          "NUMBER": "01",
+          "TITLE": "Customer Inquiry",
+          "SUBTITLE": "RFQ"
+        },
+        "STAGE_02": {
+          "NUMBER": "02",
+          "TITLE": "Cost Estimate",
+          "SUBTITLE": "COGS"
+        },
+        "STAGE_03": {
+          "NUMBER": "03",
+          "TITLE": "Quotation",
+          "SUBTITLE": "Offer"
+        },
+        "STAGE_04": {
+          "NUMBER": "04",
+          "TITLE": "Sales Order",
+          "SUBTITLE": "Demand"
+        },
+        "STAGE_05": {
+          "NUMBER": "05",
+          "TITLE": "Credit & Pricing",
+          "SUBTITLE": "Control"
+        },
+        "STAGE_06": {
+          "NUMBER": "06",
+          "TITLE": "FG Reservation",
+          "SUBTITLE": "Fulfill"
+        },
+        "STAGE_07": {
+          "NUMBER": "07",
+          "TITLE": "Production",
+          "SUBTITLE": "Shortage"
+        },
+        "STAGE_08": {
+          "NUMBER": "08",
+          "TITLE": "Logistics",
+          "SUBTITLE": "Container"
+        },
+        "STAGE_09": {
+          "NUMBER": "09",
+          "TITLE": "Packing List",
+          "SUBTITLE": "Shipment"
+        },
+        "STAGE_10": {
+          "NUMBER": "10",
+          "TITLE": "Delivery Order",
+          "SUBTITLE": "Delivery"
+        },
+        "STAGE_11": {
+          "NUMBER": "11",
+          "TITLE": "Sales Invoice",
+          "SUBTITLE": "Billing"
+        },
+        "STAGE_12": {
+          "NUMBER": "12",
+          "TITLE": "Receivable",
+          "SUBTITLE": "AR"
+        },
+        "STAGE_13": {
+          "NUMBER": "13",
+          "TITLE": "Payment",
+          "SUBTITLE": "Collected"
+        }
       }
     },
     "FUNCTIONAL_DEPTH": {
@@ -1668,22 +1744,52 @@
           "HEADING": "顧客需要が生産計画へダイレクトに連携。",
           "DESCRIPTION": "利用可能な在庫は引当され、不足分はSO Unplannedとして生産計画の確認を経て製造へ連携されます。",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Sales Order"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "FG Reservation"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "SO Unplanned"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         },
         "PACKING_TO_DELIVERY": {
           "HEADING": "梱包工程がDelivery Order前の実行レイヤーとして機能。",
           "DESCRIPTION": "利用可能な在庫は引当され、不足分はSO Unplannedとして生産計画の確認を経て製造へ連携されます。",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Logistics"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "Container"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "Packing List"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         }
       }
@@ -1702,40 +1808,88 @@
           "TAG": "ORDER",
           "TITLE": "Commercial",
           "METRICS": {
-            "M1": { "LABEL": "Order value", "VALUE": "Rp428 Jt" },
-            "M2": { "LABEL": "Price category", "VALUE": "Industrial A" },
-            "M3": { "LABEL": "Est. margin", "VALUE": "24.8%" },
-            "M4": { "LABEL": "Requested date", "VALUE": "18 Sep" }
+            "M1": {
+              "LABEL": "Order value",
+              "VALUE": "Rp428 Jt"
+            },
+            "M2": {
+              "LABEL": "Price category",
+              "VALUE": "Industrial A"
+            },
+            "M3": {
+              "LABEL": "Est. margin",
+              "VALUE": "24.8%"
+            },
+            "M4": {
+              "LABEL": "Requested date",
+              "VALUE": "18 Sep"
+            }
           }
         },
         "FULFILLMENT": {
           "TAG": "FULFILLMENT",
           "TITLE": "Inventory & Production",
           "METRICS": {
-            "M1": { "LABEL": "FG available", "VALUE": "18 unit" },
-            "M2": { "LABEL": "Reserved", "VALUE": "18 unit" },
-            "M3": { "LABEL": "Outstanding", "VALUE": "7 unit" },
-            "M4": { "LABEL": "Production", "VALUE": "In planning" }
+            "M1": {
+              "LABEL": "FG available",
+              "VALUE": "18 unit"
+            },
+            "M2": {
+              "LABEL": "Reserved",
+              "VALUE": "18 unit"
+            },
+            "M3": {
+              "LABEL": "Outstanding",
+              "VALUE": "7 unit"
+            },
+            "M4": {
+              "LABEL": "Production",
+              "VALUE": "In planning"
+            }
           }
         },
         "LOGISTICS": {
           "TAG": "LOGISTICS",
           "TITLE": "Shipment & Delivery",
           "METRICS": {
-            "M1": { "LABEL": "Packing", "VALUE": "Draft" },
-            "M2": { "LABEL": "Container", "VALUE": "1 × 20 FT" },
-            "M3": { "LABEL": "Shipment ref.", "VALUE": "Pending" },
-            "M4": { "LABEL": "Delivery", "VALUE": "Scheduled" }
+            "M1": {
+              "LABEL": "Packing",
+              "VALUE": "Draft"
+            },
+            "M2": {
+              "LABEL": "Container",
+              "VALUE": "1 × 20 FT"
+            },
+            "M3": {
+              "LABEL": "Shipment ref.",
+              "VALUE": "Pending"
+            },
+            "M4": {
+              "LABEL": "Delivery",
+              "VALUE": "Scheduled"
+            }
           }
         },
         "FINANCIAL": {
           "TAG": "FINANCIAL",
           "TITLE": "Billing & Collection",
           "METRICS": {
-            "M1": { "LABEL": "Invoice", "VALUE": "Not issued" },
-            "M2": { "LABEL": "Outstanding AR", "VALUE": "Rp0" },
-            "M3": { "LABEL": "Amount paid", "VALUE": "Prepaid 20%" },
-            "M4": { "LABEL": "Credit exposure", "VALUE": "Within limit" }
+            "M1": {
+              "LABEL": "Invoice",
+              "VALUE": "Not issued"
+            },
+            "M2": {
+              "LABEL": "Outstanding AR",
+              "VALUE": "Rp0"
+            },
+            "M3": {
+              "LABEL": "Amount paid",
+              "VALUE": "Prepaid 20%"
+            },
+            "M4": {
+              "LABEL": "Credit exposure",
+              "VALUE": "Within limit"
+            }
           }
         }
       }
@@ -2039,12 +2193,671 @@
           "DESCRIPTION": "入荷検収やサプライヤー書類の遅延入力を検知します。"
         },
         "CARD_2": {
-          "TITLE": "売掛・買掛管理",
-          "DESCRIPTION": "AR/AP経過期間分析、取引先明細、支払期日分析を網羅。"
+          "DESCRIPTION": "業務上の遅延と事務処理上の遅延を区別します。"
         },
         "CARD_3": {
-          "TITLE": "会計レポート",
-          "DESCRIPTION": "総勘定元帳、試算表、仕訳一覧、勘定推移表に対応。"
+          "DESCRIPTION": "業務プロセスの規律とチームの業務量を評価する客観的なデータを提供します。"
+        }
+      }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "需要から支払いまで、企業の購買がどのように管理されているかをご覧ください。",
+      "DESCRIPTION": "MRP、サプライヤーソーシング、承認、入荷、請求書、Procure-to-Pay Trackingの流れをSOFICloudチームとご相談ください。"
+    }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "スマートな在庫管理",
+      "TITLE_LINE_2": "より賢い倉庫運営",
+      "TITLE_LINE_3": "在庫をすべて",
+      "TITLE_LINE_4": "見える化",
+      "DESCRIPTION": "SOFICloudは入庫、保管場所、在庫状況、庫内移動、ピッキング、出荷をつなぎ、正確で追跡しやすい在庫・倉庫プロセスを実現します。",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "在庫・倉庫管理",
+      "ILLUSTRATION_ALT": "SOFICloudの在庫チェックリスト、商品箱、鉛筆のイラスト"
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "在庫をひとつの画面で\n可視化し、管理する",
+      "DESCRIPTION": "SOFICloudは入庫から出荷までの在庫プロセスをつなぎ、商品所在地、在庫状況、作業量、課題をひとつの画面で確認できます。",
+      "CTA_LEARN_MORE": "詳しく見る",
+      "CTA_SR_CONTEXT": "入庫から出荷までの在庫の流れ"
+    },
+    "SUBPAGE_4_SUBFOOTER": {
+      "TITLE": "手持ち在庫、引当可能数、引当済み数量、\nそして実際の保管場所をひとつのシステムで確認。",
+      "DESCRIPTION": "マルチ倉庫、保管ロケーション、バーコード運用、引当、倉庫間移動、棚卸、\n補充、移動追跡について SOFICloud チームにご相談ください。"
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "入庫から出荷まで、\nひとつの商品を追跡",
+      "SUBTITLE": "移動ごとに伝票番号、数量、移動元・移動先の場所、最新状況を確認できます。",
+      "JOURNEY_EYEBROW": "商品フロー",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "入庫から出荷までの商品フロー",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "発注 / 生産", "DETAIL": "発生元" },
+        "GOODS_RECEIPT": { "TITLE": "入荷", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "倉庫", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "保管場所", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "倉庫内移動", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "引当", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "ピッキング", "DETAIL": "保留中" },
+        "SHIPMENT_ISSUE": { "TITLE": "出荷 / 払出", "DETAIL": "次の工程" }
+      },
+      "SUMMARY_ARIA_LABEL": "発注、入荷、支払いの概要",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "購買依頼" },
+        "PO_VALUE": { "LABEL": "発注金額", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "入荷済み", "VALUE": "100%" },
+        "PAID": { "LABEL": "支払済み", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "すべての商品の位置を正確に把握",
+      "SUBTITLE": "階層化されたロケーション構造により、倉庫チームは商品の位置、数量、利用可能数、正確な保管場所を把握できます。",
+      "HEALTH_EYEBROW": "在庫状況",
+      "PERIOD": "2026年9月",
+      "ACCURACY": "正確度 98.6%",
+      "TABLE_CAPTION": "2026年9月の在庫状況サマリー",
+      "TABLE_COLUMNS": { "METRIC": "項目", "VALUE": "値" },
+      "METRICS": {
+        "ITEM": { "LABEL": "商品", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "手持ち在庫", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "引当済み", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "利用可能", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "最終移動", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "参照情報", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "商品の保管場所：Batam Main、ゾーンA、ラックR03、レベル02、列04、棚S02",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "ゾーンA",
+        "RACK_R03": "ラックR03",
+        "LEVEL_02": "レベル02",
+        "COLUMN_04": "列04",
+        "SHELF_S02": "棚S02"
+      }
+    },
+    "INVENTORY_SUBCOMP_3": {
+      "TITLE": "在庫状況、作業負荷、例外を\nひとつの管理ビューで把握",
+      "SUBTITLE": "管理者は在庫精度、入荷予定、ピッキング待ち、未完了の倉庫間移動、補充ニーズをひと目で確認できます。",
+      "DASHBOARD_EYEBROW": "在庫ダッシュボード",
+      "DASHBOARD_TITLE": "全倉庫 – 2026年7月",
+      "UPDATED_AT": "更新 08:30",
+      "KPIS_ARIA_LABEL": "全倉庫の在庫状況と精度の概要",
+      "KPIS": {
+        "TOTAL_STOCK_UNITS": {
+          "LABEL": "総在庫数",
+          "VALUE": "12,480",
+          "CAPTION": "統合合計"
+        },
+        "ALLOCATED": {
+          "LABEL": "引当済み",
+          "VALUE": "1,240",
+          "CAPTION": "予約需要"
+        },
+        "INCOMING": {
+          "LABEL": "入荷予定",
+          "VALUE": "860",
+          "CAPTION": "未入庫"
+        },
+        "BELOW_MIN_STOCK": {
+          "LABEL": "最小在庫未満",
+          "VALUE": "320",
+          "CAPTION": "対応が必要"
+        },
+        "STOCK_ACCURACY": {
+          "LABEL": "在庫精度",
+          "VALUE": "98.6%",
+          "CAPTION": "最新棚卸"
+        }
+      },
+      "WORKLOAD": {
+        "EYEBROW": "倉庫アクティビティ",
+        "TITLE": "現在の作業負荷",
+        "LIST_ARIA_LABEL": "現在の倉庫作業負荷",
+        "ITEMS": {
+          "PENDING_RECEIVING": "入荷待ち",
+          "PENDING_PICKING": "ピッキング待ち",
+          "OPEN_TRANSFER": "移動処理中"
+        }
+      },
+      "EXCEPTIONS": {
+        "EYEBROW": "要確認事項",
+        "TITLE": "在庫例外",
+        "LIST_ARIA_LABEL": "対応が必要な在庫例外一覧",
+        "ITEMS": {
+          "BELOW_MIN_STOCK": {
+            "TITLE": "最小在庫を下回る品目 320件",
+            "ACTION": "補充を確認"
+          },
+          "OPEN_ADJUSTMENT": {
+            "TITLE": "未承認の在庫調整伝票 9件",
+            "ACTION": "承認を完了"
+          },
+          "SLOW_MOVING_ITEMS": {
+            "TITLE": "滞留在庫品目 184件",
+            "ACTION": "分析を確認"
+          }
+        }
+      }
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "在庫と倉庫を管理する4つの主な強み",
+      "SUBTITLE": "各機能で在庫状況、物理的な保管場所、倉庫作業、必要な対応を確認できます。",
+      "STOCK": {
+        "RIBBON_TITLE": "リアルタイム在庫の可視化と管理",
+        "RIBBON_TAG": "確認",
+        "HEADING": "実在庫を確認してから業務上の判断を行う",
+        "DESCRIPTION": "倉庫、保管場所、利用可能状況、入庫・出庫予定ごとに在庫状況を確認できます。",
+        "BOARD_EYEBROW": "在庫状況",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "手持ち在庫",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "利用可能",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "引当済み",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "入庫予定",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "インテリジェントな倉庫ロケーション管理",
+        "RIBBON_TAG": "所在",
+        "HEADING": "保管場所まで商品の物理的な位置を把握",
+        "DESCRIPTION": "倉庫構造を業務に合わせて設定し、格納、移動、ピッキングに活用できます。",
+        "FLOW_LABEL": "倉庫ロケーション階層",
+        "STEPS": {
+          "WAREHOUSE": "倉庫",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "ラック",
+          "RACK_VALUE": "R03",
+          "LEVEL": "段",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "列",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "棚 / ビン",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "追跡可能な入庫・ピッキング・出荷",
+        "RIBBON_TAG": "移動",
+        "HEADING": "入庫、格納、ピッキング、出荷を一連の流れで管理",
+        "DESCRIPTION": "商品バーコード、シリアル番号、保管場所により、商品、数量、場所の正確性を保ちます。",
+        "FLOW_LABEL": "倉庫内の商品移動フロー",
+        "STAGES": {
+          "RECEIVING": "入庫",
+          "RECEIVING_DETAIL": "受入",
+          "SCAN": "スキャン",
+          "SCAN_DETAIL": "識別",
+          "PUT_AWAY": "格納",
+          "PUT_AWAY_DETAIL": "保管",
+          "PICKING": "ピッキング",
+          "PICKING_DETAIL": "準備",
+          "SHIPMENT": "出荷",
+          "SHIPMENT_DETAIL": "搬出"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "追跡可能な入庫・ピッキング・出荷",
+        "RIBBON_TAG": "移動",
+        "HEADING": "入庫、格納、ピッキング、出荷を一連の流れで管理",
+        "DESCRIPTION": "商品バーコード、シリアル番号、保管場所により、商品、数量、場所の正確性を保ちます。",
+        "BOARD_EYEBROW": "在庫健全性",
+        "PERIOD": "2026年9月",
+        "ACCURACY": "精度 98.6%",
+        "METRICS": {
+          "BELOW_MINIMUM": "最低在庫未満",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "滞留在庫",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "未処理の調整",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
+        }
+      }
+    },
+    "FURTHER_CONTROL": {
+      "TITLE": "すべての商品と移動をより深く管理",
+      "SUBTITLE": "10の機能で、在庫数量、実際の保管場所、利用可能数、それらを変動させる取引を把握できます。",
+      "CARDS": {
+        "MULTI_WAREHOUSE": {
+          "TITLE": "複数倉庫・複数ロケーション在庫",
+          "DESCRIPTION": "拠点、倉庫、ロケーションごとの在庫を一元的に確認できます。"
+        },
+        "ADVANCED_BIN": {
+          "TITLE": "高度なビン・ラックロケーション管理",
+          "DESCRIPTION": "ラック、段、列、棚・ビンの構造で商品の位置を正確に把握します。"
+        },
+        "BARCODE_DRIVEN": {
+          "TITLE": "バーコードによる入庫・格納・ピッキング",
+          "DESCRIPTION": "商品と保管場所をスキャンし、商品、数量、場所の誤りを減らします。"
+        },
+        "SERIAL_NUMBER": {
+          "TITLE": "シリアル番号の追跡",
+          "DESCRIPTION": "入庫から出庫まで、シリアル番号で商品単位の履歴を追跡します。"
+        },
+        "AVAILABILITY": {
+          "TITLE": "在庫利用可能数と引当管理",
+          "DESCRIPTION": "手持ち、利用可能、引当済み、入庫予定、未処理の在庫を明確に区別します。"
+        },
+        "MINIMUM_STOCK": {
+          "TITLE": "最低在庫と補充計画",
+          "DESCRIPTION": "最低在庫を基準に補充の必要性を把握し、購買へつなげます。"
+        },
+        "STOCK_TRANSFER": {
+          "TITLE": "在庫移動と倉庫内移動管理",
+          "DESCRIPTION": "倉庫間・ロケーション間の移動履歴を明確に記録します。"
+        },
+        "CYCLE_COUNT": {
+          "TITLE": "循環棚卸・実地棚卸・在庫調整",
+          "DESCRIPTION": "実地棚卸、差異、調整を記録し、在庫精度と修正履歴を保ちます。"
+        },
+        "INVENTORY_AGING": {
+          "TITLE": "在庫滞留・移動・分析",
+          "DESCRIPTION": "回転状況や過剰在庫を特定し、必要な対応を判断できます。"
+        },
+        "END_TO_END": {
+          "TITLE": "エンドツーエンド追跡と倉庫ダッシュボード",
+          "DESCRIPTION": "入庫、保管、移動、引当、ピッキング、出荷を一画面でつなぎます。"
+        }
+      }
+    }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "製品構成から",
+      "TITLE_LINE_2": "実際原価まで",
+      "TITLE_LINE_3": "生産プロセスを",
+      "TITLE_LINE_4": "一元管理",
+      "DESCRIPTION": "資材計画や設備能力から品質・製造原価まで、生産プロセス全体をひとつの統合システムで管理し、各部門がデータをリアルタイムに把握・追跡できます。",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "製造・生産管理",
+      "ILLUSTRATION_ALT": "SOFICloudの産業用ロボットアーム、製品箱が載ったコンベアベルト、製造歯車のイラスト"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "生産データが財務諸表まで\nシームレスに連動します",
+      "SUBTITLE": "需要、資材、生産実績、在庫評価額、原価は部門間の取引を通じて常に連携します。",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "販売",
+          "DESCRIPTION": "需要と出荷充足の要件"
+        },
+        "PROCUREMENT": {
+          "TITLE": "購買",
+          "DESCRIPTION": "不足資材と購買手配"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "在庫・倉庫",
+          "DESCRIPTION": "出庫、返品、仕掛品、完成品"
+        },
+        "QUALITY": {
+          "TITLE": "品質",
+          "DESCRIPTION": "検査結果、ロス、ロット管理"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "財務管理",
+          "DESCRIPTION": "仕訳、評価、売上原価、収益性"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "細部まで行き届く",
+      "TITLE_LINE_2": "生産コントロール",
+      "SUBTITLE": "生産管理（PPIC）、製造現場、倉庫、品質、原価計算を支える12の主要機能です。",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM・工程\n（ルーティング）管理",
+          "DESCRIPTION": "資材構成、工程段階、ワークセンター、設備、標準時間、標準原価を設定します。"
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "バージョン・\n代替資材管理",
+          "DESCRIPTION": "BOMバージョン、適用開始日、単位換算、代替資材の選択肢を一元管理します。"
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "未計画SO・\n生産計画ウィザード",
+          "DESCRIPTION": "未手配の受注需要を集約し、生産計画および製造指図書（MO）へ変換します。"
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "設備能力・\n日次スケジューリング",
+          "DESCRIPTION": "稼働能力、カレンダー、シフト、設備、日次生産数量、納期を柔軟に調整します。"
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "リアルタイム\n資材在庫確認",
+          "DESCRIPTION": "有効在庫、引当済、入荷予定、不足数、代替資材の状況からBOM所要量を即座に確認します。"
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "資材引当・\n購買連携",
+          "DESCRIPTION": "MOごとに所要資材を引き当て、不足分をそのまま購買依頼・発注プロセスへ引き継ぎます。"
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "製造指図書（MO）\nコントロール",
+          "DESCRIPTION": "製造指図、工程進捗、予定対実績、完了ステータスをリアルタイムに把握します。"
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "製造現場・\n仕掛品（WIP）追跡",
+          "DESCRIPTION": "資材出庫・返却、作業時間、出来高、工程間の仕掛品移動を正確に記録します。"
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "品質・\n製造ロス管理",
+          "DESCRIPTION": "良品数、不良（NG）、手直し、スクラップ、製造工程内のロスを継続的に監視します。"
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "ロット・生産\nトレーサビリティ",
+          "DESCRIPTION": "原材料、仕掛品、完成品、製造ロット間の紐づきを前後方向に追跡します。"
+        },
+        "STANDARD_COST": {
+          "TITLE": "標準原価・\n自動仕訳",
+          "DESCRIPTION": "材料費・労務費・製造間接費を仕掛品・完成品へ集計し、関連仕訳を自動生成します。"
+        },
+        "ACTUAL_COST": {
+          "TITLE": "実際原価・\n差異分析",
+          "DESCRIPTION": "実際原価と標準原価を比較し、原価差異、売上原価（COGS）、収益性を評価します。"
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "生産計画から収益性分析まで\n製造プロセスを一元統合",
+      "DESCRIPTION": "SOFICloudは生産計画から品質・原価管理までの製造プロセスを統合し、\n生産実績と事業の収益性を可視化します。",
+      "CTA_LEARN_MORE": "詳しく見る"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "各部門に確かな統制を\n全チームに共通の基準を",
+      "SUBTITLE": "生産マスターデータから原価評価まで、確認したい領域を選択してください",
+      "TABS_ARIA_LABEL": "製造コントロール領域",
+      "PLACEHOLDER_NOTE": "この領域の詳細コンテンツは現在準備中です。",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "一貫性のある生産基盤を構築"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "需要を実行可能な生産計画へ変換"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "準備済みの資材を把握し、不足へ迅速対応"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "製造現場のリアルな進捗を把握"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "良品数、ロス、製品履歴を管理"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "原価から利益への影響まで追跡"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "一貫性のある生産基盤を構築",
+        "DESCRIPTION": "BOMと工程（ルーティング）が資材所要量、作業順序、標準時間、原価計算の共通基準となります。\n製品構成の変更もバージョンと適用期間で追跡できます。",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "製品構成の例",
+        "FG_TITLE": "木製テーブル – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "木材板",
+            "TYPE": "原材料"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "テーブル脚",
+            "TYPE": "原材料"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "塗料・梱包材",
+            "TYPE": "工程資材"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "組立（Assembly）",
+          "PAINTING": "塗装（Painting）",
+          "PACKAGING": "梱包（Packaging）"
+        },
+        "FOOTNOTE": "BOM + 工程 + ワークセンター + 標準時間が生産計画と原価計算の基盤となります",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "構成とプロセス",
+            "DESCRIPTION": "原材料（RM）、仕掛品（WIP）、半製品（SFG）、完成品（FG）を整理し、工程、ワークセンター、設備、標準時間を設定します。"
+          },
+          "VERSION_UOM": {
+            "TITLE": "バージョンと単位",
+            "DESCRIPTION": "バージョン管理、適用開始日、pcs・kg・m・roll・pack・cartonの単位換算を一元管理し、正確な所要量算出を支えます。"
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "代替資材と原価",
+            "DESCRIPTION": "代替資材と基礎原価パラメータを定義し、生産計画と標準原価計算をサポートします。"
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "需要を実行可能な生産計画へ変換",
+        "DESCRIPTION": "PPICが未計画の需要を確認し、設備およびシフト単位の作業へと整理します。\n稼働能力、カレンダー、納期を踏まえ、実行可能な計画を策定できます。",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "スケジュール例 / シフト1",
+        "MACHINE_HEADER": "設備 / MO",
+        "DAYS": {
+          "MON": "月",
+          "TUE": "火",
+          "WED": "水",
+          "THU": "木",
+          "FRI": "金"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "生産中",
+            "SR_RANGE": "月曜から火曜"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "生産中",
+            "SR_RANGE": "火曜から水曜"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "計画中",
+            "SR_RANGE": "木曜から金曜"
+          }
+        },
+        "FOOTNOTE": "MO-01・MO-02：資材準備完了。MO-03：入荷予定（リリース前に受入・検査待ち）",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "需要とウィザード",
+            "DESCRIPTION": "SO Unplannedで未計画の需要を集約し、Review Demand、Planning Setup、Daily Planning、Confirm & Create MOの順で進めます。"
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "能力とスケジュール",
+            "DESCRIPTION": "カレンダー、シフト、稼働時間、設備、計画数量を設定。複数MOのガントチャートで負荷や能力競合を把握できます。"
+          },
+          "RELEASE_MO": {
+            "TITLE": "MOリリース",
+            "DESCRIPTION": "製造オーダー（MO）のリリース前に資材準備状況と稼働能力を確認し、下書き計画と実行可能作業を明確に区別します。"
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "準備済みの資材を把握し、不足へ迅速対応。",
+        "DESCRIPTION": "資材の準備状況は生産必要量に対して評価されます。倉庫在庫、他オーダーへの引当、\n入荷予定の資材を生産開始前にあわせて確認する必要があります。",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "準備状況の例 / 1資材あたり",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "必要量",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "手持ち在庫",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "引当済み",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "利用可能",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "入荷予定",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "現在の不足量",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg。入荷予定の25 kgが受入・使用可能になった後、残りの必要量15 kgは購買へ引き継がれます。",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "BOMに基づく\n必要量算出",
+            "DESCRIPTION": "Sales Orderを先に作成しなくても、必要数量を算出し、即座に資材在庫の引当可否チェックを実行できます。"
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "明確な\n在庫区分",
+            "DESCRIPTION": "手持ち、引当済み、利用可能、入荷予定、不足量、準備完了日を明確に区分。入荷予定資材はまだ使用可能在庫ではありません。"
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "引当と\n購買連携",
+            "DESCRIPTION": "MOごとに資材を引当予約し、適切な代替品を確認したうえで、不足分をPurchase RequisitionおよびPurchase Orderへ連携します。"
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "製造現場のリアルな進捗を把握",
+        "DESCRIPTION": "Manufacturing Orderにより作業計画が製造現場へ展開されます。工程ごとの実績記録が\n資材使用量、作業時間、出来高、仕掛状況を完成品まで一貫して結び付けます。",
+        "BANNER_TITLE": "製造現場のリアルな\n進捗を把握",
+        "PROGRESS_EYEBROW": "スケジュール例 / シフト1",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "計画と実績を比較してMOステータスを確認します。Production completeは出荷・請求と分離して管理されるため、各ステータスが明確に把握できます。",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "実績資材",
+            "DESCRIPTION": "実績に応じて資材の出庫（issue）および返却（return）を記録。使用量は生産所要量および在庫取引まで遡って追跡できます。"
+          },
+          "ROUTING_WIP": {
+            "TITLE": "工程とWIP",
+            "DESCRIPTION": "ワークセンター、設備、シフトごとの作業実績を追跡し、工程間のWIP移動、実績出来高、実績作業時間を把握します。"
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "進捗と\n完了管理",
+            "DESCRIPTION": "計画と実績を比較してMOステータスを確認します。Production completeは出荷・請求と分離して管理されるため、各ステータスが明確に把握できます。"
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "良品数、ロス、製品履歴を管理",
+        "DESCRIPTION": "品質検査は生産記録の一部として記録されます。検査結果とロット履歴により、\n使用資材、通過工程、最終成果まで一貫して追跡できます。",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "検査結果の例 / 100ユニットあたり",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "良品（Good output）",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "不良（NG）",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → 手直し（Rework）",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → 廃棄（Scrap）",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01・MO-02：資材準備完了。MO-03：入荷予定（リリース前に受入・検査待ち）",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "出来高とロス",
+            "DESCRIPTION": "good output、NG、rework、scrap、production lossを把握し、設備、シフト、Manufacturing Order単位で結果を確認できます。"
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "品質チェックポイント",
+            "DESCRIPTION": "関連する工程で検査結果を記録し、合格品と是正対応が必要な作業を明確に切り分けます。"
+          },
+          "LOT_BATCH": {
+            "TITLE": "ロットとバッチ",
+            "DESCRIPTION": "原材料ロット、WIP、完成品の関連性を追跡し、品質問題発生時の原因特定と影響範囲の特定に役立てます。"
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "原価から利益への影響まで追跡",
+        "DESCRIPTION": "製造原価は標準原価から実績原価へと推移します。材料費、直接労務費、製造間接費が\n工程（routing）に沿って累積され、WIPおよび完成品評価額を形成します。",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "原価計算の例 / 1ユニットあたり",
+        "COLUMNS": {
+          "COMPONENT": "原価要素",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "合計 (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "不利差異（Unfavourable variance）",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "実績売上総利益",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "計画と実績を比較してMOステータスを確認します。Production completeは出荷・請求と分離して管理されるため、各ステータスが明確に把握できます。",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "標準原価と\nコストロールアップ",
+            "DESCRIPTION": "標準原材料費、直接労務費、工場間接費を設定。当工程の原価は累積合計を再計算することなく前工程の評価額へ積み上げられます。"
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "実績と仕訳計上",
+            "DESCRIPTION": "実績材料費は在庫取引に連動し、労務費・間接費は実績入力や配賦計算から算出。関連する生産トランザクションから会計仕訳が生成されます。"
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "原価差異と\n収益性分析",
+            "DESCRIPTION": "同一出来高基準で標準と実績を比較し、期間調整（reconciliation）により差異の要因と売上原価（COGS）・製品利益への影響を明らかにします。"
+          }
         }
       }
     }

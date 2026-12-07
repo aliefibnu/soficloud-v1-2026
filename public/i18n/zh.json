@@ -856,11 +856,7 @@
       "COLUMN_2": {
         "TITLE": "凭证过账与科目映射",
         "SUBTITLE": "所有交易皆可完整追溯至原始单据。冲销或调整均遵循合规流程，具备变更留痕与授权审批。",
-        "ITEMS": [
-          "日记账 (Journal)",
-          "科目余额表 (Trial Balance)",
-          "总分类账 (General Ledger)"
-        ]
+        "ITEMS": ["日记账 (Journal)", "科目余额表 (Trial Balance)", "总分类账 (General Ledger)"]
       },
       "COLUMN_3": {
         "TITLE": "财务成果",
@@ -883,34 +879,19 @@
           "TITLE": "运营部门",
           "SUBTITLE": "进行中的业务",
           "DESCRIPTION": "未结订单、未交采购、到货验收、实时库存、物料到位、生产进度及项目状态一览。",
-          "TAGS": [
-            "Sales",
-            "Procurement",
-            "Inventory",
-            "Production"
-          ]
+          "TAGS": ["Sales", "Procurement", "Inventory", "Production"]
         },
         "FINANCIAL": {
           "TITLE": "财务部门",
           "SUBTITLE": "已记账的核算",
           "DESCRIPTION": "应收账款、应付账款、资金银行、总账、试算表、损益表、资产负债表及现金流汇总。",
-          "TAGS": [
-            "AR",
-            "AP",
-            "Cash & Bank",
-            "Accounting"
-          ]
+          "TAGS": ["AR", "AP", "Cash & Bank", "Accounting"]
         },
         "MANAGEMENT": {
           "TITLE": "管理层",
           "SUBTITLE": "需决策的事项",
           "DESCRIPTION": "仪表板与深度分析助力洞察销售趋势、制造工本、项目预实对比及需重点关注的异动单据。",
-          "TAGS": [
-            "Dashboard",
-            "Analytics",
-            "Project",
-            "Control"
-          ]
+          "TAGS": ["Dashboard", "Analytics", "Project", "Control"]
         }
       }
     },
@@ -1553,11 +1534,26 @@
         "HEADING": "基于更清晰的成本与毛利依据制定销售价格",
         "DESCRIPTION": "估算可关联 BOM 与工艺路线（Routing），在生成报价单前即以物料、生产工序及估算 COGS 作为定价依据。",
         "STEPS": {
-          "INQUIRY": { "TITLE": "Inquiry", "SUBTITLE": "Requirement" },
-          "BOM_ROUTING": { "TITLE": "BOM & Routing", "SUBTITLE": "Cost driver" },
-          "ESTIMATED_COGS": { "TITLE": "Estimated COGS", "SUBTITLE": "Cost basis" },
-          "SELLING_PRICE": { "TITLE": "Selling Price", "SUBTITLE": "Margin review" },
-          "QUOTATION": { "TITLE": "Quotation", "SUBTITLE": "Customer offer" }
+          "INQUIRY": {
+            "TITLE": "Inquiry",
+            "SUBTITLE": "Requirement"
+          },
+          "BOM_ROUTING": {
+            "TITLE": "BOM & Routing",
+            "SUBTITLE": "Cost driver"
+          },
+          "ESTIMATED_COGS": {
+            "TITLE": "Estimated COGS",
+            "SUBTITLE": "Cost basis"
+          },
+          "SELLING_PRICE": {
+            "TITLE": "Selling Price",
+            "SUBTITLE": "Margin review"
+          },
+          "QUOTATION": {
+            "TITLE": "Quotation",
+            "SUBTITLE": "Customer offer"
+          }
         }
       },
       "FULFILLMENT": {
@@ -1566,11 +1562,26 @@
         "HEADING": "让客户需求成为库存与生产的实际驱动输入",
         "DESCRIPTION": "可用的产成品（Finished Goods）可立即预留；缺口将进入 SO Unplanned 并传递至生产计划与制造环节。",
         "STAGES": {
-          "SALES_ORDER": { "TITLE": "Sales Order", "SUBTITLE": "Customer demand" },
-          "FG_AVAILABLE": { "TITLE": "FG Availability", "SUBTITLE": "Stock check" },
-          "RESERVE_FG": { "TITLE": "Reserve FG", "SUBTITLE": "Available" },
-          "SO_UNPLANNED": { "TITLE": "SO Unplanned", "SUBTITLE": "Shortage" },
-          "PRODUCTION": { "TITLE": "Production", "SUBTITLE": "Fulfill" }
+          "SALES_ORDER": {
+            "TITLE": "Sales Order",
+            "SUBTITLE": "Customer demand"
+          },
+          "FG_AVAILABLE": {
+            "TITLE": "FG Availability",
+            "SUBTITLE": "Stock check"
+          },
+          "RESERVE_FG": {
+            "TITLE": "Reserve FG",
+            "SUBTITLE": "Available"
+          },
+          "SO_UNPLANNED": {
+            "TITLE": "SO Unplanned",
+            "SUBTITLE": "Shortage"
+          },
+          "PRODUCTION": {
+            "TITLE": "Production",
+            "SUBTITLE": "Fulfill"
+          }
         }
       },
       "VISIBILITY": {
@@ -1582,9 +1593,18 @@
         "BOARD_ORDER_CODE": "SO-2609-0182",
         "BOARD_BADGE": "67% complete",
         "ROWS": {
-          "ORDER": { "LABEL": "Order", "VALUE": "Confirmed" },
-          "FULFILLMENT": { "LABEL": "Fulfillment", "VALUE": "In Production" },
-          "FINANCIAL": { "LABEL": "Financial", "VALUE": "Not Invoiced" }
+          "ORDER": {
+            "LABEL": "Order",
+            "VALUE": "Confirmed"
+          },
+          "FULFILLMENT": {
+            "LABEL": "Fulfillment",
+            "VALUE": "In Production"
+          },
+          "FINANCIAL": {
+            "LABEL": "Financial",
+            "VALUE": "Not Invoiced"
+          }
         }
       }
     },
@@ -1597,19 +1617,71 @@
       "PREV_ARIA": "上一流程阶段",
       "NEXT_ARIA": "下一流程阶段",
       "STAGES": {
-        "STAGE_01": { "NUMBER": "01", "TITLE": "Customer Inquiry", "SUBTITLE": "RFQ" },
-        "STAGE_02": { "NUMBER": "02", "TITLE": "Cost Estimate", "SUBTITLE": "COGS" },
-        "STAGE_03": { "NUMBER": "03", "TITLE": "Quotation", "SUBTITLE": "Offer" },
-        "STAGE_04": { "NUMBER": "04", "TITLE": "Sales Order", "SUBTITLE": "Demand" },
-        "STAGE_05": { "NUMBER": "05", "TITLE": "Credit & Pricing", "SUBTITLE": "Control" },
-        "STAGE_06": { "NUMBER": "06", "TITLE": "FG Reservation", "SUBTITLE": "Fulfill" },
-        "STAGE_07": { "NUMBER": "07", "TITLE": "Production", "SUBTITLE": "Shortage" },
-        "STAGE_08": { "NUMBER": "08", "TITLE": "Logistics", "SUBTITLE": "Container" },
-        "STAGE_09": { "NUMBER": "09", "TITLE": "Packing List", "SUBTITLE": "Shipment" },
-        "STAGE_10": { "NUMBER": "10", "TITLE": "Delivery Order", "SUBTITLE": "Delivery" },
-        "STAGE_11": { "NUMBER": "11", "TITLE": "Sales Invoice", "SUBTITLE": "Billing" },
-        "STAGE_12": { "NUMBER": "12", "TITLE": "Receivable", "SUBTITLE": "AR" },
-        "STAGE_13": { "NUMBER": "13", "TITLE": "Payment", "SUBTITLE": "Collected" }
+        "STAGE_01": {
+          "NUMBER": "01",
+          "TITLE": "Customer Inquiry",
+          "SUBTITLE": "RFQ"
+        },
+        "STAGE_02": {
+          "NUMBER": "02",
+          "TITLE": "Cost Estimate",
+          "SUBTITLE": "COGS"
+        },
+        "STAGE_03": {
+          "NUMBER": "03",
+          "TITLE": "Quotation",
+          "SUBTITLE": "Offer"
+        },
+        "STAGE_04": {
+          "NUMBER": "04",
+          "TITLE": "Sales Order",
+          "SUBTITLE": "Demand"
+        },
+        "STAGE_05": {
+          "NUMBER": "05",
+          "TITLE": "Credit & Pricing",
+          "SUBTITLE": "Control"
+        },
+        "STAGE_06": {
+          "NUMBER": "06",
+          "TITLE": "FG Reservation",
+          "SUBTITLE": "Fulfill"
+        },
+        "STAGE_07": {
+          "NUMBER": "07",
+          "TITLE": "Production",
+          "SUBTITLE": "Shortage"
+        },
+        "STAGE_08": {
+          "NUMBER": "08",
+          "TITLE": "Logistics",
+          "SUBTITLE": "Container"
+        },
+        "STAGE_09": {
+          "NUMBER": "09",
+          "TITLE": "Packing List",
+          "SUBTITLE": "Shipment"
+        },
+        "STAGE_10": {
+          "NUMBER": "10",
+          "TITLE": "Delivery Order",
+          "SUBTITLE": "Delivery"
+        },
+        "STAGE_11": {
+          "NUMBER": "11",
+          "TITLE": "Sales Invoice",
+          "SUBTITLE": "Billing"
+        },
+        "STAGE_12": {
+          "NUMBER": "12",
+          "TITLE": "Receivable",
+          "SUBTITLE": "AR"
+        },
+        "STAGE_13": {
+          "NUMBER": "13",
+          "TITLE": "Payment",
+          "SUBTITLE": "Collected"
+        }
       }
     },
     "FUNCTIONAL_DEPTH": {
@@ -1668,22 +1740,52 @@
           "HEADING": "客户需求直接进入生产计划环节。",
           "DESCRIPTION": "可用库存即时预留，缺口将转为 SO Unplanned 并由计划部门审核后流转至制造。",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Sales Order" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "FG Reservation" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "SO Unplanned" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Sales Order"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "FG Reservation"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "SO Unplanned"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         },
         "PACKING_TO_DELIVERY": {
           "HEADING": "装箱成为生成交货单（DO）前的运营执行层。",
           "DESCRIPTION": "可用库存即时预留，缺口将转为 SO Unplanned 并由计划部门审核后流转至制造。",
           "STEPS": {
-            "STEP_01": { "NUMBER": "01", "LABEL": "Logistics" },
-            "STEP_02": { "NUMBER": "02", "LABEL": "Container" },
-            "STEP_03": { "NUMBER": "03", "LABEL": "Packing List" },
-            "STEP_04": { "NUMBER": "04", "LABEL": "Production Planning" },
-            "STEP_05": { "NUMBER": "05", "LABEL": "Manufacturing" }
+            "STEP_01": {
+              "NUMBER": "01",
+              "LABEL": "Logistics"
+            },
+            "STEP_02": {
+              "NUMBER": "02",
+              "LABEL": "Container"
+            },
+            "STEP_03": {
+              "NUMBER": "03",
+              "LABEL": "Packing List"
+            },
+            "STEP_04": {
+              "NUMBER": "04",
+              "LABEL": "Production Planning"
+            },
+            "STEP_05": {
+              "NUMBER": "05",
+              "LABEL": "Manufacturing"
+            }
           }
         }
       }
@@ -1702,40 +1804,88 @@
           "TAG": "ORDER",
           "TITLE": "Commercial",
           "METRICS": {
-            "M1": { "LABEL": "Order value", "VALUE": "Rp428 Jt" },
-            "M2": { "LABEL": "Price category", "VALUE": "Industrial A" },
-            "M3": { "LABEL": "Est. margin", "VALUE": "24.8%" },
-            "M4": { "LABEL": "Requested date", "VALUE": "18 Sep" }
+            "M1": {
+              "LABEL": "Order value",
+              "VALUE": "Rp428 Jt"
+            },
+            "M2": {
+              "LABEL": "Price category",
+              "VALUE": "Industrial A"
+            },
+            "M3": {
+              "LABEL": "Est. margin",
+              "VALUE": "24.8%"
+            },
+            "M4": {
+              "LABEL": "Requested date",
+              "VALUE": "18 Sep"
+            }
           }
         },
         "FULFILLMENT": {
           "TAG": "FULFILLMENT",
           "TITLE": "Inventory & Production",
           "METRICS": {
-            "M1": { "LABEL": "FG available", "VALUE": "18 unit" },
-            "M2": { "LABEL": "Reserved", "VALUE": "18 unit" },
-            "M3": { "LABEL": "Outstanding", "VALUE": "7 unit" },
-            "M4": { "LABEL": "Production", "VALUE": "In planning" }
+            "M1": {
+              "LABEL": "FG available",
+              "VALUE": "18 unit"
+            },
+            "M2": {
+              "LABEL": "Reserved",
+              "VALUE": "18 unit"
+            },
+            "M3": {
+              "LABEL": "Outstanding",
+              "VALUE": "7 unit"
+            },
+            "M4": {
+              "LABEL": "Production",
+              "VALUE": "In planning"
+            }
           }
         },
         "LOGISTICS": {
           "TAG": "LOGISTICS",
           "TITLE": "Shipment & Delivery",
           "METRICS": {
-            "M1": { "LABEL": "Packing", "VALUE": "Draft" },
-            "M2": { "LABEL": "Container", "VALUE": "1 × 20 FT" },
-            "M3": { "LABEL": "Shipment ref.", "VALUE": "Pending" },
-            "M4": { "LABEL": "Delivery", "VALUE": "Scheduled" }
+            "M1": {
+              "LABEL": "Packing",
+              "VALUE": "Draft"
+            },
+            "M2": {
+              "LABEL": "Container",
+              "VALUE": "1 × 20 FT"
+            },
+            "M3": {
+              "LABEL": "Shipment ref.",
+              "VALUE": "Pending"
+            },
+            "M4": {
+              "LABEL": "Delivery",
+              "VALUE": "Scheduled"
+            }
           }
         },
         "FINANCIAL": {
           "TAG": "FINANCIAL",
           "TITLE": "Billing & Collection",
           "METRICS": {
-            "M1": { "LABEL": "Invoice", "VALUE": "Not issued" },
-            "M2": { "LABEL": "Outstanding AR", "VALUE": "Rp0" },
-            "M3": { "LABEL": "Amount paid", "VALUE": "Prepaid 20%" },
-            "M4": { "LABEL": "Credit exposure", "VALUE": "Within limit" }
+            "M1": {
+              "LABEL": "Invoice",
+              "VALUE": "Not issued"
+            },
+            "M2": {
+              "LABEL": "Outstanding AR",
+              "VALUE": "Rp0"
+            },
+            "M3": {
+              "LABEL": "Amount paid",
+              "VALUE": "Prepaid 20%"
+            },
+            "M4": {
+              "LABEL": "Credit exposure",
+              "VALUE": "Within limit"
+            }
           }
         }
       }
@@ -2039,12 +2189,671 @@
           "DESCRIPTION": "自动识别收货入库及供应商单据的延迟录入。"
         },
         "CARD_2": {
-          "TITLE": "应收与应付",
-          "DESCRIPTION": "涵盖 AR/AP 账龄分析、客户/供应商对账单及到期日分析。"
+          "DESCRIPTION": "区分运营延误与行政延误。"
         },
         "CARD_3": {
-          "TITLE": "财务会计报表",
-          "DESCRIPTION": "提供总账、试算平衡表、日记账清单及科目明细变动。"
+          "DESCRIPTION": "为评估流程纪律和团队工作量提供客观数据。"
+        }
+      }
+    },
+    "SUBPAGE_3_SUBFOOTER": {
+      "TITLE": "了解企业采购如何从需求到付款实现有效管控。",
+      "DESCRIPTION": "与 SOFICloud 团队讨论 MRP、供应商寻源、审批、收货、发票和 Procure-to-Pay Tracking 流程。"
+    }
+  },
+  "INVENTORY_MANAGEMENT_4": {
+    "HERO": {
+      "TITLE_LINE_1": "智能库存管理",
+      "TITLE_LINE_2": "智慧仓储",
+      "TITLE_LINE_3": "全面掌握",
+      "TITLE_LINE_4": "库存可视化",
+      "DESCRIPTION": "SOFICloud 将收货、存储位置、库存可用量、内部调拨、拣货和发货整合为统一、准确且可追溯的库存与仓储流程。",
+      "BADGE_NUMBER": "04",
+      "BADGE_LABEL": "库存与仓储管理",
+      "ILLUSTRATION_ALT": "SOFICloud 库存清单、库存箱和铅笔插图"
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "在一个集成视图中实现\n库存可视化与管控",
+      "DESCRIPTION": "SOFICloud 将从收货到发货的库存流程连接起来，让您在一个集成视图中查看商品位置、库存状况、工作量和问题。",
+      "CTA_LEARN_MORE": "了解更多",
+      "CTA_SR_CONTEXT": "从收货到发货的库存流程"
+    },
+    "SUBPAGE_4_SUBFOOTER": {
+      "TITLE": "在一个系统中查看现有库存、可用库存、\n已分配数量及其实际物理位置。",
+      "DESCRIPTION": "与 SOFICloud 团队交流多仓库管理、库位管理、条码作业、库存分配、调拨、\n盘点、补货与流转追踪。"
+    },
+    "INVENTORY_SUBCOMP_1": {
+      "TITLE": "追踪单个商品从收货\n到发货的全过程",
+      "SUBTITLE": "每次移动都会保留单据参考、数量、来源位置、目标位置和最新状态。",
+      "JOURNEY_EYEBROW": "商品流转",
+      "ITEM_NAME": "AC Compressor AWS",
+      "STEPS_ARIA_LABEL": "商品从收货到发货的流转步骤",
+      "STEPS": {
+        "PRODUCTION_SOURCE": { "TITLE": "采购单 / 生产", "DETAIL": "来源" },
+        "GOODS_RECEIPT": { "TITLE": "收货", "DETAIL": "GRN-260845" },
+        "WAREHOUSE": { "TITLE": "仓库", "DETAIL": "Batam Main" },
+        "STORAGE": { "TITLE": "库位", "DETAIL": "R03-L02-G04-902" },
+        "INTERNAL_TRANSFER": { "TITLE": "内部调拨", "DETAIL": "WHL-260901" },
+        "ALLOCATION": { "TITLE": "分配", "DETAIL": "12 PCS" },
+        "PICKING": { "TITLE": "拣货", "DETAIL": "待处理" },
+        "SHIPMENT_ISSUE": { "TITLE": "发货 / 出库", "DETAIL": "下一步" }
+      },
+      "SUMMARY_ARIA_LABEL": "采购、收货与付款摘要",
+      "SUMMARY": {
+        "PURCHASE_REQUISITION": { "LABEL": "PR-260908", "VALUE": "采购申请" },
+        "PO_VALUE": { "LABEL": "采购订单金额", "VALUE": "Rp96 Jt" },
+        "RECEIVED": { "LABEL": "已收货", "VALUE": "100%" },
+        "PAID": { "LABEL": "已付款", "VALUE": "Rp96 Jt" }
+      }
+    },
+    "INVENTORY_SUBCOMP_2": {
+      "TITLE": "精准掌握每件商品的位置",
+      "SUBTITLE": "分级库位结构帮助仓库团队了解商品位置、数量、可用性及准确的存储参考信息。",
+      "HEALTH_EYEBROW": "库存健康状况",
+      "PERIOD": "2026年9月",
+      "ACCURACY": "98.6% 准确率",
+      "TABLE_CAPTION": "2026年9月库存健康状况摘要",
+      "TABLE_COLUMNS": { "METRIC": "指标", "VALUE": "数值" },
+      "METRICS": {
+        "ITEM": { "LABEL": "商品", "VALUE": "Rp100 Jt" },
+        "ON_HAND": { "LABEL": "现有库存", "VALUE": "Rp96 Jt" },
+        "ALLOCATED": { "LABEL": "已分配", "VALUE": "100%" },
+        "AVAILABLE": { "LABEL": "可用库存", "VALUE": "Rp100 Jt" },
+        "LAST_MOVEMENT": { "LABEL": "最近移动", "VALUE": "Rp96 Jt" },
+        "REFERENCE": { "LABEL": "参考信息", "VALUE": "100%" }
+      },
+      "LOCATION_PATH_ARIA_LABEL": "商品库位路径：Batam Main、A区、R03货架、02层、04列、S02货架",
+      "LOCATIONS": {
+        "BATAM_MAIN": "Batam Main",
+        "ZONE_A": "A区",
+        "RACK_R03": "R03货架",
+        "LEVEL_02": "02层",
+        "COLUMN_04": "04列",
+        "SHELF_S02": "S02货架"
+      }
+    },
+    "INVENTORY_SUBCOMP_3": {
+      "TITLE": "在一个管理视图中掌握库存状态、\n作业负荷与异常情况",
+      "SUBTITLE": "管理层可简洁查看库存准确率、入库动态、待拣货任务、未完成调拨及补货需求。",
+      "DASHBOARD_EYEBROW": "库存仪表板",
+      "DASHBOARD_TITLE": "全部仓库 – 2026年7月",
+      "UPDATED_AT": "更新 08:30",
+      "KPIS_ARIA_LABEL": "全部仓库库存状态与准确率汇总",
+      "KPIS": {
+        "TOTAL_STOCK_UNITS": {
+          "LABEL": "库存总件数",
+          "VALUE": "12,480",
+          "CAPTION": "合并汇总"
+        },
+        "ALLOCATED": {
+          "LABEL": "已分配",
+          "VALUE": "1,240",
+          "CAPTION": "预留需求"
+        },
+        "INCOMING": {
+          "LABEL": "预计入库",
+          "VALUE": "860",
+          "CAPTION": "未完成入库"
+        },
+        "BELOW_MIN_STOCK": {
+          "LABEL": "低于最低库存",
+          "VALUE": "320",
+          "CAPTION": "需要处理"
+        },
+        "STOCK_ACCURACY": {
+          "LABEL": "库存准确率",
+          "VALUE": "98.6%",
+          "CAPTION": "最新盘点"
+        }
+      },
+      "WORKLOAD": {
+        "EYEBROW": "仓库作业",
+        "TITLE": "当前作业负荷",
+        "LIST_ARIA_LABEL": "当前仓库作业负荷列表",
+        "ITEMS": {
+          "PENDING_RECEIVING": "待收货",
+          "PENDING_PICKING": "待拣货",
+          "OPEN_TRANSFER": "未完成调拨"
+        }
+      },
+      "EXCEPTIONS": {
+        "EYEBROW": "需要关注",
+        "TITLE": "库存异常",
+        "LIST_ARIA_LABEL": "需要关注的库存异常列表",
+        "ITEMS": {
+          "BELOW_MIN_STOCK": {
+            "TITLE": "320 项商品低于最低库存",
+            "ACTION": "查看补货"
+          },
+          "OPEN_ADJUSTMENT": {
+            "TITLE": "9 份库存调整单待处理",
+            "ACTION": "完成审批"
+          },
+          "SLOW_MOVING_ITEMS": {
+            "TITLE": "184 项滞销商品",
+            "ACTION": "查看分析"
+          }
+        }
+      }
+    },
+    "FOUR_MAIN_STRENGTHS": {
+      "TITLE": "库存与仓库管理的四大核心优势",
+      "SUBTITLE": "每项能力均展示库存状况、实际位置、仓库作业及需要采取的操作。",
+      "STOCK": {
+        "RIBBON_TITLE": "实时库存可视化与管控",
+        "RIBBON_TAG": "查看",
+        "HEADING": "做出运营决策前先查看实际库存",
+        "DESCRIPTION": "可按仓库、库位、可用状态以及入库和出库需求查看库存状况。",
+        "BOARD_EYEBROW": "库存状况",
+        "BOARD_ITEM": "AC Compressor AWS",
+        "METRICS": {
+          "ON_HAND": "现有库存",
+          "ON_HAND_VALUE": "48 PCS",
+          "AVAILABLE": "可用",
+          "AVAILABLE_VALUE": "36 PCS",
+          "ALLOCATED": "已分配",
+          "ALLOCATED_VALUE": "12 PCS",
+          "INCOMING": "即将入库",
+          "INCOMING_VALUE": "28 PCS"
+        }
+      },
+      "LOCATION": {
+        "RIBBON_TITLE": "智能仓库库位管理",
+        "RIBBON_TAG": "定位",
+        "HEADING": "精确掌握商品的实际位置及存储库位",
+        "DESCRIPTION": "仓库结构可根据运营需求设置，并支持上架、调拨和拣货。",
+        "FLOW_LABEL": "仓库库位层级",
+        "STEPS": {
+          "WAREHOUSE": "仓库",
+          "WAREHOUSE_VALUE": "Batam Main",
+          "RACK": "货架",
+          "RACK_VALUE": "R03",
+          "LEVEL": "层级",
+          "LEVEL_VALUE": "L02",
+          "COLUMN": "列",
+          "COLUMN_VALUE": "C04",
+          "SHELF_BIN": "货架 / 储位",
+          "SHELF_BIN_VALUE": "S02"
+        }
+      },
+      "MOVEMENT": {
+        "RIBBON_TITLE": "可追溯的收货、拣货与配送",
+        "RIBBON_TAG": "移动",
+        "HEADING": "收货、上架、拣货和发货在同一流程中完成",
+        "DESCRIPTION": "商品条码、序列号和库位有助于确保商品、数量和位置准确。",
+        "FLOW_LABEL": "仓库商品移动流程",
+        "STAGES": {
+          "RECEIVING": "收货",
+          "RECEIVING_DETAIL": "入库",
+          "SCAN": "扫描",
+          "SCAN_DETAIL": "识别",
+          "PUT_AWAY": "上架",
+          "PUT_AWAY_DETAIL": "存储",
+          "PICKING": "拣货",
+          "PICKING_DETAIL": "备货",
+          "SHIPMENT": "发货",
+          "SHIPMENT_DETAIL": "出库"
+        }
+      },
+      "HEALTH": {
+        "RIBBON_TITLE": "可追溯的收货、拣货与配送",
+        "RIBBON_TAG": "移动",
+        "HEADING": "收货、上架、拣货和发货在同一流程中完成",
+        "DESCRIPTION": "商品条码、序列号和库位有助于确保商品、数量和位置准确。",
+        "BOARD_EYEBROW": "库存健康度",
+        "PERIOD": "2026年9月",
+        "ACCURACY": "准确率 98.6%",
+        "METRICS": {
+          "BELOW_MINIMUM": "低于最低库存",
+          "BELOW_MINIMUM_VALUE": "Rp100 Jt",
+          "SLOW_MOVING": "滞销商品",
+          "SLOW_MOVING_VALUE": "Rp96 Jt",
+          "OPEN_ADJUSTMENT": "待处理调整",
+          "OPEN_ADJUSTMENT_VALUE": "100%"
+        }
+      }
+    },
+    "FURTHER_CONTROL": {
+      "TITLE": "深入掌控每件商品及其流转",
+      "SUBTITLE": "这十项能力回答四个关键问题：库存数量、实际位置、可用性，以及改变库存的交易。",
+      "CARDS": {
+        "MULTI_WAREHOUSE": {
+          "TITLE": "多仓库与多库位库存管理",
+          "DESCRIPTION": "按站点、仓库和库位监控库存，并统一查看汇总库存状况。"
+        },
+        "ADVANCED_BIN": {
+          "TITLE": "高级货箱 / 货架库位管理",
+          "DESCRIPTION": "通过货架、层、列和储位结构精确定位商品。"
+        },
+        "BARCODE_DRIVEN": {
+          "TITLE": "条码驱动的收货、上架与拣货",
+          "DESCRIPTION": "扫描商品和存储位置，减少商品、数量和库位错误。"
+        },
+        "SERIAL_NUMBER": {
+          "TITLE": "序列号追溯",
+          "DESCRIPTION": "记录序列号，追踪每件商品从收货到出库的全过程。"
+        },
+        "AVAILABILITY": {
+          "TITLE": "库存可用量与分配管控",
+          "DESCRIPTION": "清晰区分现有、可用、预留、即将入库和未完成库存。"
+        },
+        "MINIMUM_STOCK": {
+          "TITLE": "最低库存与补货计划",
+          "DESCRIPTION": "根据最低库存识别补货需求，并传递至采购流程。"
+        },
+        "STOCK_TRANSFER": {
+          "TITLE": "库存调拨与内部移动管控",
+          "DESCRIPTION": "仓库和库位之间的调拨均保留清晰的单据记录。"
+        },
+        "CYCLE_COUNT": {
+          "TITLE": "循环盘点、库存盘点与调整",
+          "DESCRIPTION": "通过实物盘点、差异和调整保持库存准确并留存修正记录。"
+        },
+        "INVENTORY_AGING": {
+          "TITLE": "库存库龄、流转与分析",
+          "DESCRIPTION": "识别快动、慢动、呆滞及过量库存，并明确后续处理措施。"
+        },
+        "END_TO_END": {
+          "TITLE": "端到端追踪与仓库仪表板",
+          "DESCRIPTION": "在统一视图中连接收货、存储、调拨、分配、拣货和发货。"
+        }
+      }
+    }
+  },
+  "MANUFACTURING_CONTROL_5": {
+    "HERO": {
+      "TITLE_LINE_1": "从产品结构",
+      "TITLE_LINE_2": "到实际成本",
+      "TITLE_LINE_3": "全面掌控",
+      "TITLE_LINE_4": "生产制造",
+      "DESCRIPTION": "在一个集成系统中管理从物料计划、设备产能到生产品质与成本的全流程生产业务，让各部门均可实时监控并追溯生产数据。",
+      "BADGE_NUMBER": "05",
+      "BADGE_LABEL": "制造与生产管控",
+      "ILLUSTRATION_ALT": "SOFICloud 工业机械臂、带生产货箱的传送带与制造齿轮插图"
+    },
+    "MANUFACTURING_COMP_1": {
+      "TITLE": "生产数据直接传导\n并影响财务报表",
+      "SUBTITLE": "需求、物料、生产活动、库存价值和成本通过跨部门业务流转保持实时联动。",
+      "CARDS": {
+        "SALES": {
+          "TITLE": "销售",
+          "DESCRIPTION": "需求与履约交付需求"
+        },
+        "PROCUREMENT": {
+          "TITLE": "采购",
+          "DESCRIPTION": "物料短缺与采购执行"
+        },
+        "INVENTORY_WAREHOUSE": {
+          "TITLE": "库存与仓储",
+          "DESCRIPTION": "领料、退料、在制品与产成品"
+        },
+        "QUALITY": {
+          "TITLE": "质量",
+          "DESCRIPTION": "检验结果、损耗与批次"
+        },
+        "FINANCIAL_MANAGEMENT": {
+          "TITLE": "财务管理",
+          "DESCRIPTION": "凭证、估值、主营成本与盈利分析"
+        }
+      }
+    },
+    "MANUFACTURING_COMP_2": {
+      "TITLE_LINE_1": "精细至每个环节的",
+      "TITLE_LINE_2": "生产制造管控",
+      "SUBTITLE": "十二项核心能力，全面支撑生产计划（PPIC）、车间生产、仓储、质量与成本会计工作。",
+      "CARDS": {
+        "BOM_ROUTING": {
+          "TITLE": "BOM 与\n工艺路线管理",
+          "DESCRIPTION": "定义物料结构、工序阶段、工作中心、机台设备、标准工时与标准成本。"
+        },
+        "VERSION_MATERIAL": {
+          "TITLE": "版本与\n替代料管理",
+          "DESCRIPTION": "统一管理 BOM 版本、生效日期、单位换算以及替代物料方案。"
+        },
+        "SO_UNPLANNED": {
+          "TITLE": "未排产订单与\n计划向导",
+          "DESCRIPTION": "归集未排产销售需求，并将其一键转化为生产计划与制造工单（MO）。"
+        },
+        "MACHINE_CAPACITY": {
+          "TITLE": "机台产能与\n日排程",
+          "DESCRIPTION": "灵活配置产能、工作日历、班次、设备、每日产量及交货期限。"
+        },
+        "INSTANT_MATERIAL": {
+          "TITLE": "即时齐套与\n物料可用性",
+          "DESCRIPTION": "结合可用量、已预留、在途量、缺料与替代料信息实时核查 BOM 需求。"
+        },
+        "MATERIAL_BOOKING": {
+          "TITLE": "物料预留与\n采购联动",
+          "DESCRIPTION": "按制造工单锁定所需物料，并将缺料需求直接转入采购流程。"
+        },
+        "MANUFACTURING_ORDER": {
+          "TITLE": "制造工单\n全流程控制",
+          "DESCRIPTION": "实时监控生产工单、工艺路线、进度、计划与实际对比及完工状态。"
+        },
+        "SHOP_FLOOR": {
+          "TITLE": "车间实绩与\n在制品（WIP）追踪",
+          "DESCRIPTION": "记录领料与退料、工时、产出以及工序间的在制品流转。"
+        },
+        "QUALITY_LOSS": {
+          "TITLE": "质量与\n生产损耗管控",
+          "DESCRIPTION": "全面追踪生产过程中的良品产出、不良品（NG）、返工、报废与损耗。"
+        },
+        "LOT_TRACEABILITY": {
+          "TITLE": "批次与\n生产追溯",
+          "DESCRIPTION": "贯通追踪原材料、在制品、产成品与生产批次之间的关联关系。"
+        },
+        "STANDARD_COST": {
+          "TITLE": "标准成本与\n自动凭证",
+          "DESCRIPTION": "将料、工、费归集至在制品及产成品，并自动生成对应会计凭证。"
+        },
+        "ACTUAL_COST": {
+          "TITLE": "实际成本与\n差异分析",
+          "DESCRIPTION": "对比实际成本与标准成本，评估成本差异、主营成本（COGS）与盈利能力。"
+        }
+      }
+    },
+    "MAIN_SUBFOOTER": {
+      "TITLE": "从生产计划到盈利分析的\n全流程集成与管控",
+      "DESCRIPTION": "SOFICloud 将生产计划、品质管理与成本控制融为一体，\n助力企业实时监控产出成果与整体盈利水平。",
+      "CTA_LEARN_MORE": "了解更多"
+    },
+    "MANUFACTURE_SUBCOMP_1": {
+      "TITLE": "每个职能皆有掌控\n全体团队共享基准",
+      "SUBTITLE": "从生产基础数据到成本评估，选择您想深入了解的模块领域",
+      "TABS_ARIA_LABEL": "制造管控领域",
+      "PLACEHOLDER_NOTE": "该领域的详细内容正在准备中。",
+      "TABS": {
+        "MASTER_DATA": {
+          "TITLE": "MASTER DATA PRODUCTION",
+          "SUBTITLE": "构建一致可靠的生产基础数据"
+        },
+        "PLANNING_SCHEDULING": {
+          "TITLE": "PRODUCTION PLANNING & SCHEDULING",
+          "SUBTITLE": "将销售需求转化为可执行生产计划"
+        },
+        "MATERIAL_PLANNING": {
+          "TITLE": "MATERIAL PLANNING & READINESS",
+          "SUBTITLE": "掌握齐套状态，及时跟进缺料项"
+        },
+        "EXECUTION_WIP": {
+          "TITLE": "MANUFACTURING EXECUTION & WIP",
+          "SUBTITLE": "实时监控车间现场真实执行情况"
+        },
+        "QUALITY_TRACEABILITY": {
+          "TITLE": "QUALITY & TRACEABILITY",
+          "SUBTITLE": "管控良品产出、损耗与产品追溯链"
+        },
+        "COSTING_VARIANCE": {
+          "TITLE": "PRODUCTION COSTING & VARIANCE",
+          "SUBTITLE": "追溯生产成本直至利润影响分析"
+        }
+      },
+      "MASTER_DATA_PANEL": {
+        "HEADING": "构建一致可靠的生产基础数据",
+        "DESCRIPTION": "BOM 与工艺路线作为物料需求、作业顺序、标准工时与成本核算的统一依据。\n产品结构变更可通过版本号与生效日期全程追溯。",
+        "BANNER_TITLE": "Master Data Production",
+        "BOM_EYEBROW": "产品结构示例",
+        "FG_TITLE": "实木餐桌 – FG",
+        "COMPONENTS": {
+          "WOOD_BOARD": {
+            "TITLE": "实木桌板",
+            "TYPE": "原材料"
+          },
+          "TABLE_LEGS": {
+            "TITLE": "实木桌腿",
+            "TYPE": "原材料"
+          },
+          "PAINT_PACKAGING": {
+            "TITLE": "涂料与包装",
+            "TYPE": "工艺物料"
+          }
+        },
+        "ROUTING": {
+          "ASSEMBLY": "组装 (Assembly)",
+          "PAINTING": "涂装 (Painting)",
+          "PACKAGING": "包装 (Packaging)"
+        },
+        "FOOTNOTE": "BOM + 工艺路线 + 工作中心 + 标准工时构成计划排产与成本核算的基础",
+        "HIGHLIGHTS": {
+          "STRUCTURE_PROCESS": {
+            "TITLE": "结构与工艺",
+            "DESCRIPTION": "规划原材料（RM）、在制品（WIP）、半成品（SFG）与产成品（FG），并定义工艺路线、工作中心、机台与标准工时。"
+          },
+          "VERSION_UOM": {
+            "TITLE": "版本与单位",
+            "DESCRIPTION": "管理版本迭代、生效日期及件、千克、米、卷、包、箱等单位换算，确保需求与领用依据准确一致。"
+          },
+          "ALTERNATIVE_COST": {
+            "TITLE": "替代料与成本",
+            "DESCRIPTION": "设定替代物料方案及基础成本参数，为生产计划与标准成本核算提供支撑。"
+          }
+        }
+      },
+      "PLANNING_SCHEDULING_PANEL": {
+        "HEADING": "将销售需求转化为可执行生产计划",
+        "DESCRIPTION": "PPIC 审阅尚未排程的需求，并将其分解为按机台与班次执行的生产任务。\n结合产能、工作日历与交期，帮助团队制定切实可行的排产计划。",
+        "BANNER_TITLE": "Production Planning &\nScheduling",
+        "SCHEDULE_EYEBROW": "排程示意 / 班次 1",
+        "MACHINE_HEADER": "机台 / MO",
+        "DAYS": {
+          "MON": "周一",
+          "TUE": "周二",
+          "WED": "周三",
+          "THU": "周四",
+          "FRI": "周五"
+        },
+        "ROWS": {
+          "M01": {
+            "LABEL": "M01 – MO-01",
+            "STATUS": "生产",
+            "SR_RANGE": "周一至周二"
+          },
+          "M02": {
+            "LABEL": "M02 – MO-02",
+            "STATUS": "生产",
+            "SR_RANGE": "周二至周三"
+          },
+          "M03": {
+            "LABEL": "M03 – MO-03",
+            "STATUS": "计划",
+            "SR_RANGE": "周四至周五"
+          }
+        },
+        "FOOTNOTE": "MO-01 与 MO-02：物料已齐套。MO-03：在途来料，下达前待收货与检验",
+        "HIGHLIGHTS": {
+          "DEMAND_WIZARD": {
+            "TITLE": "需求与向导",
+            "DESCRIPTION": "SO Unplanned 汇总未入排程的需求，按 Review Demand、Planning Setup、Daily Planning 及 Confirm & Create MO 流程推进。"
+          },
+          "CAPACITY_SCHEDULE": {
+            "TITLE": "产能与排程",
+            "DESCRIPTION": "配置工作日历、班次、工时、机台与计划数量，通过多 MO 甘特图直观查看负荷及潜在产能冲突。"
+          },
+          "RELEASE_MO": {
+            "TITLE": "下达 MO",
+            "DESCRIPTION": "在下达制造工单前复核齐套与产能状况，清晰区分草稿计划与已具备执行条件的生产任务。"
+          }
+        }
+      },
+      "MATERIAL_PLANNING_PANEL": {
+        "HEADING": "掌握齐套状态，及时跟进缺料项。",
+        "DESCRIPTION": "围绕生产需求评估物料齐套状况。在正式投产前，需要将仓库现存、其他工单预留及\n在途来料放在同一视图下综合核验。",
+        "BANNER_TITLE": "Material Planning &\nReadiness",
+        "METRICS_EYEBROW": "齐套示意 / 单项物料",
+        "METRICS": {
+          "REQUIRED": {
+            "LABEL": "需求量",
+            "VALUE": "100 kg"
+          },
+          "ON_HAND": {
+            "LABEL": "在库量",
+            "VALUE": "90 kg"
+          },
+          "RESERVED": {
+            "LABEL": "已预留",
+            "VALUE": "30 kg"
+          },
+          "AVAILABLE": {
+            "LABEL": "可用量",
+            "VALUE": "60 kg"
+          },
+          "INCOMING": {
+            "LABEL": "在途量",
+            "VALUE": "25 kg"
+          },
+          "CURRENT_SHORTAGE": {
+            "LABEL": "当前缺料",
+            "VALUE": "40 kg"
+          }
+        },
+        "FOOTNOTE": "Available = 90 – 30 = 60 kg。待 25 kg 在途物料收货并具备投用条件后，剩余 15 kg 缺口将流转至采购部门跟进。",
+        "HIGHLIGHTS": {
+          "BOM_REQUIREMENT": {
+            "TITLE": "基于 BOM 的\n物料需求",
+            "DESCRIPTION": "无需先创建 Sales Order，即可自动计算所需数量并执行即时物料可用性检查。"
+          },
+          "CLEAR_AVAILABILITY": {
+            "TITLE": "清晰的\n可用状态",
+            "DESCRIPTION": "明确区分在库、已预留、可用、在途、缺料及齐套日期；在途物料尚未构成可直接领用的库存。"
+          },
+          "BOOKING_PROCUREMENT": {
+            "TITLE": "预留与\n采购衔接",
+            "DESCRIPTION": "按 MO 预留物料并评估合适的替代料方案，将缺料需求直接流转至 Purchase Requisition 与 Purchase Order。"
+          }
+        }
+      },
+      "EXECUTION_WIP_PANEL": {
+        "HEADING": "实时监控车间现场真实执行情况",
+        "DESCRIPTION": "Manufacturing Order 将作业计划落地至生产车间。分工序记录将\n物料消耗、工时、产出以及在制品位置一直贯通到成品完工。",
+        "BANNER_TITLE": "实时监控车间现场\n真实执行情况",
+        "PROGRESS_EYEBROW": "排程示意 / 班次 1",
+        "ROWS": {
+          "ASSEMBLY": {
+            "LABEL": "Assembly"
+          },
+          "PAINTING": {
+            "LABEL": "Painting"
+          },
+          "PACKAGING": {
+            "LABEL": "Packaging"
+          }
+        },
+        "FOOTNOTE": "对比计划与实际执行并复核 MO 状态。Production complete 与发货及开票分离管理，使每项状态清晰可读。",
+        "HIGHLIGHTS": {
+          "MATERIAL_ACTUAL": {
+            "TITLE": "实际物料",
+            "DESCRIPTION": "按实际执行情况记录发料（issue）与退料（return），物料消耗可追溯至生产需求及库存事务。"
+          },
+          "ROUTING_WIP": {
+            "TITLE": "工艺路线与 WIP",
+            "DESCRIPTION": "按工作中心、机台与班次跟踪作业活动，实时监控工序间 WIP 流转、实际产出以及实际工时。"
+          },
+          "PROGRESS_COMPLETION": {
+            "TITLE": "进度与\n完工状态",
+            "DESCRIPTION": "对比计划与实际执行并复核 MO 状态。Production complete 与发货及开票分离管理，使每项状态清晰可读。"
+          }
+        }
+      },
+      "QUALITY_TRACEABILITY_PANEL": {
+        "HEADING": "管控良品产出、损耗与产品追溯链",
+        "DESCRIPTION": "质量检验直接融入生产记录之中。检验结果与批次履历帮助团队\n完整追溯所用物料、经过的工序以及最终成品产出。",
+        "BANNER_TITLE": "Quality &\nTraceability",
+        "METRICS_EYEBROW": "检验结果示例 / 100 单位",
+        "METRICS": {
+          "GOOD_OUTPUT": {
+            "LABEL": "良品（Good output）",
+            "VALUE": "94"
+          },
+          "NG": {
+            "LABEL": "不良品（NG）",
+            "VALUE": "6"
+          },
+          "NG_REWORK": {
+            "LABEL": "NG → 返工（Rework）",
+            "VALUE": "4"
+          },
+          "NG_SCRAP": {
+            "LABEL": "NG → 报废（Scrap）",
+            "VALUE": "2"
+          }
+        },
+        "STAGES": {
+          "ASSEMBLY": "Assembly",
+          "PAINTING": "Painting",
+          "PACKAGING": "Packaging"
+        },
+        "FOOTNOTE": "MO-01 与 MO-02：物料已齐套。MO-03：在途来料，下达前待收货与检验",
+        "HIGHLIGHTS": {
+          "OUTPUT_LOSS": {
+            "TITLE": "产出与损耗",
+            "DESCRIPTION": "持续跟踪 good output、NG、rework、scrap 与 production loss，并按机台、班次或 Manufacturing Order 复盘产出表现。"
+          },
+          "QUALITY_CHECKPOINT": {
+            "TITLE": "质量检验节点",
+            "DESCRIPTION": "在关键工序节点记录检验结果，清晰区分合格品与需后续处理的工单任务。"
+          },
+          "LOT_BATCH": {
+            "TITLE": "批次与追溯",
+            "DESCRIPTION": "全面串联原材料批次、WIP 与成品之间的关系，在发生质量异常时快速定位并追溯源头。"
+          }
+        }
+      },
+      "COSTING_VARIANCE_PANEL": {
+        "HEADING": "追溯生产成本直至利润影响分析",
+        "DESCRIPTION": "生产成本从标准成本逐步流转至实际核算。材料、直接人工与制造费用\n沿工艺路线逐级归集，最终形成 WIP 与产成品价值。",
+        "BANNER_TITLE": "Production Costing &\nVariance",
+        "TABLE_EYEBROW": "成本核算示例 / 单件产品",
+        "COLUMNS": {
+          "COMPONENT": "成本构成",
+          "STANDARD": "Standard",
+          "ACTUAL": "Actual"
+        },
+        "ROWS": {
+          "MATERIAL": {
+            "LABEL": "Material",
+            "STANDARD": "1.364.000",
+            "ACTUAL": "1.445.840"
+          },
+          "LABOUR": {
+            "LABEL": "Labour",
+            "STANDARD": "66.250",
+            "ACTUAL": "72.875"
+          },
+          "OVERHEAD": {
+            "LABEL": "Overhead",
+            "STANDARD": "45.500",
+            "ACTUAL": "50.050"
+          },
+          "TOTAL": {
+            "LABEL": "合计 (Rp)",
+            "STANDARD": "1.475.750",
+            "ACTUAL": "1.568.765"
+          }
+        },
+        "SUMMARY": {
+          "VARIANCE": {
+            "LABEL": "不利差异（Unfavourable variance）",
+            "VALUE": "Rp93.015"
+          },
+          "GROSS_PROFIT": {
+            "LABEL": "实际毛利",
+            "VALUE": "Rp792.435"
+          }
+        },
+        "FOOTNOTE": "对比计划与实际执行并复核 MO 状态。Production complete 与发货及开票分离管理，使每项状态清晰可读。",
+        "HIGHLIGHTS": {
+          "STANDARD_ROLLUP": {
+            "TITLE": "标准成本与\n成本卷算",
+            "DESCRIPTION": "设定标准原材料、直接人工及制造费用。当前工序成本直接叠加至上道工序价值之上，无需重复重算累计总值。"
+          },
+          "ACTUAL_JOURNAL": {
+            "TITLE": "实际归集与凭证",
+            "DESCRIPTION": "实际材料成本联动库存事务，人工与制造费用来自实绩记录或成本分摊，并由生产业务自动生成会计分录。"
+          },
+          "VARIANCE_PROFITABILITY": {
+            "TITLE": "成本差异与\n盈利分析",
+            "DESCRIPTION": "在相同产出口径下对比标准与实际成本，通过期末对账清晰解释成本差异及其对主营业务成本和产品利润的影响。"
+          }
         }
       }
     }

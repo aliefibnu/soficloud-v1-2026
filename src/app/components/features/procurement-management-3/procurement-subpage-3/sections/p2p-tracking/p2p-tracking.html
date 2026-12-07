@@ -1,0 +1,108 @@
+<section
+  id="p2p-tracking"
+  tabindex="-1"
+  aria-labelledby="p2p-tracking-heading"
+  class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12 short:py-8 scroll-mt-12 sm:scroll-mt-14 lg:scroll-mt-12 short:scroll-mt-10 focus:outline-none"
+>
+  <div class="p2p-heading relative isolate w-fit max-w-full mx-auto px-3 sm:px-4 py-2 text-center">
+    <h2
+      id="p2p-tracking-heading"
+      class="font-inter font-bold text-[#FDFDFD] text-[28px] sm:text-[36px] lg:text-[44px] leading-[1.15] tracking-[-0.02em] whitespace-pre-line"
+    >
+      {{ 'PROCUREMENT_MANAGEMENT_3.P2P_TRACKING.TITLE' | translate }}
+    </h2>
+
+    <p
+      class="mt-3 sm:mt-3.5 short:mt-2 mx-auto font-dm-sans font-normal text-[#FDFDFD] text-[13.5px] sm:text-[15px] leading-normal max-w-145"
+    >
+      {{ 'PROCUREMENT_MANAGEMENT_3.P2P_TRACKING.SUBTITLE' | translate }}
+    </p>
+  </div>
+
+  <div
+    class="p2p-stage-card mt-8 sm:mt-10 short:mt-5 bg-[#FDFDFD] rounded-3xl sm:rounded-[30px] border border-[#EEF1F7]/80 shadow-[0_12px_40px_rgba(35,36,78,0.08)] px-5 sm:px-8 lg:px-12 xl:px-14 py-7 sm:py-10 lg:py-12 short:py-6"
+  >
+    <div>
+      <p
+        class="font-dm-sans font-medium text-[#595C78] text-[10.5px] sm:text-[11.5px] leading-none tracking-[0.04em] uppercase"
+      >
+        {{ 'PROCUREMENT_MANAGEMENT_3.P2P_TRACKING.JOURNEY_EYEBROW' | translate }}
+      </p>
+      <h3
+        id="p2p-journey-code"
+        class="mt-1.5 font-inter font-bold text-[#23244E] text-[17px] sm:text-[19px] leading-tight tracking-[-0.01em] tabular-nums"
+      >
+        {{ 'PROCUREMENT_MANAGEMENT_3.P2P_TRACKING.JOURNEY_CODE' | translate }}
+      </h3>
+    </div>
+
+    <div class="p2p-steps-container mt-7 sm:mt-9 short:mt-5">
+      <ol
+        role="list"
+        [attr.aria-label]="'PROCUREMENT_MANAGEMENT_3.P2P_TRACKING.STEPS_ARIA_LABEL' | translate"
+        class="p2p-steps-list m-0 p-0 list-none"
+      >
+        @for (step of journeySteps; track step.id; let isLast = $last) {
+          <li class="p2p-step-item relative flex items-stretch">
+            <article
+              class="p2p-step-card w-full rounded-xl bg-white border border-[#EEF1F7]/90 shadow-[0_6px_22px_rgba(35,36,78,0.07)] px-3 sm:px-3.5 py-4 short:py-3 flex flex-col items-start text-left"
+            >
+              <span
+                class="p2p-step-badge inline-flex items-center justify-center min-w-8 h-6.5 px-2 rounded-md bg-[#2072E8] bg-[linear-gradient(135deg,#1F76D5_0%,#2072EF_100%)] font-dm-sans font-semibold text-white text-[11px] leading-none tabular-nums"
+              >
+                {{ step.number }}
+              </span>
+
+              <h4
+                class="mt-3.5 short:mt-2.5 font-dm-sans font-bold text-[#23244E] text-[11px] xl:text-[11.5px] leading-tight"
+              >
+                {{ step.titleKey | translate }}
+              </h4>
+
+              <p
+                class="mt-1 font-dm-sans font-normal text-[#686B82] text-[9.5px] xl:text-[10px] leading-tight tabular-nums"
+              >
+                {{ step.codeKey | translate }}
+              </p>
+
+              <p
+                class="mt-2.5 short:mt-2 font-dm-sans font-medium text-[#23244E] text-[10.5px] xl:text-[11px] leading-tight tabular-nums"
+              >
+                {{ step.metricKey | translate }}
+              </p>
+            </article>
+
+            @if (!isLast) {
+              <span
+                class="p2p-step-connector block h-1.25 bg-[#2340D9] shrink-0"
+                aria-hidden="true"
+              ></span>
+            }
+          </li>
+        }
+      </ol>
+    </div>
+
+    <dl
+      [attr.aria-label]="'PROCUREMENT_MANAGEMENT_3.P2P_TRACKING.SUMMARY_ARIA_LABEL' | translate"
+      class="p2p-summary-grid mt-6 sm:mt-7 short:mt-4 m-0 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4"
+    >
+      @for (item of summaryItems; track item.id) {
+        <div
+          class="p2p-summary-card rounded-xl border-2 border-[#1C73E8] bg-white shadow-[0_3px_12px_rgba(28,115,232,0.12)] px-5 py-4 short:py-3 flex flex-col justify-center"
+        >
+          <dt
+            class="font-dm-sans font-medium text-[#595C78] text-[9.5px] sm:text-[10px] leading-none tracking-[0.04em] uppercase"
+          >
+            {{ item.labelKey | translate }}
+          </dt>
+          <dd
+            class="mt-1.5 m-0 font-inter font-semibold text-[#23244E] text-[14px] sm:text-[15.5px] leading-snug tabular-nums"
+          >
+            {{ item.valueKey | translate }}
+          </dd>
+        </div>
+      }
+    </dl>
+  </div>
+</section>
